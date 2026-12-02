@@ -1,0 +1,101 @@
+# Stock Scanner Agent
+
+Every day this agent checks the 548 stocks in `watchlist.txt` against the rules in your Notion
+**Trading** notes and writes a report showing which stocks match.
+
+| Step | Your rule (from Notion) |
+|---|---|
+| Halal filter | Debt/market cap ≤ 30%, cash/market cap ≤ 30%, no banks, insurance, alcohol, tobacco or gambling |
+| Reversal | Daily: price breaks the downtrend line and EMA 20 · Hourly: 2+ HL, 2+ HH, breaks resistance or a gap |
+| Breakout | 1-year uptrend · resistance touched 2+ times and broken · above-average volume · HL · above EMA 20 & 50 |
+| Pullback | 4h: above EMA 20 & 50 · pullback downtrend broken + HL · old resistance now support · Fibonacci 38.2–61.8% |
+| Risk | SL = price − 1.5×ATR (checked against 1.5–4%) · TP = price + 2.5/3×ATR · 2% rule · 25% rule |
+
+The report has two lists: **Full matches** (every criterion met) and **Almost there**
+(one criterion missing, worth watching). Each stock shows its stop loss, take profit and a
+✓/✗ for every criterion, with a link to its TradingView chart.
+
+## The 3 AI agents (Claude Code)
+
+The scanner finds candidates automatically. The agents then analyze one stock in depth, like a
+small team:
+
+| Agent | What it does |
+|---|---|
+| 🕌 **halal-checker** | Business activity, non-halal income ≤ 5%, debt and cash ≤ 30%. It reads the reports and searches the web for missing data. |
+| 📈 **technical-analyst** | Weekly, daily and hourly zones, trend lines, and your Reversal, Breakout and Pullback criteria one by one, plus earnings and news. |
+| 🛡️ **risk-manager** | ATR stop and take profit, the 1.5–4% check, the 2% and 25% rules, and position size. |
+
+**How to use them:** install Claude Code, open a terminal in this folder, and run `claude`. Then type:
+
+```
+/analyze NVDA            → all 3 agents in order, with one summary table
+/analyze NVDA 2000       → the same, plus position size for $2,000
+is ASML halal?           → only the halal-checker
+where is my stop for AMD → only the risk-manager
+what matched today?      → reads today's scan report
+```
+
+The agents get their numbers from `analyze.py`, so the prices and indicators are exact rather than guessed.
+
+## 1. Install (one time)
+
+You need Python 3.10 or newer.
+
+```bash
+cd stock-agent
+pip install -r requirements.txt
+```
+
+## 2. Run it
+
+```bash
+python scanner.py --open                 # scan everything and open the report
+python scanner.py --tickers NVDA AMD ASML --open   # quick test with a few stocks
+```
+
+The first full run takes about 10–15 minutes, because it reads the halal ratios of all
+548 companies. Those ratios are cached for 30 days, so later runs take about 3–5 minutes.
+Reports are saved in `reports/` as `report_YYYY-MM-DD.html` and a `.csv` you can open in Excel.
+
+## 3. Make it run by itself every day
+
+US markets close at 02:00 Tashkent time, so a run at **08:00** uses the full previous day's data
+and is ready long before the market opens (18:30–19:30 Tashkent time).
+
+**Mac / Linux**: run `crontab -e` and add this line (use your own path):
+```
+0 8 * * 1-5 cd /Users/YOU/stock-agent && /usr/bin/python3 scanner.py >> scan.log 2>&1
+```
+
+**Windows**: open Task Scheduler → Create Basic Task → Daily, 08:00 →
+Program: `python`, Arguments: `scanner.py`, Start in: your `stock-agent` folder.
+
+## 4. Optional: get the summary on Telegram
+
+1. In Telegram, message **@BotFather** → `/newbot` → copy the token.
+2. Send any message to your new bot, then open
+   `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `"chat":{"id": ...}`.
+3. Set two environment variables before running (or put them in the cron line):
+   ```
+   TELEGRAM_BOT_TOKEN=123:abc TELEGRAM_CHAT_ID=456789 python scanner.py
+   ```
+
+## Settings
+
+All settings are at the top of `scanner.py`:
+- `CAPITAL = None`: set it, for example to `2000`, once you have capital. The report then shows how many shares to buy under the 2% and 25% rules.
+- `VOLUME_MULT`, `LEVEL_TOLERANCE`, `FIB_ZONE`: make the rules stricter or looser.
+- `SCAN_UNKNOWN_HALAL`: set it to `False` to skip stocks with no fundamentals data.
+
+To change the watchlist, edit `watchlist.txt` (one ticker per line).
+
+## Limits
+
+- Trend lines, zones, HL/HH and patterns are found by an algorithm. It's a good filter, but it isn't
+  your eye, so always confirm on the chart before you act.
+- The halal check covers the debt and cash ratios and the industry. You still need to check
+  non-halal income (≤ 5%) and the business activity yourself, for example on Musaffa or Zoya.
+- Some tickers on the list may have been delisted or merged. They appear under "No price data".
+- Price data comes from Yahoo Finance (free) and can occasionally be delayed or missing.
+- This scans **your own rules** and is not investment advice.

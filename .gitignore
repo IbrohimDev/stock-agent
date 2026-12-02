@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+reports/
+scan.log
+.DS_Store
+.env
+.claude/settings.local.json
