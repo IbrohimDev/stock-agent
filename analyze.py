@@ -7,16 +7,38 @@ so the agents never have to guess prices or indicators.
     python analyze.py NVDA technical    # indicators, levels, your 3 strategies
     python analyze.py NVDA risk         # ATR stop loss / take profit / position size
     python analyze.py NVDA all
+    python analyze.py portfolio         # your IBKR account: cash, positions, 25% rules, correlation
+
+If IB Gateway is running (see IBKR-SETUP.md), prices, capital and positions come from your
+Interactive Brokers account (read-only). Otherwise everything falls back to Yahoo Finance.
+Set USE_IBKR=0 to force Yahoo.
 """
 
 from __future__ import annotations
 
 import json
+import math
+import os
 import sys
 
 import numpy as np
 
 import scanner as s
+
+_IBKR = {"checked": False, "on": False}
+SOURCES = set()
+
+
+def ibkr_on() -> bool:
+    if not _IBKR["checked"]:
+        _IBKR["checked"] = True
+        if os.environ.get("USE_IBKR", "1") != "0":
+            try:
+                import ibkr
+                _IBKR["on"] = ibkr.available()
+            except Exception:
+                _IBKR["on"] = False
+    return _IBKR["on"]
 
 
 def _r(x, n=2):
@@ -27,6 +49,16 @@ def _r(x, n=2):
 
 
 def _get(ticker, period, interval):
+    if ibkr_on():
+        try:
+            import ibkr
+            df = ibkr.bars(ticker, period, interval)
+            if df is not None and len(df):
+                SOURCES.add("IBKR")
+                return df
+        except Exception as e:
+            print(f"IBKR data failed for {ticker} {interval} ({e}); using Yahoo", file=sys.stderr)
+    SOURCES.add("Yahoo Finance")
     return s.download([ticker], period, interval).get(ticker)
 
 
@@ -129,16 +161,82 @@ def risk(ticker: str, daily=None) -> dict:
                   "max_risk_per_trade": "2% of capital", "max_per_stock": "25% of capital",
                   "cash_reserve": "keep 25% of capital", "correlation": "avoid two stocks with correlation > 0.6"},
     })
-    if not s.CAPITAL:
+    acct, held = None, None
+    if ibkr_on():
+        try:
+            import ibkr
+            acct = ibkr.account()
+            held = next((x for x in ibkr.positions() if x["ticker"] == ticker), None)
+        except Exception as e:
+            print(f"IBKR account read failed ({e})", file=sys.stderr)
+            acct = None
+    if acct and acct["net_liquidation"]:
+        out.update(sizing_from_account(price, p["sl"], acct, held))
+    elif not s.CAPITAL:
         out["position_size_note"] = ("No capital set. Risk per share = "
                                      f"${price - p['sl']:.2f}; shares = (capital x 2%) / that, max 25% of capital.")
     return out
+
+
+def sizing_from_account(price, sl, acct, held):
+    """Position size from the real IBKR account: 2% rule, 25% per stock, keep 25% cash."""
+    net, cash = acct["net_liquidation"], acct["cash"] or 0
+    held_value = held["value"] if held else 0
+    by_risk = math.floor(net * s.RISK_PER_TRADE / (price - sl)) if price > sl else 0
+    by_25 = max(0, math.floor((net * s.MAX_POSITION - held_value) / price))
+    by_cash = max(0, math.floor((cash - net * 0.25) / price))
+    shares = max(0, min(by_risk, by_25, by_cash))
+    limit = min((by_risk, "2% risk rule"), (by_25, "25% per-stock rule"), (by_cash, "keep 25% cash rule"))[1]
+    return {
+        "capital": round(net, 2), "capital_source": "IBKR account (net liquidation)",
+        "cash": round(cash, 2), "cash_pct": acct["cash_pct"],
+        "already_holding": held,
+        "shares": shares, "cost": round(shares * price, 2),
+        "shares_limited_by": limit if shares else "no room under your rules",
+        "max_loss_at_stop": round(shares * (price - sl), 2),
+    }
+
+
+def portfolio() -> dict:
+    if not ibkr_on():
+        return {"error": "IB Gateway not reachable. Start IB Gateway and log in (see IBKR-SETUP.md)."}
+    import ibkr
+    acct, pos = ibkr.account(), ibkr.positions()
+    warnings = []
+    if acct["cash_pct"] is not None and acct["cash_pct"] < 25:
+        warnings.append(f"Cash is {acct['cash_pct']}% — your rule keeps at least 25% in reserve")
+    for p in pos:
+        if p["weight_pct"] and p["weight_pct"] > 25:
+            warnings.append(f"{p['ticker']} is {p['weight_pct']}% of the account — above your 25% limit")
+    high_corr = []
+    if len(pos) >= 2:
+        closes = {}
+        for p in pos:
+            d = _get(p["ticker"], "1y", "1d")
+            if d is not None:
+                closes[p["ticker"]] = d["Close"]
+        if len(closes) >= 2:
+            import pandas as pd
+            corr = pd.DataFrame(closes).pct_change().corr()
+            tick = list(corr.columns)
+            for i in range(len(tick)):
+                for j in range(i + 1, len(tick)):
+                    c = corr.iloc[i, j]
+                    if c > 0.6:
+                        high_corr.append({"pair": f"{tick[i]} / {tick[j]}", "correlation": _r(c)})
+                        warnings.append(f"{tick[i]} and {tick[j]} move together (correlation {c:.2f} > 0.6)")
+    return {"account": acct, "positions": pos, "high_correlation_pairs": high_corr,
+            "rule_warnings": warnings or ["All positions within your 25% / cash / correlation rules"]}
 
 
 def main():
     if len(sys.argv) < 2:
         print(__doc__)
         return 1
+    if sys.argv[1].lower() == "portfolio":
+        print(json.dumps({"portfolio": portfolio(), "data_source": sorted(SOURCES) or ["IBKR"]},
+                         indent=1, ensure_ascii=False, default=str))
+        return 0
     ticker = sys.argv[1].upper().replace(".", "-")
     section = sys.argv[2].lower() if len(sys.argv) > 2 else "all"
     out = {"ticker": ticker}
@@ -148,6 +246,7 @@ def main():
         out["technical"] = technical(ticker)
     if section in ("risk", "all"):
         out["risk"] = risk(ticker)
+    out["data_source"] = sorted(SOURCES)
     print(json.dumps(out, indent=1, ensure_ascii=False, default=str))
     return 0
 

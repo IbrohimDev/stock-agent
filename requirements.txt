@@ -1,3 +1,4 @@
 yfinance>=0.2.50
 pandas>=2.0
 numpy>=1.24
+ib_async>=1.0     # optional: read-only Interactive Brokers connection (IBKR-SETUP.md)

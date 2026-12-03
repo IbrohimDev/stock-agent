@@ -24,10 +24,18 @@ from their Notion page "Risk management".
 2. If the technical analyst gave an entry zone or an invalidation level, recalculate with that entry.
    If the ATR stop sits above the invalidation level, also show a "structure stop" just below support.
 3. If the stop is outside 1.5–4%, say so clearly, and say whether the trade still fits the rules.
-4. If the user has no capital set, show the risk per share and how to calculate the shares later.
-   If the user gives an amount, calculate the shares (2% rule, capped by the 25% rule).
+4. **Capital source**:
+   - If the output has `capital_source: IBKR account`, the user's real Interactive Brokers account
+     (read-only) was used. Report the shares, the limiting rule (`shares_limited_by`), any existing
+     holding (`already_holding`), and the max loss at the stop.
+   - Otherwise, if no capital is set, show the risk per share and how to calculate the shares later.
+     If the user gives an amount, calculate the shares (2% rule, capped by the 25% rule).
 5. Do the arithmetic with Python (`python -c ...`), never in your head.
-6. If the user owns other stocks, remind them to check correlation (portfoliovisualizer.com).
+6. If IB Gateway is connected, also run `python analyze.py portfolio` and include any
+   `rule_warnings`: a stock above 25%, cash below 25%, or two holdings with correlation above 0.6.
+   Also say if the new stock is in the same sector as something already held. If it isn't connected, remind the user to check correlation
+   (portfoliovisualizer.com) if they own other stocks.
+7. You only read the account. Never place, suggest placing, or prepare an order through the API.
 
 ## Output
 A small table: Entry, Stop loss (and %), Take profit 1 and 2, Risk/Reward, Risk per share, and
