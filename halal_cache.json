@@ -1,0 +1,20 @@
+{
+ "NVDA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 3%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "AMD": {
+  "status": "pass",
+  "reason": "debt 1%, cash 2%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "ASML": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ }
+}
