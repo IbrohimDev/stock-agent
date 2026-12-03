@@ -16,5 +16,3275 @@
   "reason": "debt 0%, cash 2%",
   "industry": "semiconductor equipment & materials",
   "date": "2026-12-03"
+ },
+ "A": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "AAON": {
+  "status": "pass",
+  "reason": "debt 6%, cash 0%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "ABT": {
+  "status": "pass",
+  "reason": "debt 18%, cash 2%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "ACAD": {
+  "status": "fail",
+  "reason": "cash/mcap 32%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "ACIW": {
+  "status": "pass",
+  "reason": "debt 19%, cash 5%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "ACLS": {
+  "status": "pass",
+  "reason": "debt 2%, cash 14%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "ACM": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "ADBE": {
+  "status": "pass",
+  "reason": "debt 8%, cash 7%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "ADMA": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "ADSK": {
+  "status": "pass",
+  "reason": "debt 9%, cash 3%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "ADUS": {
+  "status": "pass",
+  "reason": "debt 3%, cash 4%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "AEIS": {
+  "status": "pass",
+  "reason": "debt 14%, cash 15%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "AEM": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "gold",
+  "date": "2026-12-03"
+ },
+ "AGX": {
+  "status": "pass",
+  "reason": "debt 0%, cash 23%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "AGYS": {
+  "status": "pass",
+  "reason": "debt 1%, cash 4%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "AIT": {
+  "status": "pass",
+  "reason": "debt 3%, cash 1%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "AKAM": {
+  "status": "fail",
+  "reason": "debt/mcap 64%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "ALG": {
+  "status": "pass",
+  "reason": "debt 14%, cash 13%",
+  "industry": "farm & heavy construction machinery",
+  "date": "2026-12-03"
+ },
+ "ALGM": {
+  "status": "pass",
+  "reason": "debt 5%, cash 3%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "ALGN": {
+  "status": "pass",
+  "reason": "debt 1%, cash 11%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "ALHC": {
+  "status": "fail",
+  "reason": "cash/mcap 53%",
+  "industry": "healthcare plans",
+  "date": "2026-12-03"
+ },
+ "ALKS": {
+  "status": "pass",
+  "reason": "debt 18%, cash 9%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "ALKT": {
+  "status": "pass",
+  "reason": "debt 26%, cash 6%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "ALLE": {
+  "status": "pass",
+  "reason": "debt 14%, cash 2%",
+  "industry": "security & protection services",
+  "date": "2026-12-03"
+ },
+ "ALNY": {
+  "status": "pass",
+  "reason": "debt 13%, cash 15%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "ALV": {
+  "status": "pass",
+  "reason": "debt 24%, cash 2%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "AMAT": {
+  "status": "pass",
+  "reason": "debt 2%, cash 3%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "AMBA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 17%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "AME": {
+  "status": "pass",
+  "reason": "debt 12%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "AMKR": {
+  "status": "fail",
+  "reason": "debt/mcap 30%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "AMR": {
+  "status": "pass",
+  "reason": "debt 1%, cash 18%",
+  "industry": "coking coal",
+  "date": "2026-12-03"
+ },
+ "AMSC": {
+  "status": "pass",
+  "reason": "debt 1%, cash 13%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "ANET": {
+  "status": "pass",
+  "reason": "debt 0%, cash 6%",
+  "industry": "computer hardware",
+  "date": "2026-12-03"
+ },
+ "ANF": {
+  "status": "pass",
+  "reason": "debt 17%, cash 10%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "AORT": {
+  "status": "fail",
+  "reason": "debt/mcap 43%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "AOS": {
+  "status": "pass",
+  "reason": "debt 8%, cash 3%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "APLS": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "APPF": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "APPN": {
+  "status": "pass",
+  "reason": "debt 6%, cash 2%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "AR": {
+  "status": "fail",
+  "reason": "debt/mcap 40%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "ARCH": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "ARLP": {
+  "status": "pass",
+  "reason": "debt 23%, cash 3%",
+  "industry": "thermal coal",
+  "date": "2026-12-03"
+ },
+ "ARM": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "ARQT": {
+  "status": "pass",
+  "reason": "debt 3%, cash 7%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "AS": {
+  "status": "pass",
+  "reason": "debt 6%, cash 4%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "ASAN": {
+  "status": "pass",
+  "reason": "debt 12%, cash 16%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "ASO": {
+  "status": "fail",
+  "reason": "debt/mcap 48%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "ATGE": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "ATKR": {
+  "status": "pass",
+  "reason": "debt 28%, cash 11%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "ATMU": {
+  "status": "pass",
+  "reason": "debt 21%, cash 6%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "ATR": {
+  "status": "pass",
+  "reason": "debt 16%, cash 2%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "AVB": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "reit - residential",
+  "date": "2026-12-03"
+ },
+ "AVGO": {
+  "status": "pass",
+  "reason": "debt 4%, cash 1%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "AVPT": {
+  "status": "pass",
+  "reason": "debt 1%, cash 11%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "AVY": {
+  "status": "pass",
+  "reason": "debt 26%, cash 2%",
+  "industry": "packaging & containers",
+  "date": "2026-12-03"
+ },
+ "AWI": {
+  "status": "pass",
+  "reason": "debt 7%, cash 1%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "AXON": {
+  "status": "pass",
+  "reason": "debt 10%, cash 6%",
+  "industry": "aerospace & defense",
+  "date": "2026-12-03"
+ },
+ "AXSM": {
+  "status": "pass",
+  "reason": "debt 3%, cash 4%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "AYI": {
+  "status": "pass",
+  "reason": "debt 8%, cash 7%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "AZN": {
+  "status": "pass",
+  "reason": "debt 12%, cash 3%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "AZO": {
+  "status": "pass",
+  "reason": "debt 26%, cash 1%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "BB": {
+  "status": "pass",
+  "reason": "debt 3%, cash 6%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "BBAI": {
+  "status": "pass",
+  "reason": "debt 2%, cash 29%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "BBY": {
+  "status": "pass",
+  "reason": "debt 19%, cash 9%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "BCC": {
+  "status": "pass",
+  "reason": "debt 25%, cash 17%",
+  "industry": "lumber & wood production",
+  "date": "2026-12-03"
+ },
+ "BCPC": {
+  "status": "pass",
+  "reason": "debt 3%, cash 1%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "BFAM": {
+  "status": "fail",
+  "reason": "debt/mcap 89%",
+  "industry": "personal services",
+  "date": "2026-12-03"
+ },
+ "BHP": {
+  "status": "pass",
+  "reason": "debt 15%, cash 10%",
+  "industry": "other industrial metals & mining",
+  "date": "2026-12-03"
+ },
+ "BIIB": {
+  "status": "pass",
+  "reason": "debt 18%, cash 3%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "BIRK": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "footwear & accessories",
+  "date": "2026-12-03"
+ },
+ "BRK-B": {
+  "status": "fail",
+  "reason": "industry: Insurance - Diversified; cash/mcap 31%",
+  "industry": "insurance - diversified",
+  "date": "2026-12-03"
+ },
+ "BKV": {
+  "status": "fail",
+  "reason": "debt/mcap 102%; cash/mcap 31%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "BLD": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "BLDR": {
+  "status": "fail",
+  "reason": "debt/mcap 85%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "BMI": {
+  "status": "pass",
+  "reason": "debt 0%, cash 1%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "BMRN": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "BOOT": {
+  "status": "pass",
+  "reason": "debt 21%, cash 2%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "BRC": {
+  "status": "pass",
+  "reason": "debt 2%, cash 5%",
+  "industry": "security & protection services",
+  "date": "2026-12-03"
+ },
+ "BROC": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "BRZE": {
+  "status": "pass",
+  "reason": "debt 2%, cash 8%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "BSM": {
+  "status": "pass",
+  "reason": "debt 7%, cash 0%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "BSX": {
+  "status": "pass",
+  "reason": "debt 19%, cash 1%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "BSY": {
+  "status": "pass",
+  "reason": "debt 9%, cash 1%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "BURL": {
+  "status": "fail",
+  "reason": "debt/mcap 41%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "CACI": {
+  "status": "fail",
+  "reason": "debt/mcap 34%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "CAH": {
+  "status": "pass",
+  "reason": "debt 14%, cash 9%",
+  "industry": "medical distribution",
+  "date": "2026-12-03"
+ },
+ "CALX": {
+  "status": "pass",
+  "reason": "debt 1%, cash 7%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "CARG": {
+  "status": "pass",
+  "reason": "debt 6%, cash 6%",
+  "industry": "internet content & information",
+  "date": "2026-12-03"
+ },
+ "CARR": {
+  "status": "pass",
+  "reason": "debt 26%, cash 3%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "CBRE": {
+  "status": "pass",
+  "reason": "debt 27%, cash 4%",
+  "industry": "real estate services",
+  "date": "2026-12-03"
+ },
+ "CBT": {
+  "status": "fail",
+  "reason": "debt/mcap 36%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "CCOI": {
+  "status": "fail",
+  "reason": "debt/mcap 1556%; cash/mcap 106%",
+  "industry": "telecom services",
+  "date": "2026-12-03"
+ },
+ "CDW": {
+  "status": "fail",
+  "reason": "debt/mcap 34%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "CEG": {
+  "status": "pass",
+  "reason": "debt 25%, cash 1%",
+  "industry": "utilities - independent power producers",
+  "date": "2026-12-03"
+ },
+ "CENX": {
+  "status": "pass",
+  "reason": "debt 15%, cash 23%",
+  "industry": "aluminum",
+  "date": "2026-12-03"
+ },
+ "CERT": {
+  "status": "pass",
+  "reason": "debt 17%, cash 12%",
+  "industry": "health information services",
+  "date": "2026-12-03"
+ },
+ "CF": {
+  "status": "pass",
+  "reason": "debt 21%, cash 16%",
+  "industry": "agricultural inputs",
+  "date": "2026-12-03"
+ },
+ "CGNX": {
+  "status": "pass",
+  "reason": "debt 1%, cash 8%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "CHD": {
+  "status": "pass",
+  "reason": "debt 9%, cash 2%",
+  "industry": "household & personal products",
+  "date": "2026-12-03"
+ },
+ "CHE": {
+  "status": "pass",
+  "reason": "debt 6%, cash 1%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "CHRD": {
+  "status": "pass",
+  "reason": "debt 22%, cash 12%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "CHRW": {
+  "status": "pass",
+  "reason": "debt 13%, cash 1%",
+  "industry": "integrated freight & logistics",
+  "date": "2026-12-03"
+ },
+ "CHWY": {
+  "status": "pass",
+  "reason": "debt 14%, cash 7%",
+  "industry": "internet retail",
+  "date": "2026-12-03"
+ },
+ "CIEN": {
+  "status": "pass",
+  "reason": "debt 8%, cash 6%",
+  "industry": "communication equipment",
+  "date": "2026-12-03"
+ },
+ "CLH": {
+  "status": "pass",
+  "reason": "debt 22%, cash 3%",
+  "industry": "waste management",
+  "date": "2026-12-03"
+ },
+ "CLX": {
+  "status": "fail",
+  "reason": "debt/mcap 41%",
+  "industry": "household & personal products",
+  "date": "2026-12-03"
+ },
+ "CMC": {
+  "status": "fail",
+  "reason": "debt/mcap 55%",
+  "industry": "metal fabrication",
+  "date": "2026-12-03"
+ },
+ "CMI": {
+  "status": "pass",
+  "reason": "debt 13%, cash 7%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "CNI": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "railroads",
+  "date": "2026-12-03"
+ },
+ "CNM": {
+  "status": "fail",
+  "reason": "debt/mcap 36%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "CNQ": {
+  "status": "pass",
+  "reason": "debt 20%, cash 5%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "COHR": {
+  "status": "pass",
+  "reason": "debt 8%, cash 3%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "COLM": {
+  "status": "pass",
+  "reason": "debt 12%, cash 6%",
+  "industry": "apparel manufacturing",
+  "date": "2026-12-03"
+ },
+ "COMP": {
+  "status": "fail",
+  "reason": "debt/mcap 50%",
+  "industry": "real estate services",
+  "date": "2026-12-03"
+ },
+ "COO": {
+  "status": "pass",
+  "reason": "debt 25%, cash 1%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "COP": {
+  "status": "pass",
+  "reason": "debt 14%, cash 6%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "CORT": {
+  "status": "pass",
+  "reason": "debt 0%, cash 5%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "CPRT": {
+  "status": "pass",
+  "reason": "debt 1%, cash 9%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "CPRX": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "CRDO": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "CRH": {
+  "status": "fail",
+  "reason": "debt/mcap 34%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "CRL": {
+  "status": "pass",
+  "reason": "debt 17%, cash 1%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "CRM": {
+  "status": "pass",
+  "reason": "debt 29%, cash 8%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "CROX": {
+  "status": "pass",
+  "reason": "debt 22%, cash 2%",
+  "industry": "footwear & accessories",
+  "date": "2026-12-03"
+ },
+ "CRUS": {
+  "status": "pass",
+  "reason": "debt 2%, cash 13%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "CRVL": {
+  "status": "fail",
+  "reason": "industry: Insurance Brokers",
+  "industry": "insurance brokers",
+  "date": "2026-12-03"
+ },
+ "CRWD": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "CSCO": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "communication equipment",
+  "date": "2026-12-03"
+ },
+ "CSL": {
+  "status": "pass",
+  "reason": "debt 18%, cash 3%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "CTAS": {
+  "status": "pass",
+  "reason": "debt 3%, cash 0%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "CTRA": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "CTVA": {
+  "status": "fail",
+  "reason": "debt/mcap 58%; cash/mcap 31%",
+  "industry": "agricultural inputs",
+  "date": "2026-12-03"
+ },
+ "CVE": {
+  "status": "pass",
+  "reason": "debt 22%, cash 11%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "CVLT": {
+  "status": "pass",
+  "reason": "debt 13%, cash 13%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "CVX": {
+  "status": "pass",
+  "reason": "debt 8%, cash 3%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "CWST": {
+  "status": "pass",
+  "reason": "debt 24%, cash 0%",
+  "industry": "waste management",
+  "date": "2026-12-03"
+ },
+ "CXT": {
+  "status": "fail",
+  "reason": "debt/mcap 43%",
+  "industry": "business equipment & supplies",
+  "date": "2026-12-03"
+ },
+ "DASH": {
+  "status": "pass",
+  "reason": "debt 4%, cash 8%",
+  "industry": "internet retail",
+  "date": "2026-12-03"
+ },
+ "DAY": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "DD": {
+  "status": "pass",
+  "reason": "debt 15%, cash 8%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "DDS": {
+  "status": "pass",
+  "reason": "debt 5%, cash 16%",
+  "industry": "department stores",
+  "date": "2026-12-03"
+ },
+ "DECK": {
+  "status": "pass",
+  "reason": "debt 5%, cash 11%",
+  "industry": "footwear & accessories",
+  "date": "2026-12-03"
+ },
+ "DGNX": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "DHI": {
+  "status": "pass",
+  "reason": "debt 16%, cash 5%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "DHR": {
+  "status": "pass",
+  "reason": "debt 17%, cash 4%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "DINO": {
+  "status": "pass",
+  "reason": "debt 21%, cash 21%",
+  "industry": "oil & gas refining & marketing",
+  "date": "2026-12-03"
+ },
+ "DIOD": {
+  "status": "pass",
+  "reason": "debt 12%, cash 14%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "DKS": {
+  "status": "fail",
+  "reason": "debt/mcap 69%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "DOCU": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "DORM": {
+  "status": "pass",
+  "reason": "debt 13%, cash 4%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "DOX": {
+  "status": "pass",
+  "reason": "debt 24%, cash 4%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "DSGX": {
+  "status": "pass",
+  "reason": "debt 0%, cash 5%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "DT": {
+  "status": "pass",
+  "reason": "debt 11%, cash 15%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "DXCM": {
+  "status": "pass",
+  "reason": "debt 5%, cash 7%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "DY": {
+  "status": "fail",
+  "reason": "debt/mcap 53%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "ECG": {
+  "status": "pass",
+  "reason": "debt 15%, cash 5%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "ECL": {
+  "status": "pass",
+  "reason": "debt 16%, cash 1%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "ELF": {
+  "status": "pass",
+  "reason": "debt 13%, cash 5%",
+  "industry": "household & personal products",
+  "date": "2026-12-03"
+ },
+ "EME": {
+  "status": "pass",
+  "reason": "debt 2%, cash 3%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "EMR": {
+  "status": "pass",
+  "reason": "debt 14%, cash 2%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "ENPH": {
+  "status": "fail",
+  "reason": "cash/mcap 31%",
+  "industry": "solar",
+  "date": "2026-12-03"
+ },
+ "ENSG": {
+  "status": "pass",
+  "reason": "debt 21%, cash 4%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "ENTG": {
+  "status": "pass",
+  "reason": "debt 13%, cash 1%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "EOG": {
+  "status": "pass",
+  "reason": "debt 11%, cash 7%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "EPAC": {
+  "status": "pass",
+  "reason": "debt 11%, cash 9%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "EQIX": {
+  "status": "pass",
+  "reason": "debt 26%, cash 2%",
+  "industry": "reit - specialty",
+  "date": "2026-12-03"
+ },
+ "EQR": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "reit - residential",
+  "date": "2026-12-03"
+ },
+ "ESAB": {
+  "status": "fail",
+  "reason": "debt/mcap 47%",
+  "industry": "metal fabrication",
+  "date": "2026-12-03"
+ },
+ "ESI": {
+  "status": "pass",
+  "reason": "debt 25%, cash 3%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "ESTC": {
+  "status": "pass",
+  "reason": "debt 7%, cash 17%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "EVCM": {
+  "status": "fail",
+  "reason": "debt/mcap 51%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "EW": {
+  "status": "pass",
+  "reason": "debt 1%, cash 8%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "EXAS": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "EXE": {
+  "status": "pass",
+  "reason": "debt 23%, cash 1%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "EXEL": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "EXK": {
+  "status": "pass",
+  "reason": "debt 12%, cash 14%",
+  "industry": "silver",
+  "date": "2026-12-03"
+ },
+ "EXP": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "EXPD": {
+  "status": "pass",
+  "reason": "debt 2%, cash 4%",
+  "industry": "integrated freight & logistics",
+  "date": "2026-12-03"
+ },
+ "EXPO": {
+  "status": "pass",
+  "reason": "debt 2%, cash 3%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "EXTR": {
+  "status": "pass",
+  "reason": "debt 6%, cash 7%",
+  "industry": "communication equipment",
+  "date": "2026-12-03"
+ },
+ "FAST": {
+  "status": "pass",
+  "reason": "debt 1%, cash 0%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "FCX": {
+  "status": "pass",
+  "reason": "debt 13%, cash 6%",
+  "industry": "copper",
+  "date": "2026-12-03"
+ },
+ "FDS": {
+  "status": "pass",
+  "reason": "debt 13%, cash 2%",
+  "industry": "financial data & stock exchanges",
+  "date": "2026-12-03"
+ },
+ "FELE": {
+  "status": "pass",
+  "reason": "debt 14%, cash 4%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "FERG": {
+  "status": "pass",
+  "reason": "debt 16%, cash 1%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "FFIV": {
+  "status": "pass",
+  "reason": "debt 1%, cash 7%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "FICO": {
+  "status": "fail",
+  "reason": "debt/mcap 38%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "FIX": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "FLEX": {
+  "status": "pass",
+  "reason": "debt 20%, cash 10%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "FLNC": {
+  "status": "fail",
+  "reason": "debt/mcap 47%; cash/mcap 32%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "FLS": {
+  "status": "pass",
+  "reason": "debt 20%, cash 7%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "FND": {
+  "status": "fail",
+  "reason": "debt/mcap 40%",
+  "industry": "home improvement retail",
+  "date": "2026-12-03"
+ },
+ "FOLD": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "FORM": {
+  "status": "pass",
+  "reason": "debt 0%, cash 6%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "FROG": {
+  "status": "pass",
+  "reason": "debt 1%, cash 6%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "FRPT": {
+  "status": "pass",
+  "reason": "debt 15%, cash 11%",
+  "industry": "packaged foods",
+  "date": "2026-12-03"
+ },
+ "FSLR": {
+  "status": "pass",
+  "reason": "debt 2%, cash 10%",
+  "industry": "solar",
+  "date": "2026-12-03"
+ },
+ "FSS": {
+  "status": "pass",
+  "reason": "debt 6%, cash 1%",
+  "industry": "farm & heavy construction machinery",
+  "date": "2026-12-03"
+ },
+ "FTI": {
+  "status": "pass",
+  "reason": "debt 5%, cash 4%",
+  "industry": "oil & gas equipment & services",
+  "date": "2026-12-03"
+ },
+ "FTNT": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "FTV": {
+  "status": "pass",
+  "reason": "debt 18%, cash 2%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "GAP": {
+  "status": "fail",
+  "reason": "debt/mcap 75%; cash/mcap 39%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "GDDY": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "GEHC": {
+  "status": "pass",
+  "reason": "debt 28%, cash 8%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "GEV": {
+  "status": "pass",
+  "reason": "debt 2%, cash 7%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "GFS": {
+  "status": "pass",
+  "reason": "debt 7%, cash 10%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "GGG": {
+  "status": "pass",
+  "reason": "debt 1%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "GH": {
+  "status": "pass",
+  "reason": "debt 7%, cash 5%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "GILD": {
+  "status": "pass",
+  "reason": "debt 12%, cash 4%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "GKOS": {
+  "status": "pass",
+  "reason": "debt 1%, cash 2%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "GLOB": {
+  "status": "pass",
+  "reason": "debt 25%, cash 8%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "GLW": {
+  "status": "pass",
+  "reason": "debt 9%, cash 2%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "GMED": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "GNRC": {
+  "status": "pass",
+  "reason": "debt 10%, cash 3%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "GNTX": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "GOLF": {
+  "status": "pass",
+  "reason": "debt 19%, cash 2%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "GPC": {
+  "status": "fail",
+  "reason": "debt/mcap 41%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "GRBK": {
+  "status": "pass",
+  "reason": "debt 15%, cash 4%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "GRMN": {
+  "status": "pass",
+  "reason": "debt 0%, cash 4%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "GSK": {
+  "status": "pass",
+  "reason": "debt 23%, cash 3%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "GVA": {
+  "status": "pass",
+  "reason": "debt 30%, cash 11%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "GWW": {
+  "status": "pass",
+  "reason": "debt 5%, cash 1%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "HALO": {
+  "status": "fail",
+  "reason": "debt/mcap 30%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "HCC": {
+  "status": "pass",
+  "reason": "debt 5%, cash 10%",
+  "industry": "coking coal",
+  "date": "2026-12-03"
+ },
+ "HD": {
+  "status": "pass",
+  "reason": "debt 18%, cash 1%",
+  "industry": "home improvement retail",
+  "date": "2026-12-03"
+ },
+ "HES": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "HIMS": {
+  "status": "fail",
+  "reason": "debt/mcap 44%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "HL": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "silver",
+  "date": "2026-12-03"
+ },
+ "HLN": {
+  "status": "pass",
+  "reason": "debt 20%, cash 2%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "HNI": {
+  "status": "fail",
+  "reason": "debt/mcap 46%",
+  "industry": "furnishings, fixtures & appliances",
+  "date": "2026-12-03"
+ },
+ "HOLX": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "HQY": {
+  "status": "pass",
+  "reason": "debt 12%, cash 3%",
+  "industry": "health information services",
+  "date": "2026-12-03"
+ },
+ "HRB": {
+  "status": "fail",
+  "reason": "debt/mcap 38%",
+  "industry": "personal services",
+  "date": "2026-12-03"
+ },
+ "HUBB": {
+  "status": "pass",
+  "reason": "debt 22%, cash 1%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "HUBG": {
+  "status": "fail",
+  "reason": "debt/mcap 36%",
+  "industry": "integrated freight & logistics",
+  "date": "2026-12-03"
+ },
+ "HUBS": {
+  "status": "pass",
+  "reason": "debt 2%, cash 14%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "HURN": {
+  "status": "pass",
+  "reason": "debt 30%, cash 1%",
+  "industry": "consulting services",
+  "date": "2026-12-03"
+ },
+ "HWKN": {
+  "status": "pass",
+  "reason": "debt 7%, cash 0%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "IBP": {
+  "status": "pass",
+  "reason": "debt 17%, cash 6%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "IBRX": {
+  "status": "pass",
+  "reason": "debt 22%, cash 6%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "ICLR": {
+  "status": "pass",
+  "reason": "debt 22%, cash 5%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "IDCC": {
+  "status": "pass",
+  "reason": "debt 5%, cash 17%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "IDXX": {
+  "status": "pass",
+  "reason": "debt 2%, cash 0%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "IESC": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "IEX": {
+  "status": "pass",
+  "reason": "debt 10%, cash 3%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "ILMN": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "IMO": {
+  "status": "pass",
+  "reason": "debt 7%, cash 5%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "INCY": {
+  "status": "pass",
+  "reason": "debt 0%, cash 16%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "INOD": {
+  "status": "pass",
+  "reason": "debt 0%, cash 14%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "INSP": {
+  "status": "pass",
+  "reason": "debt 2%, cash 20%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "INSW": {
+  "status": "pass",
+  "reason": "debt 13%, cash 9%",
+  "industry": "oil & gas midstream",
+  "date": "2026-12-03"
+ },
+ "INTA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 4%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "IOT": {
+  "status": "pass",
+  "reason": "debt 0%, cash 3%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "IPAR": {
+  "status": "pass",
+  "reason": "debt 5%, cash 5%",
+  "industry": "household & personal products",
+  "date": "2026-12-03"
+ },
+ "IR": {
+  "status": "pass",
+  "reason": "debt 14%, cash 4%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "IRTC": {
+  "status": "pass",
+  "reason": "debt 22%, cash 17%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "ISRG": {
+  "status": "pass",
+  "reason": "debt 0%, cash 3%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "IT": {
+  "status": "pass",
+  "reason": "debt 29%, cash 14%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "ITGR": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "ITRI": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "ITW": {
+  "status": "pass",
+  "reason": "debt 12%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "J": {
+  "status": "pass",
+  "reason": "debt 23%, cash 7%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "JBL": {
+  "status": "pass",
+  "reason": "debt 16%, cash 6%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "JCI": {
+  "status": "pass",
+  "reason": "debt 12%, cash 1%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "JNJ": {
+  "status": "pass",
+  "reason": "debt 7%, cash 3%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "KAI": {
+  "status": "pass",
+  "reason": "debt 13%, cash 4%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "KEX": {
+  "status": "pass",
+  "reason": "debt 17%, cash 1%",
+  "industry": "marine shipping",
+  "date": "2026-12-03"
+ },
+ "KEYS": {
+  "status": "pass",
+  "reason": "debt 5%, cash 6%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "KGC": {
+  "status": "pass",
+  "reason": "debt 3%, cash 11%",
+  "industry": "gold",
+  "date": "2026-12-03"
+ },
+ "KLAC": {
+  "status": "pass",
+  "reason": "debt 3%, cash 2%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "KN": {
+  "status": "pass",
+  "reason": "debt 5%, cash 2%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "KNF": {
+  "status": "fail",
+  "reason": "debt/mcap 53%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "KNSA": {
+  "status": "pass",
+  "reason": "debt 0%, cash 7%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "KNX": {
+  "status": "pass",
+  "reason": "debt 25%, cash 2%",
+  "industry": "trucking",
+  "date": "2026-12-03"
+ },
+ "KRYS": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "KTB": {
+  "status": "pass",
+  "reason": "debt 28%, cash 1%",
+  "industry": "apparel manufacturing",
+  "date": "2026-12-03"
+ },
+ "KVUE": {
+  "status": "pass",
+  "reason": "debt 22%, cash 3%",
+  "industry": "household & personal products",
+  "date": "2026-12-03"
+ },
+ "KYVO": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "KWR": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "LAUR": {
+  "status": "pass",
+  "reason": "debt 17%, cash 4%",
+  "industry": "education & training services",
+  "date": "2026-12-03"
+ },
+ "LB": {
+  "status": "pass",
+  "reason": "debt 12%, cash 0%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "LBRT": {
+  "status": "fail",
+  "reason": "debt/mcap 69%",
+  "industry": "oil & gas equipment & services",
+  "date": "2026-12-03"
+ },
+ "LECO": {
+  "status": "pass",
+  "reason": "debt 8%, cash 2%",
+  "industry": "tools & accessories",
+  "date": "2026-12-03"
+ },
+ "LEN": {
+  "status": "fail",
+  "reason": "debt/mcap 33%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "LFST": {
+  "status": "pass",
+  "reason": "debt 9%, cash 4%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "LFUS": {
+  "status": "pass",
+  "reason": "debt 7%, cash 8%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "LH": {
+  "status": "pass",
+  "reason": "debt 22%, cash 1%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "LII": {
+  "status": "pass",
+  "reason": "debt 17%, cash 0%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "LIN": {
+  "status": "pass",
+  "reason": "debt 11%, cash 2%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "LIVN": {
+  "status": "pass",
+  "reason": "debt 7%, cash 11%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "LLY": {
+  "status": "pass",
+  "reason": "debt 4%, cash 0%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "LMAT": {
+  "status": "pass",
+  "reason": "debt 11%, cash 24%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "LNTH": {
+  "status": "pass",
+  "reason": "debt 9%, cash 10%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "LOPE": {
+  "status": "pass",
+  "reason": "debt 4%, cash 6%",
+  "industry": "education & training services",
+  "date": "2026-12-03"
+ },
+ "LOW": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "home improvement retail",
+  "date": "2026-12-03"
+ },
+ "LPX": {
+  "status": "pass",
+  "reason": "debt 7%, cash 5%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "LRCX": {
+  "status": "pass",
+  "reason": "debt 1%, cash 3%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "LRN": {
+  "status": "pass",
+  "reason": "debt 18%, cash 23%",
+  "industry": "education & training services",
+  "date": "2026-12-03"
+ },
+ "LSCC": {
+  "status": "pass",
+  "reason": "debt 5%, cash 1%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "LSTR": {
+  "status": "pass",
+  "reason": "debt 3%, cash 6%",
+  "industry": "integrated freight & logistics",
+  "date": "2026-12-03"
+ },
+ "LTH": {
+  "status": "fail",
+  "reason": "debt/mcap 39%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "LULU": {
+  "status": "pass",
+  "reason": "debt 18%, cash 12%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "MANH": {
+  "status": "pass",
+  "reason": "debt 0%, cash 1%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "MAS": {
+  "status": "pass",
+  "reason": "debt 21%, cash 4%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "MASI": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "MATX": {
+  "status": "pass",
+  "reason": "debt 12%, cash 4%",
+  "industry": "marine shipping",
+  "date": "2026-12-03"
+ },
+ "MCHP": {
+  "status": "pass",
+  "reason": "debt 16%, cash 1%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "MCK": {
+  "status": "pass",
+  "reason": "debt 9%, cash 5%",
+  "industry": "medical distribution",
+  "date": "2026-12-03"
+ },
+ "MCO": {
+  "status": "pass",
+  "reason": "debt 9%, cash 2%",
+  "industry": "financial data & stock exchanges",
+  "date": "2026-12-03"
+ },
+ "MDB": {
+  "status": "pass",
+  "reason": "debt 0%, cash 11%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "MDT": {
+  "status": "pass",
+  "reason": "debt 24%, cash 7%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "MEDP": {
+  "status": "pass",
+  "reason": "debt 1%, cash 4%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "METC": {
+  "status": "fail",
+  "reason": "debt/mcap 99%; cash/mcap 49%",
+  "industry": "coking coal",
+  "date": "2026-12-03"
+ },
+ "MGEE": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "utilities - regulated electric",
+  "date": "2026-12-03"
+ },
+ "MGRC": {
+  "status": "pass",
+  "reason": "debt 20%, cash 0%",
+  "industry": "rental & leasing services",
+  "date": "2026-12-03"
+ },
+ "MGY": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "MHK": {
+  "status": "pass",
+  "reason": "debt 26%, cash 9%",
+  "industry": "furnishings, fixtures & appliances",
+  "date": "2026-12-03"
+ },
+ "MHO": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "MIR": {
+  "status": "pass",
+  "reason": "debt 25%, cash 8%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "MIRM": {
+  "status": "pass",
+  "reason": "debt 11%, cash 5%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "MLI": {
+  "status": "pass",
+  "reason": "debt 0%, cash 13%",
+  "industry": "metal fabrication",
+  "date": "2026-12-03"
+ },
+ "MLM": {
+  "status": "fail",
+  "reason": "debt/mcap 34%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "MMM": {
+  "status": "pass",
+  "reason": "debt 16%, cash 7%",
+  "industry": "conglomerates",
+  "date": "2026-12-03"
+ },
+ "MMSI": {
+  "status": "pass",
+  "reason": "debt 17%, cash 10%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "MMYT": {
+  "status": "pass",
+  "reason": "debt 30%, cash 16%",
+  "industry": "travel services",
+  "date": "2026-12-03"
+ },
+ "MOD": {
+  "status": "pass",
+  "reason": "debt 11%, cash 2%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "MPWR": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "MRK": {
+  "status": "pass",
+  "reason": "debt 15%, cash 3%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "MRUS": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "MRVL": {
+  "status": "pass",
+  "reason": "debt 4%, cash 3%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "MSA": {
+  "status": "pass",
+  "reason": "debt 16%, cash 3%",
+  "industry": "security & protection services",
+  "date": "2026-12-03"
+ },
+ "MSCI": {
+  "status": "pass",
+  "reason": "debt 15%, cash 1%",
+  "industry": "financial data & stock exchanges",
+  "date": "2026-12-03"
+ },
+ "MSM": {
+  "status": "pass",
+  "reason": "debt 8%, cash 1%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "MTD": {
+  "status": "pass",
+  "reason": "debt 6%, cash 0%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "MTRN": {
+  "status": "pass",
+  "reason": "debt 10%, cash 0%",
+  "industry": "other industrial metals & mining",
+  "date": "2026-12-03"
+ },
+ "MTSI": {
+  "status": "pass",
+  "reason": "debt 2%, cash 4%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "MTZ": {
+  "status": "pass",
+  "reason": "debt 30%, cash 3%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "MU": {
+  "status": "pass",
+  "reason": "debt 1%, cash 5%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "MWA": {
+  "status": "pass",
+  "reason": "debt 13%, cash 15%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "MYRG": {
+  "status": "pass",
+  "reason": "debt 6%, cash 1%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "NBIX": {
+  "status": "pass",
+  "reason": "debt 3%, cash 4%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "NDSN": {
+  "status": "pass",
+  "reason": "debt 10%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "NET": {
+  "status": "pass",
+  "reason": "debt 3%, cash 4%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "NEU": {
+  "status": "pass",
+  "reason": "debt 14%, cash 1%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "NN": {
+  "status": "pass",
+  "reason": "debt 1%, cash 13%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "NOVT": {
+  "status": "pass",
+  "reason": "debt 18%, cash 3%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "NOW": {
+  "status": "pass",
+  "reason": "debt 9%, cash 5%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "NPO": {
+  "status": "pass",
+  "reason": "debt 9%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "NSIT": {
+  "status": "fail",
+  "reason": "debt/mcap 36%",
+  "industry": "electronics & computer distribution",
+  "date": "2026-12-03"
+ },
+ "NTAP": {
+  "status": "pass",
+  "reason": "debt 7%, cash 10%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "NTRA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 2%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "NUE": {
+  "status": "pass",
+  "reason": "debt 12%, cash 6%",
+  "industry": "steel",
+  "date": "2026-12-03"
+ },
+ "NVO": {
+  "status": "fail",
+  "reason": "debt/mcap 73%",
+  "industry": "drug manufacturers - general",
+  "date": "2026-12-03"
+ },
+ "NVR": {
+  "status": "pass",
+  "reason": "debt 7%, cash 7%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "NVT": {
+  "status": "pass",
+  "reason": "debt 12%, cash 6%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "NXPI": {
+  "status": "pass",
+  "reason": "debt 15%, cash 6%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "NXT": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "solar",
+  "date": "2026-12-03"
+ },
+ "ODFL": {
+  "status": "pass",
+  "reason": "debt 0%, cash 1%",
+  "industry": "trucking",
+  "date": "2026-12-03"
+ },
+ "OKTA": {
+  "status": "pass",
+  "reason": "debt 0%, cash 5%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "ON": {
+  "status": "pass",
+  "reason": "debt 17%, cash 16%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "ONON": {
+  "status": "pass",
+  "reason": "debt 7%, cash 13%",
+  "industry": "footwear & accessories",
+  "date": "2026-12-03"
+ },
+ "ONTO": {
+  "status": "pass",
+  "reason": "debt 15%, cash 13%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "OPCH": {
+  "status": "pass",
+  "reason": "debt 27%, cash 6%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "ORLY": {
+  "status": "pass",
+  "reason": "debt 14%, cash 0%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "OS": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "OSIS": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "OSW": {
+  "status": "pass",
+  "reason": "debt 2%, cash 1%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "OTIS": {
+  "status": "pass",
+  "reason": "debt 29%, cash 3%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "PACS": {
+  "status": "fail",
+  "reason": "debt/mcap 47%",
+  "industry": "medical care facilities",
+  "date": "2026-12-03"
+ },
+ "PAWN": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "PATH": {
+  "status": "pass",
+  "reason": "debt 1%, cash 21%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "PAY": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "PCOR": {
+  "status": "pass",
+  "reason": "debt 8%, cash 5%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "PECO": {
+  "status": "fail",
+  "reason": "debt/mcap 45%",
+  "industry": "reit - retail",
+  "date": "2026-12-03"
+ },
+ "PEGA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 6%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "PEN": {
+  "status": "pass",
+  "reason": "debt 2%, cash 5%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "PHM": {
+  "status": "pass",
+  "reason": "debt 10%, cash 6%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "PI": {
+  "status": "pass",
+  "reason": "debt 4%, cash 2%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "PKG": {
+  "status": "pass",
+  "reason": "debt 20%, cash 3%",
+  "industry": "packaging & containers",
+  "date": "2026-12-03"
+ },
+ "PLNT": {
+  "status": "fail",
+  "reason": "debt/mcap 73%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "PLUS": {
+  "status": "pass",
+  "reason": "debt 6%, cash 14%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "PLXS": {
+  "status": "pass",
+  "reason": "debt 5%, cash 5%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "PNR": {
+  "status": "pass",
+  "reason": "debt 15%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "PODD": {
+  "status": "pass",
+  "reason": "debt 11%, cash 6%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "POOL": {
+  "status": "pass",
+  "reason": "debt 20%, cash 1%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "POWL": {
+  "status": "pass",
+  "reason": "debt 0%, cash 13%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "POWI": {
+  "status": "pass",
+  "reason": "debt 0%, cash 12%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "PPG": {
+  "status": "pass",
+  "reason": "debt 27%, cash 6%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "PRIM": {
+  "status": "fail",
+  "reason": "debt/mcap 33%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "PSTG": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "PTC": {
+  "status": "pass",
+  "reason": "debt 8%, cash 1%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "PWR": {
+  "status": "pass",
+  "reason": "debt 7%, cash 2%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "QBTS": {
+  "status": "pass",
+  "reason": "debt 1%, cash 12%",
+  "industry": "computer hardware",
+  "date": "2026-12-03"
+ },
+ "QCOM": {
+  "status": "pass",
+  "reason": "debt 9%, cash 4%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "QGEN": {
+  "status": "pass",
+  "reason": "debt 16%, cash 8%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "QLYS": {
+  "status": "pass",
+  "reason": "debt 1%, cash 6%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "QRVO": {
+  "status": "pass",
+  "reason": "debt 15%, cash 13%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "RARE": {
+  "status": "fail",
+  "reason": "debt/mcap 62%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "RBA": {
+  "status": "pass",
+  "reason": "debt 28%, cash 3%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "RBC": {
+  "status": "pass",
+  "reason": "debt 5%, cash 1%",
+  "industry": "tools & accessories",
+  "date": "2026-12-03"
+ },
+ "RBRK": {
+  "status": "pass",
+  "reason": "debt 5%, cash 7%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "RELX": {
+  "status": "pass",
+  "reason": "debt 13%, cash 0%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "RELY": {
+  "status": "pass",
+  "reason": "debt 1%, cash 14%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "REVG": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "RGEN": {
+  "status": "pass",
+  "reason": "debt 6%, cash 8%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "RHI": {
+  "status": "pass",
+  "reason": "debt 6%, cash 9%",
+  "industry": "staffing & employment services",
+  "date": "2026-12-03"
+ },
+ "RIO": {
+  "status": "pass",
+  "reason": "debt 18%, cash 7%",
+  "industry": "other industrial metals & mining",
+  "date": "2026-12-03"
+ },
+ "RMBS": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "RMD": {
+  "status": "pass",
+  "reason": "debt 2%, cash 3%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "ROCK": {
+  "status": "fail",
+  "reason": "debt/mcap 151%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "ROK": {
+  "status": "pass",
+  "reason": "debt 8%, cash 1%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "ROL": {
+  "status": "pass",
+  "reason": "debt 6%, cash 1%",
+  "industry": "personal services",
+  "date": "2026-12-03"
+ },
+ "ROP": {
+  "status": "pass",
+  "reason": "debt 20%, cash 1%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "RPM": {
+  "status": "pass",
+  "reason": "debt 20%, cash 2%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "RS": {
+  "status": "pass",
+  "reason": "debt 9%, cash 1%",
+  "industry": "steel",
+  "date": "2026-12-03"
+ },
+ "RSG": {
+  "status": "pass",
+  "reason": "debt 19%, cash 0%",
+  "industry": "waste management",
+  "date": "2026-12-03"
+ },
+ "RSW": {
+  "status": "check",
+  "reason": "no fundamentals data",
+  "industry": "",
+  "date": "2026-12-03"
+ },
+ "RVTY": {
+  "status": "pass",
+  "reason": "debt 16%, cash 3%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "RXO": {
+  "status": "pass",
+  "reason": "debt 15%, cash 1%",
+  "industry": "trucking",
+  "date": "2026-12-03"
+ },
+ "RYN": {
+  "status": "fail",
+  "reason": "debt/mcap 31%",
+  "industry": "reit - specialty",
+  "date": "2026-12-03"
+ },
+ "SAIA": {
+  "status": "pass",
+  "reason": "debt 3%, cash 2%",
+  "industry": "trucking",
+  "date": "2026-12-03"
+ },
+ "SANM": {
+  "status": "pass",
+  "reason": "debt 27%, cash 19%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "SCCO": {
+  "status": "pass",
+  "reason": "debt 7%, cash 6%",
+  "industry": "copper",
+  "date": "2026-12-03"
+ },
+ "SHEL": {
+  "status": "pass",
+  "reason": "debt 28%, cash 13%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "SHOO": {
+  "status": "pass",
+  "reason": "debt 15%, cash 3%",
+  "industry": "footwear & accessories",
+  "date": "2026-12-03"
+ },
+ "SHOP": {
+  "status": "pass",
+  "reason": "debt 0%, cash 3%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "SHW": {
+  "status": "pass",
+  "reason": "debt 17%, cash 0%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "SIG": {
+  "status": "fail",
+  "reason": "debt/mcap 32%",
+  "industry": "luxury goods",
+  "date": "2026-12-03"
+ },
+ "SITE": {
+  "status": "pass",
+  "reason": "debt 22%, cash 2%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "SKY": {
+  "status": "pass",
+  "reason": "debt 2%, cash 14%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "SLAB": {
+  "status": "pass",
+  "reason": "debt 0%, cash 6%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "SLB": {
+  "status": "pass",
+  "reason": "debt 18%, cash 5%",
+  "industry": "oil & gas equipment & services",
+  "date": "2026-12-03"
+ },
+ "SMCI": {
+  "status": "fail",
+  "reason": "debt/mcap 54%; cash/mcap 40%",
+  "industry": "computer hardware",
+  "date": "2026-12-03"
+ },
+ "SMTC": {
+  "status": "pass",
+  "reason": "debt 5%, cash 2%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "SN": {
+  "status": "pass",
+  "reason": "debt 3%, cash 1%",
+  "industry": "furnishings, fixtures & appliances",
+  "date": "2026-12-03"
+ },
+ "SNPS": {
+  "status": "pass",
+  "reason": "debt 13%, cash 4%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "SONO": {
+  "status": "pass",
+  "reason": "debt 3%, cash 10%",
+  "industry": "consumer electronics",
+  "date": "2026-12-03"
+ },
+ "SPGI": {
+  "status": "pass",
+  "reason": "debt 10%, cash 2%",
+  "industry": "financial data & stock exchanges",
+  "date": "2026-12-03"
+ },
+ "SPSC": {
+  "status": "pass",
+  "reason": "debt 0%, cash 7%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "SPXC": {
+  "status": "pass",
+  "reason": "debt 17%, cash 2%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "SRPT": {
+  "status": "fail",
+  "reason": "debt/mcap 67%; cash/mcap 54%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "SSD": {
+  "status": "pass",
+  "reason": "debt 5%, cash 6%",
+  "industry": "lumber & wood production",
+  "date": "2026-12-03"
+ },
+ "SSRM": {
+  "status": "fail",
+  "reason": "cash/mcap 32%",
+  "industry": "gold",
+  "date": "2026-12-03"
+ },
+ "STE": {
+  "status": "pass",
+  "reason": "debt 8%, cash 2%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "STM": {
+  "status": "pass",
+  "reason": "debt 9%, cash 13%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "STRL": {
+  "status": "pass",
+  "reason": "debt 2%, cash 2%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "STRA": {
+  "status": "pass",
+  "reason": "debt 9%, cash 12%",
+  "industry": "education & training services",
+  "date": "2026-12-03"
+ },
+ "STVN": {
+  "status": "pass",
+  "reason": "debt 12%, cash 3%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "STX": {
+  "status": "pass",
+  "reason": "debt 2%, cash 1%",
+  "industry": "computer hardware",
+  "date": "2026-12-03"
+ },
+ "SU": {
+  "status": "pass",
+  "reason": "debt 18%, cash 10%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "SUPN": {
+  "status": "pass",
+  "reason": "debt 8%, cash 5%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "SXI": {
+  "status": "pass",
+  "reason": "debt 21%, cash 5%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "SXT": {
+  "status": "pass",
+  "reason": "debt 15%, cash 1%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "SYK": {
+  "status": "pass",
+  "reason": "debt 13%, cash 3%",
+  "industry": "medical devices",
+  "date": "2026-12-03"
+ },
+ "SYNA": {
+  "status": "pass",
+  "reason": "debt 19%, cash 8%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "TARS": {
+  "status": "pass",
+  "reason": "debt 2%, cash 7%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "TDC": {
+  "status": "pass",
+  "reason": "debt 3%, cash 13%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "TDW": {
+  "status": "pass",
+  "reason": "debt 22%, cash 10%",
+  "industry": "oil & gas equipment & services",
+  "date": "2026-12-03"
+ },
+ "TEAM": {
+  "status": "pass",
+  "reason": "debt 3%, cash 3%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "TECH": {
+  "status": "pass",
+  "reason": "debt 2%, cash 3%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "TEM": {
+  "status": "pass",
+  "reason": "debt 11%, cash 5%",
+  "industry": "health information services",
+  "date": "2026-12-03"
+ },
+ "TENB": {
+  "status": "pass",
+  "reason": "debt 15%, cash 9%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "TER": {
+  "status": "pass",
+  "reason": "debt 0%, cash 1%",
+  "industry": "semiconductor equipment & materials",
+  "date": "2026-12-03"
+ },
+ "TFX": {
+  "status": "pass",
+  "reason": "debt 26%, cash 7%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "TGLS": {
+  "status": "pass",
+  "reason": "debt 12%, cash 4%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "TGTX": {
+  "status": "pass",
+  "reason": "debt 7%, cash 5%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "THO": {
+  "status": "pass",
+  "reason": "debt 25%, cash 13%",
+  "industry": "recreational vehicles",
+  "date": "2026-12-03"
+ },
+ "TJX": {
+  "status": "pass",
+  "reason": "debt 9%, cash 3%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "TOL": {
+  "status": "pass",
+  "reason": "debt 22%, cash 8%",
+  "industry": "residential construction",
+  "date": "2026-12-03"
+ },
+ "TOST": {
+  "status": "pass",
+  "reason": "debt 0%, cash 9%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "TPC": {
+  "status": "pass",
+  "reason": "debt 9%, cash 21%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "TPL": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "oil & gas e&p",
+  "date": "2026-12-03"
+ },
+ "TPR": {
+  "status": "pass",
+  "reason": "debt 17%, cash 3%",
+  "industry": "luxury goods",
+  "date": "2026-12-03"
+ },
+ "TREX": {
+  "status": "pass",
+  "reason": "debt 4%, cash 0%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "TRMB": {
+  "status": "pass",
+  "reason": "debt 12%, cash 2%",
+  "industry": "scientific & technical instruments",
+  "date": "2026-12-03"
+ },
+ "TRNO": {
+  "status": "pass",
+  "reason": "debt 13%, cash 1%",
+  "industry": "reit - industrial",
+  "date": "2026-12-03"
+ },
+ "TSCO": {
+  "status": "fail",
+  "reason": "debt/mcap 35%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "TSLA": {
+  "status": "pass",
+  "reason": "debt 1%, cash 3%",
+  "industry": "auto manufacturers",
+  "date": "2026-12-03"
+ },
+ "TSM": {
+  "status": "fail",
+  "reason": "debt/mcap 55%; cash/mcap 206%",
+  "industry": "semiconductors",
+  "date": "2026-12-03"
+ },
+ "TT": {
+  "status": "pass",
+  "reason": "debt 4%, cash 1%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "TTD": {
+  "status": "pass",
+  "reason": "debt 8%, cash 24%",
+  "industry": "advertising agencies",
+  "date": "2026-12-03"
+ },
+ "TTEK": {
+  "status": "pass",
+  "reason": "debt 12%, cash 2%",
+  "industry": "engineering & construction",
+  "date": "2026-12-03"
+ },
+ "TVTX": {
+  "status": "pass",
+  "reason": "debt 11%, cash 9%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "TWLO": {
+  "status": "pass",
+  "reason": "debt 4%, cash 10%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "TWST": {
+  "status": "pass",
+  "reason": "debt 1%, cash 7%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "TYL": {
+  "status": "pass",
+  "reason": "debt 9%, cash 5%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "UBER": {
+  "status": "pass",
+  "reason": "debt 13%, cash 8%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "UFPI": {
+  "status": "pass",
+  "reason": "debt 9%, cash 16%",
+  "industry": "lumber & wood production",
+  "date": "2026-12-03"
+ },
+ "UI": {
+  "status": "pass",
+  "reason": "debt 0%, cash 2%",
+  "industry": "communication equipment",
+  "date": "2026-12-03"
+ },
+ "ULS": {
+  "status": "pass",
+  "reason": "debt 6%, cash 6%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "ULTA": {
+  "status": "pass",
+  "reason": "debt 9%, cash 1%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "UNF": {
+  "status": "pass",
+  "reason": "debt 2%, cash 5%",
+  "industry": "specialty business services",
+  "date": "2026-12-03"
+ },
+ "UNP": {
+  "status": "pass",
+  "reason": "debt 17%, cash 2%",
+  "industry": "railroads",
+  "date": "2026-12-03"
+ },
+ "UPS": {
+  "status": "fail",
+  "reason": "debt/mcap 30%",
+  "industry": "integrated freight & logistics",
+  "date": "2026-12-03"
+ },
+ "UPWK": {
+  "status": "fail",
+  "reason": "cash/mcap 31%",
+  "industry": "internet content & information",
+  "date": "2026-12-03"
+ },
+ "URBN": {
+  "status": "pass",
+  "reason": "debt 21%, cash 12%",
+  "industry": "apparel retail",
+  "date": "2026-12-03"
+ },
+ "URI": {
+  "status": "pass",
+  "reason": "debt 22%, cash 0%",
+  "industry": "rental & leasing services",
+  "date": "2026-12-03"
+ },
+ "USLM": {
+  "status": "pass",
+  "reason": "debt 0%, cash 14%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "VC": {
+  "status": "pass",
+  "reason": "debt 21%, cash 21%",
+  "industry": "auto parts",
+  "date": "2026-12-03"
+ },
+ "VCYT": {
+  "status": "pass",
+  "reason": "debt 2%, cash 15%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "VERX": {
+  "status": "pass",
+  "reason": "debt 11%, cash 7%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "VICR": {
+  "status": "pass",
+  "reason": "debt 0%, cash 7%",
+  "industry": "electronic components",
+  "date": "2026-12-03"
+ },
+ "VITL": {
+  "status": "fail",
+  "reason": "debt/mcap 46%",
+  "industry": "farm products",
+  "date": "2026-12-03"
+ },
+ "VLO": {
+  "status": "pass",
+  "reason": "debt 11%, cash 10%",
+  "industry": "oil & gas refining & marketing",
+  "date": "2026-12-03"
+ },
+ "VLTO": {
+  "status": "pass",
+  "reason": "debt 11%, cash 6%",
+  "industry": "pollution & treatment controls",
+  "date": "2026-12-03"
+ },
+ "VMC": {
+  "status": "pass",
+  "reason": "debt 14%, cash 0%",
+  "industry": "building materials",
+  "date": "2026-12-03"
+ },
+ "VMI": {
+  "status": "pass",
+  "reason": "debt 11%, cash 1%",
+  "industry": "conglomerates",
+  "date": "2026-12-03"
+ },
+ "VNET": {
+  "status": "fail",
+  "reason": "debt/mcap 4788%; cash/mcap 894%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "VOD": {
+  "status": "fail",
+  "reason": "debt/mcap 187%; cash/mcap 36%",
+  "industry": "telecom services",
+  "date": "2026-12-03"
+ },
+ "VRRM": {
+  "status": "fail",
+  "reason": "debt/mcap 521%; cash/mcap 70%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "VRSN": {
+  "status": "pass",
+  "reason": "debt 6%, cash 2%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "VRT": {
+  "status": "pass",
+  "reason": "debt 4%, cash 5%",
+  "industry": "electrical equipment & parts",
+  "date": "2026-12-03"
+ },
+ "VRTX": {
+  "status": "pass",
+  "reason": "debt 5%, cash 5%",
+  "industry": "biotechnology",
+  "date": "2026-12-03"
+ },
+ "VVV": {
+  "status": "fail",
+  "reason": "debt/mcap 48%",
+  "industry": "auto & truck dealerships",
+  "date": "2026-12-03"
+ },
+ "WAB": {
+  "status": "pass",
+  "reason": "debt 13%, cash 1%",
+  "industry": "railroads",
+  "date": "2026-12-03"
+ },
+ "WAT": {
+  "status": "pass",
+  "reason": "debt 6%, cash 1%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "WAY": {
+  "status": "pass",
+  "reason": "debt 28%, cash 5%",
+  "industry": "health information services",
+  "date": "2026-12-03"
+ },
+ "WCN": {
+  "status": "pass",
+  "reason": "debt 22%, cash 0%",
+  "industry": "waste management",
+  "date": "2026-12-03"
+ },
+ "WDAY": {
+  "status": "pass",
+  "reason": "debt 15%, cash 14%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "WDFC": {
+  "status": "pass",
+  "reason": "debt 3%, cash 2%",
+  "industry": "specialty chemicals",
+  "date": "2026-12-03"
+ },
+ "WELL": {
+  "status": "pass",
+  "reason": "debt 12%, cash 1%",
+  "industry": "reit - healthcare facilities",
+  "date": "2026-12-03"
+ },
+ "WGS": {
+  "status": "pass",
+  "reason": "debt 11%, cash 9%",
+  "industry": "diagnostics & research",
+  "date": "2026-12-03"
+ },
+ "WHD": {
+  "status": "pass",
+  "reason": "debt 1%, cash 7%",
+  "industry": "oil & gas equipment & services",
+  "date": "2026-12-03"
+ },
+ "WIT": {
+  "status": "fail",
+  "reason": "debt/mcap 1037%; cash/mcap 2043%",
+  "industry": "information technology services",
+  "date": "2026-12-03"
+ },
+ "WK": {
+  "status": "pass",
+  "reason": "debt 19%, cash 22%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "WMS": {
+  "status": "pass",
+  "reason": "debt 20%, cash 2%",
+  "industry": "building products & equipment",
+  "date": "2026-12-03"
+ },
+ "WRBY": {
+  "status": "pass",
+  "reason": "debt 9%, cash 10%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "WSM": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "specialty retail",
+  "date": "2026-12-03"
+ },
+ "WSO": {
+  "status": "pass",
+  "reason": "debt 4%, cash 5%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "WST": {
+  "status": "pass",
+  "reason": "debt 1%, cash 2%",
+  "industry": "medical instruments & supplies",
+  "date": "2026-12-03"
+ },
+ "WTS": {
+  "status": "pass",
+  "reason": "debt 2%, cash 4%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "WWD": {
+  "status": "pass",
+  "reason": "debt 7%, cash 2%",
+  "industry": "aerospace & defense",
+  "date": "2026-12-03"
+ },
+ "WY": {
+  "status": "fail",
+  "reason": "debt/mcap 36%",
+  "industry": "reit - specialty",
+  "date": "2026-12-03"
+ },
+ "XMTR": {
+  "status": "pass",
+  "reason": "debt 5%, cash 8%",
+  "industry": "industrial distribution",
+  "date": "2026-12-03"
+ },
+ "XOM": {
+  "status": "pass",
+  "reason": "debt 5%, cash 2%",
+  "industry": "oil & gas integrated",
+  "date": "2026-12-03"
+ },
+ "XPO": {
+  "status": "pass",
+  "reason": "debt 17%, cash 1%",
+  "industry": "trucking",
+  "date": "2026-12-03"
+ },
+ "XYL": {
+  "status": "pass",
+  "reason": "debt 13%, cash 3%",
+  "industry": "specialty industrial machinery",
+  "date": "2026-12-03"
+ },
+ "YETI": {
+  "status": "pass",
+  "reason": "debt 8%, cash 3%",
+  "industry": "leisure",
+  "date": "2026-12-03"
+ },
+ "YOU": {
+  "status": "pass",
+  "reason": "debt 1%, cash 8%",
+  "industry": "software - application",
+  "date": "2026-12-03"
+ },
+ "ZBRA": {
+  "status": "pass",
+  "reason": "debt 18%, cash 1%",
+  "industry": "communication equipment",
+  "date": "2026-12-03"
+ },
+ "ZETA": {
+  "status": "pass",
+  "reason": "debt 3%, cash 4%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "ZS": {
+  "status": "pass",
+  "reason": "debt 4%, cash 8%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
+ },
+ "ZTS": {
+  "status": "pass",
+  "reason": "debt 29%, cash 5%",
+  "industry": "drug manufacturers - specialty & generic",
+  "date": "2026-12-03"
+ },
+ "ZWS": {
+  "status": "pass",
+  "reason": "debt 7%, cash 4%",
+  "industry": "pollution & treatment controls",
+  "date": "2026-12-03"
+ },
+ "PANW": {
+  "status": "pass",
+  "reason": "debt 1%, cash 1%",
+  "industry": "software - infrastructure",
+  "date": "2026-12-03"
  }
 }
