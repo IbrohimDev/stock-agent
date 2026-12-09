@@ -46,6 +46,11 @@ jobs:
             python scanner.py
           fi
 
+      - name: Update Notion trade watchlist
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python watchlist.py
+
       - name: Save report
         if: always()
         uses: actions/upload-artifact@v4

@@ -605,6 +605,10 @@ def main():
     results, context, missing, excluded = run(tickers)
     path, full, near = write_report(results, context, missing, excluded)
     print(f"\n{context}\nFull matches: {len(full)}   Almost: {len(near)}\nReport: {path.resolve()}")
+    # hand today's full matches to watchlist.py (Notion Trade Watchlist)
+    Path(REPORT_DIR, "matches.json").write_text(json.dumps(
+        [{"ticker": r["ticker"], "strategy": r["strategy"],
+          "halal": r["halal"].get("status", "check"), "risk": r["risk"]} for r in full], indent=1))
     send_telegram(context, full, near)
     if args.open:
         webbrowser.open(path.resolve().as_uri())
