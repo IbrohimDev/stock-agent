@@ -1,1 +1,2 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
+XOM,Watching,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,163.9,0.0,,,,,,,2026-12-09,2026-12-09: new Manual setup
