@@ -15,17 +15,20 @@ This folder is the user's halal stock-analysis workspace. All rules come from th
 When the user asks about the daily scan's results ("what matched today?"), read the newest report
 in `reports/` and offer to run `/analyze` on the full matches.
 
-- `watchlist.py`: the Notion **Trade Watchlist** database (Trading → Trade Watchlist,
-  data source `collection://431786d6-ca13-8175-97ec-000bf7468f4c`). The daily workflow adds full
-  matches (Entry, Stop loss, Take profit) and moves Status: Watching → Entry hit → Bought (set by the
-  user) → Target hit / Stopped out, or Cancelled. When the user asks to add a stock, run
-  `python watchlist.py add TICKER [entry]` or create the row with the Notion tools using the
-  numbers from `analyze.py TICKER risk`. Setup: `WATCHLIST-SETUP.md`.
+- `watchlist.py`: the **Trade Watchlist** in `trades.csv` (readable table: `TRADES.md`). The daily
+  workflow adds full matches (entry, stop, target), checks prices and sends Telegram alerts:
+  Watching → Entry hit → Bought → "SELL: target" / "SELL: stop" → Closed, or Cancelled.
+  The user reports trades in chat; update the file with the matching command, then commit and push:
+  - "I bought NVDA at 182 (5 shares)" → `python watchlist.py bought NVDA 182 5`
+  - "I sold NVDA at 195" → `python watchlist.py close NVDA 195`
+  - "watch AMD at 150" → `python watchlist.py add AMD 150`; "stop watching AMD" → `python watchlist.py cancel AMD`
+  - "what am I holding / watching?" → `python watchlist.py show`
+  Run `git pull --rebase` first, because the daily bot also commits to these files.
 - `ibkr.py`: **read-only** Interactive Brokers connection (IB Gateway on port 4002, paper by default).
   When it's running, `analyze.py` uses IBKR prices plus the real capital and positions;
   `python analyze.py portfolio` checks the 25% / cash / correlation rules. Setup: `IBKR-SETUP.md`.
   Never add order-placing code to this project.
 
 The user's market is US stocks. The user has no trading capital yet (`CAPITAL = None` in
-`scanner.py`); with IB Gateway running, the paper account's value is used instead. Never place trades, and never recommend margin, short selling, options or day
+`scanner.py`); with IB Gateway running, the paper account's value is used instead. Never place trades yourself (only record what the user says they did), and never recommend margin, short selling, options or day
 trading, which are not halal per the user's rules.
