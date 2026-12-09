@@ -48,7 +48,7 @@ In the `stock-agent` folder:
 
 ```bash
 git pull
-pip3 install -r requirements.txt
+pip install -r requirements.txt -r requirements-ibkr.txt
 python3 ibkr.py NVDA
 ```
 

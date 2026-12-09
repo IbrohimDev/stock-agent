@@ -1,0 +1,2 @@
+# Optional: read-only Interactive Brokers connection (IBKR-SETUP.md). Needs Python 3.10+.
+ib_async>=1.0
