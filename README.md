@@ -38,6 +38,19 @@ what matched today?      → reads today's scan report
 
 The agents get their numbers from `analyze.py`, so the prices and indicators are exact rather than guessed.
 
+## Candlestick confirmation (Steve Nison)
+
+`candles.py` detects Nison's patterns (Hammer, Engulfing, Harami, Piercing Line, Morning/Evening Star,
+Three White Soldiers / Black Crows, Rising/Falling Three Methods, Shooting Star, Hanging Man, Dark Cloud
+Cover and more). They are used **only as extra confirmation** of your Breakout / Pullback / Reversal setups:
+
+- A bullish pattern counts only **at a key level** (support zone, old resistance, EMA 20/50).
+- Confirmed setups are marked **🕯** in the report and on Telegram, with a Nison entry
+  (**buy above the pattern high**) and invalidation (**below the pattern low**).
+- On stocks you hold, a bearish pattern sends a **⚠️ warning**. Your stop and target still decide.
+
+`python candles.py NVDA` shows the last 10 days of patterns for any stock.
+
 ## 1. Install (one time)
 
 You need Python 3.10 or newer.

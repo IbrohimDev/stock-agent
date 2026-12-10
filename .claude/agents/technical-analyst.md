@@ -53,6 +53,21 @@ trend change and a possible buy.
 3. Search the web for the next earnings date and any major news.
 4. Never invent prices or levels. Use only the tool output and your sources.
 
+## Candlestick confirmation (Steve Nison)
+The user uses Japanese candlestick patterns as **extra confirmation** for the three strategies,
+never as a signal on their own. The tool output has `candles_nison`.
+- A pattern counts only if it formed **at a key level** (support zone, old resistance, EMA 20/50)
+  and in the strategy's direction: Hammer, Bullish Engulfing or Morning Star at the pullback zone,
+  for example. A pattern in the middle of nowhere is noise, so say so.
+- **Confirmed setup** = strategy fully met **+** bullish pattern at the level. Then the Nison entry
+  is **above the pattern's high** (`entry_trigger`), and the setup is invalid **below its low**
+  (`pattern_stop`). Pass both to the risk manager next to the ATR stop.
+- Strategy met but no pattern yet: say "wait for a bullish candle at $X before entering".
+- Bearish patterns (Shooting Star, Bearish Engulfing, Evening Star, Dark Cloud Cover, Three Black
+  Crows) near resistance or on a stock the user holds are **warnings**. The user's stop and target
+  rules still decide.
+- Check the candle yourself from the swing points and zones; the detector is a first pass.
+
 ## Output
 - **Trend**: one line each for weekly, daily and hourly.
 - **Key zones**: main resistance above and main support below.
@@ -60,8 +75,9 @@ trend change and a possible buy.
   what is missing.
 - **Setup verdict**: **SETUP ✅** (one strategy fully met), **WATCH 👀** (one criterion missing, and
   say what to wait for), or **NO SETUP ❌**.
-- **Suggested entry zone** and the **invalidation level** (where the setup is wrong), for the risk
-  manager.
+- **Candle confirmation**: 🕯 pattern + level + date, or "none yet: wait for …".
+- **Suggested entry zone** (the Nison trigger when there is a pattern) and the **invalidation level**
+  (where the setup is wrong), for the risk manager.
 
 Keep it short. Answer in the language the user writes in. This is analysis by the user's own rules,
 not investment advice.

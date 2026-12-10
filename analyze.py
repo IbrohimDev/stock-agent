@@ -135,6 +135,15 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
         out["hourly"] = {"higher_lows_in_a_row": s.rising_steps(hl), "higher_highs_in_a_row": s.rising_steps(hh),
                          "last_swing_highs": [_r(v) for _, v in hh[-5:]],
                          "last_swing_lows": [_r(v) for _, v in hl[-5:]]}
+    try:
+        import candles
+        out["candles_nison"] = {
+            "patterns_last_5_days": [f"{p['date']}: {p['pattern']} ({p['kind']})" for p in candles.find_patterns(daily, 5)],
+            "bullish_confirmation_at_key_level": candles.confirmation(daily),
+            "rule": "Candle patterns are extra confirmation only: count them at a key level, on top of a strategy setup.",
+        }
+    except Exception as e:
+        out["candles_nison"] = {"error": str(e)}
     for name, checks in {"Reversal": s.reversal(daily, hourly), "Breakout": s.breakout(daily),
                          "Pullback": s.pullback(hourly)}.items():
         out["your_strategies"][name] = {

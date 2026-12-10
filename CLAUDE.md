@@ -24,6 +24,10 @@ in `reports/` and offer to run `/analyze` on the full matches.
   - "watch AMD at 150" → `python watchlist.py add AMD 150`; "stop watching AMD" → `python watchlist.py cancel AMD`
   - "what am I holding / watching?" → `python watchlist.py show`
   Run `git pull --rebase` first, because the daily bot also commits to these files.
+- `candles.py`: Steve Nison candlestick patterns, used **only as extra confirmation** at key levels.
+  The scan marks confirmed setups with 🕯 and gives a Nison entry (above the pattern high) and stop
+  (below the pattern low); bearish patterns on held stocks send ⚠️ warnings. `python candles.py NVDA`
+  shows recent patterns.
 - `ibkr.py`: **read-only** Interactive Brokers connection (IB Gateway on port 4002, paper by default).
   When it's running, `analyze.py` uses IBKR prices plus the real capital and positions;
   `python analyze.py portfolio` checks the 25% / cash / correlation rules. Setup: `IBKR-SETUP.md`.

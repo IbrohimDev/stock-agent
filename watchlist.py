@@ -135,9 +135,14 @@ def add_setups(rows, matches, today) -> list[str]:
         if find(rows, m["ticker"]):
             continue
         k = m["risk"]
-        rows.append(new_row(m["ticker"], m.get("strategy", "Manual"), m.get("halal"), k, today))
+        row = new_row(m["ticker"], m.get("strategy", "Manual"), m.get("halal"), k, today)
+        cd = m.get("candle")
+        if cd:
+            row["event"] += f" · 🕯 {cd['text']} — buy above {money(cd['entry_trigger'])}"
+        rows.append(row)
         msgs.append(f"🆕 {m['ticker']} ({m.get('strategy', 'Manual')}): watch for entry {money(k['price'])} · "
-                    f"stop {money(k['sl'])} · target {money(k['tp1'])}")
+                    f"stop {money(k['sl'])} · target {money(k['tp1'])}"
+                    + (f"\n     🕯 {cd['text']} → Nison entry: above {money(cd['entry_trigger'])}" if cd else ""))
     return msgs
 
 
@@ -185,6 +190,8 @@ def check_prices(rows, today) -> list[str]:
         alert = step(r, new) if len(new) else None
         if not alert and r["status"] in ("Watching", "Entry hit") and r["valid_until"] and today > r["valid_until"]:
             r["status"], alert = "Cancelled", f"⌛ {r['ticker']}: entry window ended ({r['valid_until']}) — cancelled"
+        if not alert and r["status"] == "Bought" and len(new):
+            alert = candle_warning(r, df, len(new))
         if not alert and r["status"] in ("SELL: target", "SELL: stop"):
             alert = f"⏰ Reminder: {r['ticker']} — {r['status']} since earlier. Sold it? Tell Claude \"I sold {r['ticker']} at PRICE\""
         r["last"] = float(df["Close"].iloc[-1])
@@ -196,6 +203,20 @@ def check_prices(rows, today) -> list[str]:
             r["event"] = f"{today}: {alert}"
             alerts.append(alert)
     return alerts
+
+
+def candle_warning(r, df, n_new) -> str | None:
+    """Bearish Nison pattern on a new bar of a stock you hold: a warning, not a sell rule."""
+    try:
+        import candles
+        pats = [p for p in candles.find_patterns(df, n_new) if p["kind"] == "bearish"]
+    except Exception:
+        return None
+    if not pats:
+        return None
+    p = pats[-1]
+    return (f"⚠️ {r['ticker']}: bearish {p['pattern']} on {p['date']} (Nison warning). Your plan still rules: "
+            f"stop {money(r['stop'])}, target {money(r['tp1'])} — consider whether to tighten your stop or exit early")
 
 
 def telegram(lines):

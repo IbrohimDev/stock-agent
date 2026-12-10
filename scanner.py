@@ -444,11 +444,18 @@ def scan(tickers, daily, hourly, halal):
             continue
         h = hourly.get(t)
         strategies = {"Reversal": reversal(d, h), "Breakout": breakout(d), "Pullback": pullback(h)}
+        candle = None
+        if any(sum(x["ok"] for x in c) >= len(c) - 1 for c in strategies.values()):
+            try:                         # Nison candle at a key level = extra confirmation
+                import candles
+                candle = candles.confirmation(d)
+            except Exception:
+                candle = None
         for name, checks in strategies.items():
             passed = sum(x["ok"] for x in checks)
             results.append({"ticker": t, "strategy": name, "checks": checks,
                             "passed": passed, "total": len(checks),
-                            "halal": halal.get(t, {}), "risk": risk_plan(d)})
+                            "halal": halal.get(t, {}), "risk": risk_plan(d), "candle": candle})
     return results
 
 
@@ -510,13 +517,21 @@ def _row(r, full=True):
     sl_cls = "ok" if k["sl_ok"] else "warn"
     size = f"{k['shares']} sh (${k['cost']:,.0f})" if k["shares"] is not None else "—"
     return (f"<tr><td><a href='{link}' target='_blank'>{r['ticker']}</a><br>"
-            f"<span class='tag {r['strategy']}'>{r['strategy']}</span></td>"
+            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}</td>"
             f"<td class='num'>${k['price']:.2f}</td>"
             f"<td class='num'>${k['sl']:.2f}<br><span class='{sl_cls}'>-{k['sl_pct']:.1f}%</span></td>"
             f"<td class='num'>${k['tp1']:.2f}<br><span class='muted'>${k['tp2']:.2f}</span></td>"
             f"<td class='num'>{size}</td>"
             f"<td class='{hcls}'>{halal}</td>"
             f"<td>{r['passed']}/{r['total']}{_checks_html(r['checks'])}</td></tr>")
+
+
+def _candle_html(r):
+    cd = r.get("candle")
+    if not cd:
+        return "<br><span class='muted'>no candle confirmation yet</span>"
+    return (f"<br><span class='ok'>🕯 {html.escape(cd['text'])}</span>"
+            f"<br><span class='muted'>buy above ${cd['entry_trigger']:.2f} · invalid below ${cd['pattern_stop']:.2f}</span>")
 
 
 HEAD = ("<tr><th>Stock</th><th>Price</th><th>Stop loss</th><th>Take profit</th>"
@@ -527,7 +542,7 @@ def write_report(results, context, missing, excluded, out_dir=REPORT_DIR):
     Path(out_dir).mkdir(exist_ok=True)
     today = dt.date.today().isoformat()
     full = sorted([r for r in results if r["passed"] == r["total"]],
-                  key=lambda r: (r["strategy"], r["ticker"]))
+                  key=lambda r: (r.get("candle") is None, r["strategy"], r["ticker"]))
     near = sorted([r for r in results if r["passed"] == r["total"] - 1],
                   key=lambda r: (r["strategy"], r["ticker"]))
 
@@ -577,8 +592,12 @@ def send_telegram(context, full, near):
     if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID):
         return
     lines = [f"📊 Stock scan {dt.date.today()}", context, ""]
-    lines += [f"✅ {r['ticker']} — {r['strategy']}  ${r['risk']['price']:.2f}  "
-              f"SL ${r['risk']['sl']:.2f}  TP ${r['risk']['tp1']:.2f}" for r in full] or ["✅ No full matches"]
+    lines += [f"{'✅🕯' if r.get('candle') else '✅'} {r['ticker']} — {r['strategy']}  ${r['risk']['price']:.2f}  "
+              f"SL ${r['risk']['sl']:.2f}  TP ${r['risk']['tp1']:.2f}"
+              + (f"\n     🕯 {r['candle']['text']} → buy above ${r['candle']['entry_trigger']:.2f}"
+                 if r.get("candle") else "\n     (no candle confirmation yet — wait for one at the zone)")
+              for r in full] or ["✅ No full matches"]
+    lines += ["", "🕯 = confirmed by a Nison candle pattern at a key level"] if full else []
     if near:
         lines += ["", "👀 Almost: " + ", ".join(f"{r['ticker']} ({r['strategy'][0]})" for r in near[:30])]
     if full:
@@ -608,7 +627,8 @@ def main():
     # hand today's full matches to watchlist.py (Notion Trade Watchlist)
     Path(REPORT_DIR, "matches.json").write_text(json.dumps(
         [{"ticker": r["ticker"], "strategy": r["strategy"],
-          "halal": r["halal"].get("status", "check"), "risk": r["risk"]} for r in full], indent=1))
+          "halal": r["halal"].get("status", "check"), "risk": r["risk"],
+          "candle": r.get("candle")} for r in full], indent=1))
     send_telegram(context, full, near)
     if args.open:
         webbrowser.open(path.resolve().as_uri())
