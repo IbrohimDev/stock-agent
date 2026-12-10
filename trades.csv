@@ -1,3 +1,9 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
-ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,192.3,0.0,192.3,2026-12-09,13.0,0.0,,,2026-12-09,2026-12-09: bought 13 at $192.30
-XOM,Bought,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,163.9,0.0,163.9,2026-12-09,15.0,0.0,,,2026-12-09,2026-12-09: bought 15 at $163.90
+ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,192.07,-0.12,192.3,2026-12-09,13.0,-0.12,,,2026-12-10,2026-12-09: bought 13 at $192.30
+XOM,Bought,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,161.9,-1.22,163.9,2026-12-09,15.0,-1.22,,,2026-12-10,2026-12-09: bought 15 at $163.90
+ARQT,Watching,Pullback,Pass,2026-12-10,2026-12-24,30.23,28.14,33.71,34.41,30.23,0.0,,,,,,,2026-12-10,2026-12-10: new Pullback setup
+CHWY,Watching,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.62,0.0,,,,,,,2026-12-10,2026-12-10: new Reversal setup
+CSCO,Watching,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,117.95,0.0,,,,,,,2026-12-10,2026-12-10: new Reversal setup · 🕯 Bullish Marubozu at support zone $118.65 (2026-12-09) — buy above $121.12
+DOCU,Watching,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,83.11,0.0,,,,,,,2026-12-10,2026-12-10: new Breakout setup
+INSW,Watching,Breakout,Pass,2026-12-10,2026-12-24,103.6,97.81,113.25,115.18,103.6,0.0,,,,,,,2026-12-10,2026-12-10: new Breakout setup
+SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,224.4,0.0,,,,,,,2026-12-10,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
