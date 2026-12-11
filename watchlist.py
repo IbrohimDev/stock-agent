@@ -137,6 +137,8 @@ def add_setups(rows, matches, today) -> list[str]:
         k = m["risk"]
         row = new_row(m["ticker"], m.get("strategy", "Manual"), m.get("halal"), k, today)
         cd = m.get("candle")
+        if m.get("earnings_warning"):
+            row["event"] += f" · {m['earnings_warning']}"
         if cd:
             row["event"] += f" · 🕯 {cd['text']} — buy above {money(cd['entry_trigger'])}"
         rows.append(row)
@@ -192,6 +194,8 @@ def check_prices(rows, today) -> list[str]:
             r["status"], alert = "Cancelled", f"⌛ {r['ticker']}: entry window ended ({r['valid_until']}) — cancelled"
         if not alert and r["status"] == "Bought" and len(new):
             alert = candle_warning(r, df, len(new))
+        if not alert and r["status"] in ("Bought", "Watching", "Entry hit"):
+            alert = earnings_warning(r)
         if not alert and r["status"] in ("SELL: target", "SELL: stop"):
             alert = f"⏰ Reminder: {r['ticker']} — {r['status']} since earlier. Sold it? Tell Claude \"I sold {r['ticker']} at PRICE\""
         r["last"] = float(df["Close"].iloc[-1])
@@ -217,6 +221,22 @@ def candle_warning(r, df, n_new) -> str | None:
     p = pats[-1]
     return (f"⚠️ {r['ticker']}: bearish {p['pattern']} on {p['date']} (Nison warning). Your plan still rules: "
             f"stop {money(r['stop'])}, target {money(r['tp1'])} — consider whether to tighten your stop or exit early")
+
+
+def earnings_warning(r) -> str | None:
+    """Warn once when earnings are 3 days away or less (overnight gap risk past the stop)."""
+    try:
+        import fundamentals
+        d, days = fundamentals.next_earnings(r["ticker"])
+    except Exception:
+        return None
+    if d is None or days is None or not 0 <= days <= 3 or f"earnings {d}" in (r.get("event") or ""):
+        return None
+    held = r["status"] == "Bought"
+    return (f"📅 {r['ticker']}: earnings {d} (in {days} day(s)). " +
+            ("You hold it: the price can gap past your stop overnight. Decide before the report whether to "
+             "keep, reduce or exit." if held else
+             "Entering just before earnings is a gamble; consider waiting until after the report."))
 
 
 def telegram(lines):

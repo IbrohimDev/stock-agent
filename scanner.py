@@ -376,12 +376,17 @@ def download(tickers: list[str], period: str, interval: str, chunk: int = 80):
     return data
 
 
+BENCH_FIELDS = ("sector", "industry", "trailingPE", "priceToSalesTrailing12Months", "priceToBook",
+                "grossMargins", "operatingMargins", "profitMargins", "returnOnEquity", "returnOnAssets",
+                "revenueGrowth", "earningsGrowth", "freeCashflow", "totalRevenue", "marketCap")
+
+
 def halal_status(tickers: list[str]) -> dict[str, dict]:
     cache = {}
     if Path(HALAL_CACHE_FILE).exists():
         cache = json.loads(Path(HALAL_CACHE_FILE).read_text())
     today = dt.date.today()
-    stale = [t for t in tickers if t not in cache or
+    stale = [t for t in tickers if t not in cache or "fund" not in cache[t] or
              (today - dt.date.fromisoformat(cache[t]["date"])).days > HALAL_CACHE_DAYS]
 
     def fetch(t):
@@ -390,7 +395,10 @@ def halal_status(tickers: list[str]) -> dict[str, dict]:
             info = yf.Ticker(t).info or {}
         except Exception:
             info = {}
-        return t, evaluate_halal(info)
+        res = evaluate_halal(info)
+        # also keep a few fundamentals: fundamentals.py builds sector medians from them
+        res["fund"] = {k: info.get(k) for k in BENCH_FIELDS}
+        return t, res
 
     if stale:
         print(f"  checking halal ratios for {len(stale)} stocks (cached for {HALAL_CACHE_DAYS} days)…")
@@ -547,8 +555,13 @@ def _fund_html(r):
     f = r.get("fundamental")
     if not f or f.get("score") is None:
         return ""
-    cls = {"STRONG": "ok", "MIXED": "warn"}.get(f["verdict"].split()[0], "no")
-    return f"<br><span class='{cls}'>📊 Fundamentals {f['score']}/100 {html.escape(f['verdict'])}</span>"
+    v = f["verdict_long_term"]
+    cls = {"STRONG": "ok", "MIXED": "warn"}.get(v.split()[0], "no")
+    out = (f"<br><span class='{cls}'>📊 Fundamentals {f['score']}/100 {html.escape(v)}</span>"
+           f"<span class='muted'> · swing filter: {html.escape(f['swing_filter'])}</span>")
+    if f.get("earnings_warning"):
+        out += f"<br><span class='warn'>{html.escape(f['earnings_warning'])}</span>"
+    return out
 
 
 def _candle_html(r):
@@ -622,8 +635,11 @@ def send_telegram(context, full, near):
               f"SL ${r['risk']['sl']:.2f}  TP ${r['risk']['tp1']:.2f}"
               + (f"\n     🕯 {r['candle']['text']} → buy above ${r['candle']['entry_trigger']:.2f}"
                  if r.get("candle") else "\n     (no candle confirmation yet — wait for one at the zone)")
-              + (f"\n     📊 {r['fundamental']['score']}/100 {r['fundamental']['verdict']}"
+              + (f"\n     📊 {r['fundamental']['score']}/100 {r['fundamental']['verdict_long_term']}"
+                 f" · swing {r['fundamental']['swing_filter']}"
                  if (r.get("fundamental") or {}).get("score") is not None else "")
+              + (f"\n     {r['fundamental']['earnings_warning']}"
+                 if (r.get("fundamental") or {}).get("earnings_warning") else "")
               for r in full] or ["✅ No full matches"]
     lines += ["", "🕯 = confirmed by a Nison candle pattern at a key level"] if full else []
     if near:
@@ -657,7 +673,8 @@ def main():
         [{"ticker": r["ticker"], "strategy": r["strategy"],
           "halal": r["halal"].get("status", "check"), "risk": r["risk"],
           "candle": r.get("candle"),
-          "fundamental_score": (r.get("fundamental") or {}).get("score")} for r in full], indent=1))
+          "fundamental_score": (r.get("fundamental") or {}).get("score"),
+          "earnings_warning": (r.get("fundamental") or {}).get("earnings_warning")} for r in full], indent=1))
     send_telegram(context, full, near)
     if args.open:
         webbrowser.open(path.resolve().as_uri())

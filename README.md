@@ -40,12 +40,20 @@ The agents get their numbers from `analyze.py`, so the prices and indicators are
 
 ## Fundamental agent
 
-`fundamentals.py` and the **fundamental-analyst** agent apply your Notion "Fundamental analysis" rules:
-growth (revenue, EPS), valuation (P/E, P/S, P/B, P/CF, PEG), margins (gross, operating, net),
-financial health (current, quick and cash ratios, debt/equity, debt/assets, interest coverage) and
-efficiency (ROA, ROE, ROIC). Each metric is rated ✅/🟡/❌, and the stock gets a score out of 100
-(STRONG ≥ 65 · MIXED 45–64 · WEAK < 45). `/analyze` runs it after the halal check, and the daily
-report shows the score for every full match. `python fundamentals.py NVDA` shows it for any stock.
+`fundamentals.py` and the **fundamental-analyst** agent apply your Notion "Fundamental analysis" rules,
+with five improvements:
+
+1. **Your rule + sector peers:** each metric is also compared with the median of its industry
+   (from the data of all 548 stocks), and the final rating is the average of the two.
+2. **Weighted categories:** Growth 25 · Profitability 20 · Valuation 15 · Health 15 · Efficiency 15 ·
+   Cash & shareholders 10.
+3. **3-year growth** (CAGR) and its consistency.
+4. **Added:** free cash flow margin and yield, and share dilution (marked "added by Claude").
+5. **Two modes:** long-term (STRONG / MIXED / WEAK decides) and swing (PASS / AVOID filter only),
+   plus a ⚠️ when earnings are within 14 days. Stocks you watch or hold also get a Telegram alert
+   3 days before earnings.
+
+`python fundamentals.py NVDA` shows it for any stock.
 
 ## Candlestick confirmation (Steve Nison)
 
