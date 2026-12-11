@@ -1,13 +1,12 @@
 # Trade Watchlist
 
-_Updated 2026-12-10 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
+_Updated 2026-12-11 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
 
 ## Active
 
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $192.07 | -0.1% | $192.30 | -0.1% | 2026-12-09 |
-| 💼 | [XOM](https://www.tradingview.com/chart/?symbol=XOM) | Bought (Manual) | $163.90 | $158.94 | $172.17 | $161.90 | -1.2% | $163.90 | -1.2% | 2026-12-09 |
 | 👀 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Watching (Pullback) | $30.23 | $28.14 | $33.71 | $30.23 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Watching (Reversal) | $25.62 | $23.73 | $28.77 | $25.62 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Watching (Reversal) | $117.95 | $111.39 | $128.88 | $117.95 | +0.0% | — | — | 2026-12-10 |
@@ -19,5 +18,6 @@ _Updated 2026-12-10 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 
 | Stock | Result | Entry | Bought | Sold | P/L | Note |
 |---|---|---|---|---|---|---|
+| XOM | Closed | $163.90 | $163.21 | $158.55 | -2.9% | 2026-12-11: sold at $158.55 (-2.9%) |
 
 Tracking and alerts only — every buy and sell is your own decision.
