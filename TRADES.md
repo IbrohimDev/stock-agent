@@ -7,7 +7,7 @@ _Updated 2026-12-11 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $192.07 | -0.1% | $192.30 | -0.1% | 2026-12-09 |
-| 👀 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Watching (Pullback) | $30.23 | $28.14 | $33.71 | $30.23 | +0.0% | — | — | 2026-12-10 |
+| 👀 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Watching (Pullback) | $30.90 | $29.75 | $33.30 | $30.23 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Watching (Reversal) | $25.62 | $23.73 | $28.77 | $25.62 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Watching (Reversal) | $117.95 | $111.39 | $128.88 | $117.95 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [DOCU](https://www.tradingview.com/chart/?symbol=DOCU) | Watching (Breakout) | $83.11 | $76.72 | $93.78 | $83.11 | +0.0% | — | — | 2026-12-10 |
