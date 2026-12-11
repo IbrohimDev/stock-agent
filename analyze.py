@@ -5,6 +5,7 @@ so the agents never have to guess prices or indicators.
 
     python analyze.py NVDA halal        # halal ratios for the Halal checker
     python analyze.py NVDA fundamental  # growth, valuation, margins, health, efficiency (your rules)
+    python analyze.py NVDA swing        # swing check only: PASS/AVOID, red flags, earnings date
     python analyze.py NVDA technical    # indicators, levels, your 3 strategies
     python analyze.py NVDA risk         # ATR stop loss / take profit / position size
     python analyze.py NVDA all
@@ -255,6 +256,9 @@ def main():
     if section in ("fundamental", "all"):
         import fundamentals
         out["fundamental"] = fundamentals.fetch(ticker)
+    if section == "swing":
+        import fundamentals
+        out["swing_check"] = fundamentals.swing_check(fundamentals.fetch(ticker))
     if section in ("technical", "all"):
         out["technical"] = technical(ticker)
     if section in ("risk", "all"):

@@ -4,7 +4,7 @@ This folder is the user's halal stock-analysis workspace. All rules come from th
 "Trading" notes.
 
 - `scanner.py`: daily scan of all 548 stocks in `watchlist.txt`. It writes `reports/report_DATE.html`.
-- `analyze.py TICKER [halal|fundamental|technical|risk|all]`: exact numbers for one stock as JSON.
+- `analyze.py TICKER [halal|fundamental|swing|technical|risk|all]`: exact numbers for one stock as JSON.
   Always use it for prices and indicators; never guess numbers.
 - `fundamentals.py`: the user's fundamental rules (Notion → Fundamental analysis), improved: each
   metric is rated by the fixed rule AND against industry peers (medians from the cached data of all
@@ -16,7 +16,9 @@ This folder is the user's halal stock-analysis workspace. All rules come from th
   - **fundamental-analyst**: the user's fundamental rules, score /100, cheap / fair / expensive
   - **technical-analyst**: the user's Reversal, Breakout and Pullback strategies
   - **risk-manager**: ATR stop loss and take profit, the 2% and 25% rules
-- `/analyze TICKER [capital]` runs all four in order (halal → fundamental → technical → risk) and gives one summary.
+- `/analyze TICKER [swing|long] [capital]`: **swing** (default) = halal → quick check (`analyze.py TICKER swing`:
+  PASS/AVOID, red flags, earnings date; no fundamental agent) → technical → risk. **long** = halal →
+  full fundamental-analyst → technical → risk. One summary at the end.
 
 When the user asks about the daily scan's results ("what matched today?"), read the newest report
 in `reports/` and offer to run `/analyze` on the full matches.

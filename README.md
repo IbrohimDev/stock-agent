@@ -29,8 +29,9 @@ small team:
 **How to use them:** install Claude Code, open a terminal in this folder, and run `claude`. Then type:
 
 ```
-/analyze NVDA            → all 3 agents in order, with one summary table
+/analyze NVDA            → swing mode: halal, quick safety check, chart setup, risk
 /analyze NVDA 2000       → the same, plus position size for $2,000
+/analyze NVDA long       → long-term mode: adds the full fundamental report
 is ASML halal?           → only the halal-checker
 where is my stop for AMD → only the risk-manager
 what matched today?      → reads today's scan report

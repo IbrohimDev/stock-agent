@@ -305,6 +305,38 @@ def next_earnings(ticker: str):
     return _earnings(info, dt.date.today())
 
 
+def swing_check(res: dict) -> dict:
+    """The short fundamental check for a swing trade: avoid weak companies and earnings week.
+    No valuation, no peers: for a trade of days or weeks the chart decides."""
+    if not res or res.get("score") is None:
+        return {"swing_filter": "no data (check manually)", "red_flags": [], "earnings_warning": None}
+    m = res.get("metrics", {})
+
+    def val(name):
+        return (m.get(name) or {}).get("value")
+
+    flags = []
+    if (v := val("Net margin")) is not None and v < 0:
+        flags.append(f"losing money (net margin {v}%)")
+    if (v := val("Debt/Equity")) is not None and v > 2:
+        flags.append(f"heavy debt (Debt/Equity {v})")
+    if (v := val("Interest coverage")) is not None and v < 1:
+        flags.append(f"can't cover interest (coverage {v})")
+    if (v := val("Current ratio")) is not None and v < 1:
+        flags.append(f"short of cash for bills (current ratio {v})")
+    if (v := (m.get("Revenue growth") or {}).get("detail", {}).get("last_year")) is not None and v < -10:
+        flags.append(f"revenue shrinking ({v}% last year)")
+    weak = res["score"] < 45 or len(flags) >= 2
+    return {
+        "swing_filter": "AVOID ❌ weak company" if weak else "PASS ✅",
+        "score": res["score"],
+        "red_flags": flags,
+        "next_earnings": res.get("next_earnings"),
+        "days_to_earnings": res.get("days_to_earnings"),
+        "earnings_warning": res.get("earnings_warning"),
+    }
+
+
 def short(res: dict, mode: str = "long") -> str:
     if not res or res.get("score") is None:
         return "Fundamentals: no data"
