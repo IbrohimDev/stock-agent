@@ -6,6 +6,7 @@ _Updated 2026-12-11 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
+| 💼 | [ALV](https://www.tradingview.com/chart/?symbol=ALV) | Bought (Pullback) | $120.40 | $117.80 | $124.47 | $122.50 | +0.0% | $122.50 | +0.0% | 2026-12-11 |
 | 💼 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Bought (Pullback) | $30.90 | $29.75 | $33.30 | $30.23 | +0.0% | $31.29 | +0.0% | 2026-12-10 |
 | 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $192.07 | -0.1% | $192.30 | -0.1% | 2026-12-09 |
 | 👀 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Watching (Reversal) | $25.62 | $23.73 | $28.77 | $25.62 | +0.0% | — | — | 2026-12-10 |
