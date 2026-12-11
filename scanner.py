@@ -517,13 +517,38 @@ def _row(r, full=True):
     sl_cls = "ok" if k["sl_ok"] else "warn"
     size = f"{k['shares']} sh (${k['cost']:,.0f})" if k["shares"] is not None else "—"
     return (f"<tr><td><a href='{link}' target='_blank'>{r['ticker']}</a><br>"
-            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}</td>"
+            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}{_fund_html(r)}</td>"
             f"<td class='num'>${k['price']:.2f}</td>"
             f"<td class='num'>${k['sl']:.2f}<br><span class='{sl_cls}'>-{k['sl_pct']:.1f}%</span></td>"
             f"<td class='num'>${k['tp1']:.2f}<br><span class='muted'>${k['tp2']:.2f}</span></td>"
             f"<td class='num'>{size}</td>"
             f"<td class='{hcls}'>{halal}</td>"
             f"<td>{r['passed']}/{r['total']}{_checks_html(r['checks'])}</td></tr>")
+
+
+def add_fundamentals(rows):
+    """Fundamental score (your Notion rules) for the few full matches only."""
+    try:
+        import fundamentals
+    except Exception:
+        return
+    cache = {}
+    for r in rows:
+        t = r["ticker"]
+        if t not in cache:
+            try:
+                cache[t] = fundamentals.fetch(t)
+            except Exception:
+                cache[t] = None
+        r["fundamental"] = cache[t]
+
+
+def _fund_html(r):
+    f = r.get("fundamental")
+    if not f or f.get("score") is None:
+        return ""
+    cls = {"STRONG": "ok", "MIXED": "warn"}.get(f["verdict"].split()[0], "no")
+    return f"<br><span class='{cls}'>📊 Fundamentals {f['score']}/100 {html.escape(f['verdict'])}</span>"
 
 
 def _candle_html(r):
@@ -543,6 +568,7 @@ def write_report(results, context, missing, excluded, out_dir=REPORT_DIR):
     today = dt.date.today().isoformat()
     full = sorted([r for r in results if r["passed"] == r["total"]],
                   key=lambda r: (r.get("candle") is None, r["strategy"], r["ticker"]))
+    add_fundamentals(full)
     near = sorted([r for r in results if r["passed"] == r["total"] - 1],
                   key=lambda r: (r["strategy"], r["ticker"]))
 
@@ -596,6 +622,8 @@ def send_telegram(context, full, near):
               f"SL ${r['risk']['sl']:.2f}  TP ${r['risk']['tp1']:.2f}"
               + (f"\n     🕯 {r['candle']['text']} → buy above ${r['candle']['entry_trigger']:.2f}"
                  if r.get("candle") else "\n     (no candle confirmation yet — wait for one at the zone)")
+              + (f"\n     📊 {r['fundamental']['score']}/100 {r['fundamental']['verdict']}"
+                 if (r.get("fundamental") or {}).get("score") is not None else "")
               for r in full] or ["✅ No full matches"]
     lines += ["", "🕯 = confirmed by a Nison candle pattern at a key level"] if full else []
     if near:
@@ -628,7 +656,8 @@ def main():
     Path(REPORT_DIR, "matches.json").write_text(json.dumps(
         [{"ticker": r["ticker"], "strategy": r["strategy"],
           "halal": r["halal"].get("status", "check"), "risk": r["risk"],
-          "candle": r.get("candle")} for r in full], indent=1))
+          "candle": r.get("candle"),
+          "fundamental_score": (r.get("fundamental") or {}).get("score")} for r in full], indent=1))
     send_telegram(context, full, near)
     if args.open:
         webbrowser.open(path.resolve().as_uri())

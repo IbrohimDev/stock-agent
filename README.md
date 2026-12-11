@@ -38,6 +38,15 @@ what matched today?      → reads today's scan report
 
 The agents get their numbers from `analyze.py`, so the prices and indicators are exact rather than guessed.
 
+## Fundamental agent
+
+`fundamentals.py` and the **fundamental-analyst** agent apply your Notion "Fundamental analysis" rules:
+growth (revenue, EPS), valuation (P/E, P/S, P/B, P/CF, PEG), margins (gross, operating, net),
+financial health (current, quick and cash ratios, debt/equity, debt/assets, interest coverage) and
+efficiency (ROA, ROE, ROIC). Each metric is rated ✅/🟡/❌, and the stock gets a score out of 100
+(STRONG ≥ 65 · MIXED 45–64 · WEAK < 45). `/analyze` runs it after the halal check, and the daily
+report shows the score for every full match. `python fundamentals.py NVDA` shows it for any stock.
+
 ## Candlestick confirmation (Steve Nison)
 
 `candles.py` detects Nison's patterns (Hammer, Engulfing, Harami, Piercing Line, Morning/Evening Star,
