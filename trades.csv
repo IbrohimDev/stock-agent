@@ -1,6 +1,6 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
+ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,29.75,33.3,34.8,30.23,0.0,31.29,2026-12-11,80.0,0.0,,,2026-12-11,2026-12-11: bought 80 at $31.29
 ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,192.07,-0.12,192.3,2026-12-09,13.0,-0.12,,,2026-12-10,2026-12-09: bought 13 at $192.30
-ARQT,Watching,Pullback,Pass,2026-12-10,2026-12-24,30.9,29.75,33.3,34.8,30.23,0.0,,,,,,,2026-12-10,"2026-12-11: buy order placed at $30.90 (80 shares, Option A) · stop $29.75 · target $33.30"
 CHWY,Watching,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.62,0.0,,,,,,,2026-12-10,2026-12-10: new Reversal setup
 CSCO,Watching,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,117.95,0.0,,,,,,,2026-12-10,2026-12-10: new Reversal setup · 🕯 Bullish Marubozu at support zone $118.65 (2026-12-09) — buy above $121.12
 DOCU,Watching,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,83.11,0.0,,,,,,,2026-12-10,2026-12-10: new Breakout setup
