@@ -6,6 +6,6 @@ CHWY,Watching,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.62,0
 CSCO,Watching,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,117.95,0.0,,,,,,,2026-12-10,2026-12-10: new Reversal setup · 🕯 Bullish Marubozu at support zone $118.65 (2026-12-09) — buy above $121.12
 DOCU,Watching,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,83.11,0.0,,,,,,,2026-12-10,2026-12-10: new Breakout setup
 INSW,Watching,Breakout,Pass,2026-12-10,2026-12-24,103.6,97.81,113.25,115.18,103.6,0.0,,,,,,,2026-12-10,2026-12-10: new Breakout setup
-LH,Watching,Breakout,Pass,2026-12-11,2026-12-25,377.0,369.9,388.8,398.8,377.0,0.0,,,,,,,2026-12-11,"2026-12-11: buy limit order at $377 (6 shares, Option 1 dip) · stop $369.90 · target $388.80"
 SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,224.4,0.0,,,,,,,2026-12-10,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
+LH,Cancelled,Breakout,Pass,2026-12-11,2026-12-25,377.0,369.9,388.8,398.8,377.0,0.0,,,,,,,2026-12-11,2026-12-11: cancelled by you
 XOM,Closed,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,161.9,-1.22,163.21,2026-12-09,15.0,-2.86,158.55,2026-12-11,2026-12-09,2026-12-11: sold at $158.55 (-2.9%)

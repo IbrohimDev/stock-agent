@@ -13,7 +13,6 @@ _Updated 2026-12-11 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Watching (Reversal) | $117.95 | $111.39 | $128.88 | $117.95 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [DOCU](https://www.tradingview.com/chart/?symbol=DOCU) | Watching (Breakout) | $83.11 | $76.72 | $93.78 | $83.11 | +0.0% | — | — | 2026-12-10 |
 | 👀 | [INSW](https://www.tradingview.com/chart/?symbol=INSW) | Watching (Breakout) | $103.60 | $97.81 | $113.25 | $103.60 | +0.0% | — | — | 2026-12-10 |
-| 👀 | [LH](https://www.tradingview.com/chart/?symbol=LH) | Watching (Breakout) | $377.00 | $369.90 | $388.80 | $377.00 | +0.0% | — | — | 2026-12-11 |
 | 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $224.40 | +0.0% | — | — | 2026-12-10 |
 
 ## Finished (last 30)
@@ -21,5 +20,6 @@ _Updated 2026-12-11 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | Stock | Result | Entry | Bought | Sold | P/L | Note |
 |---|---|---|---|---|---|---|
 | XOM | Closed | $163.90 | $163.21 | $158.55 | -2.9% | 2026-12-11: sold at $158.55 (-2.9%) |
+| LH | Cancelled | $377.00 | — | — | — | 2026-12-11: cancelled by you |
 
 Tracking and alerts only — every buy and sell is your own decision.
