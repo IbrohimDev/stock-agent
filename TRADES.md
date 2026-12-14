@@ -6,18 +6,18 @@ _Updated 2026-12-14 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 🎯 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Entry hit (Reversal) | $25.62 | $23.73 | $28.77 | $26.78 | +4.5% | — | — | 2026-12-10 |
-| 🎯 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Entry hit (Reversal) | $117.95 | $111.39 | $128.88 | $118.84 | +0.8% | — | — | 2026-12-10 |
-| 🎯 | [DOCU](https://www.tradingview.com/chart/?symbol=DOCU) | Entry hit (Breakout) | $83.11 | $76.72 | $93.78 | $82.21 | -1.1% | — | — | 2026-12-10 |
-| 💼 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Bought (Pullback) | $30.90 | $31.05 | $33.30 | $31.56 | +2.1% | $31.29 | +0.9% | 2026-12-10 |
-| 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $196.14 | +2.0% | $192.30 | +2.0% | 2026-12-09 |
-| 💼 | [HLN](https://www.tradingview.com/chart/?symbol=HLN) | Bought (Pullback) | $9.55 | $9.32 | $10.12 | $9.55 | +0.0% | $9.55 | +0.0% | 2026-12-14 |
-| 👀 | [AVGO](https://www.tradingview.com/chart/?symbol=AVGO) | Watching (Reversal) | $351.93 | $323.06 | $400.06 | $351.93 | +0.0% | — | — | 2026-12-11 |
-| 👀 | [CSL](https://www.tradingview.com/chart/?symbol=CSL) | Watching (Pullback) | $417.86 | $398.36 | $450.37 | $417.86 | +0.0% | — | — | 2026-12-11 |
-| 👀 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Watching (Pullback) | $223.86 | $216.58 | $235.99 | $223.86 | +0.0% | — | — | 2026-12-11 |
-| 👀 | [EXPO](https://www.tradingview.com/chart/?symbol=EXPO) | Watching (Pullback) | $93.81 | $90.56 | $99.23 | $93.81 | +0.0% | — | — | 2026-12-11 |
-| 👀 | [OPCH](https://www.tradingview.com/chart/?symbol=OPCH) | Watching (Pullback) | $31.55 | $31.34 | $31.91 | $31.55 | +0.0% | — | — | 2026-12-11 |
-| 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $224.95 | +0.2% | — | — | 2026-12-10 |
+| 🎯 | [AVGO](https://www.tradingview.com/chart/?symbol=AVGO) | Entry hit (Reversal) | $351.93 | $323.06 | $400.06 | $353.68 | +0.5% | — | — | 2026-12-11 |
+| 🎯 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Entry hit (Reversal) | $25.62 | $23.73 | $28.77 | $27.64 | +7.9% | — | — | 2026-12-10 |
+| 🎯 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Entry hit (Reversal) | $117.95 | $111.39 | $128.88 | $120.45 | +2.1% | — | — | 2026-12-10 |
+| 🎯 | [CSL](https://www.tradingview.com/chart/?symbol=CSL) | Entry hit (Pullback) | $417.86 | $398.36 | $450.37 | $410.57 | -1.7% | — | — | 2026-12-11 |
+| 🎯 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Entry hit (Pullback) | $223.86 | $216.58 | $235.99 | $221.55 | -1.0% | — | — | 2026-12-11 |
+| 🎯 | [DOCU](https://www.tradingview.com/chart/?symbol=DOCU) | Entry hit (Breakout) | $83.11 | $76.72 | $93.78 | $81.70 | -1.7% | — | — | 2026-12-10 |
+| 🎯 | [EXPO](https://www.tradingview.com/chart/?symbol=EXPO) | Entry hit (Pullback) | $93.81 | $90.56 | $99.23 | $93.51 | -0.3% | — | — | 2026-12-11 |
+| 🎯 | [OPCH](https://www.tradingview.com/chart/?symbol=OPCH) | Entry hit (Pullback) | $31.55 | $31.34 | $31.91 | $31.57 | +0.0% | — | — | 2026-12-11 |
+| 💼 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Bought (Pullback) | $30.90 | $31.05 | $33.30 | $31.85 | +3.1% | $31.29 | +1.8% | 2026-12-10 |
+| 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $196.99 | +2.4% | $192.30 | +2.4% | 2026-12-09 |
+| 💼 | [HLN](https://www.tradingview.com/chart/?symbol=HLN) | Bought (Pullback) | $9.55 | $9.32 | $10.12 | $9.53 | -0.2% | $9.55 | -0.2% | 2026-12-14 |
+| 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $225.26 | +0.4% | — | — | 2026-12-10 |
 
 ## Finished (last 30)
 
