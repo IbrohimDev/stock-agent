@@ -2,7 +2,6 @@ ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_
 CHWY,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,26.78,4.53,,,,,,,2026-12-11,"2026-12-11: 🎯 CHWY: reached your entry $25.62 on 2026-12-11. If you buy, tell Claude ""I bought CHWY at PRICE"". Plan: stop $23.73, target $28.77"
 CSCO,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,118.84,0.75,,,,,,,2026-12-11,"2026-12-11: 🎯 CSCO: reached your entry $117.95 on 2026-12-11. If you buy, tell Claude ""I bought CSCO at PRICE"". Plan: stop $111.39, target $128.88"
 DOCU,Entry hit,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,82.21,-1.09,,,,,,,2026-12-11,"2026-12-11: 🎯 DOCU: reached your entry $83.11 on 2026-12-11. If you buy, tell Claude ""I bought DOCU at PRICE"". Plan: stop $76.72, target $93.78"
-ALV,Bought,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,0.05,,,2026-12-11,"2026-12-11: target changed to $128.20 (TP2 $130.00), stop $117.80"
 ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,31.56,2.14,31.29,2026-12-11,80.0,0.86,,,2026-12-11,"2026-12-14: stop moved up to $31.05 (below $31.15 support), target $33.30"
 ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,196.14,2.0,192.3,2026-12-09,13.0,2.0,,,2026-12-11,2026-12-09: bought 13 at $192.30
 HLN,Bought,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.55,0.0,9.55,2026-12-14,255.0,0.0,,,2026-12-14,"2026-12-14: bought 255 at $9.55 (Pullback 4/4), stop $9.32, target $10.12"
@@ -12,6 +11,7 @@ CTAS,Watching,Pullback,Pass,2026-12-11,2026-12-25,223.86,216.58,235.99,238.42,22
 EXPO,Watching,Pullback,Pass,2026-12-11,2026-12-25,93.81,90.56,99.23,100.32,93.81,0.0,,,,,,,2026-12-11,2026-12-11: new Pullback setup · 🕯 Bullish Engulfing at EMA 20 $90.42 (2026-12-11) — buy above $93.99
 OPCH,Watching,Pullback,Pass,2026-12-11,2026-12-25,31.55,31.34,31.91,31.98,31.55,0.0,,,,,,,2026-12-11,2026-12-11: new Pullback setup
 SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,224.95,0.25,,,,,,,2026-12-11,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
+ALV,Closed,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,-2.96,118.88,2026-12-14,2026-12-11,2026-12-14: sold at $118.88 (-3.0%)
 INSW,Cancelled,Breakout,Pass,2026-12-10,2026-12-24,103.6,97.81,113.25,115.18,97.86,-5.54,,,,,,,2026-12-11,2026-12-11: ❌ INSW: fell to the stop $97.81 on 2026-12-11 before reaching entry — setup cancelled
 LH,Cancelled,Breakout,Pass,2026-12-11,2026-12-25,377.0,369.9,388.8,398.8,377.0,0.0,,,,,,,2026-12-11,2026-12-11: cancelled by you
 XOM,Closed,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,161.9,-1.22,163.21,2026-12-09,15.0,-2.86,158.55,2026-12-11,2026-12-09,2026-12-11: sold at $158.55 (-2.9%)
