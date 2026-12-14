@@ -12,6 +12,7 @@ _Updated 2026-12-14 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 💼 | [ALV](https://www.tradingview.com/chart/?symbol=ALV) | Bought (Pullback) | $120.40 | $117.80 | $128.20 | $122.57 | +1.8% | $122.50 | +0.1% | 2026-12-11 |
 | 💼 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Bought (Pullback) | $30.90 | $31.05 | $33.30 | $31.56 | +2.1% | $31.29 | +0.9% | 2026-12-10 |
 | 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $196.14 | +2.0% | $192.30 | +2.0% | 2026-12-09 |
+| 💼 | [HLN](https://www.tradingview.com/chart/?symbol=HLN) | Bought (Pullback) | $9.55 | $9.32 | $10.12 | $9.55 | +0.0% | $9.55 | +0.0% | 2026-12-14 |
 | 👀 | [AVGO](https://www.tradingview.com/chart/?symbol=AVGO) | Watching (Reversal) | $351.93 | $323.06 | $400.06 | $351.93 | +0.0% | — | — | 2026-12-11 |
 | 👀 | [CSL](https://www.tradingview.com/chart/?symbol=CSL) | Watching (Pullback) | $417.86 | $398.36 | $450.37 | $417.86 | +0.0% | — | — | 2026-12-11 |
 | 👀 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Watching (Pullback) | $223.86 | $216.58 | $235.99 | $223.86 | +0.0% | — | — | 2026-12-11 |

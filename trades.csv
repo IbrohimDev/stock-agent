@@ -5,6 +5,7 @@ DOCU,Entry hit,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,82.21
 ALV,Bought,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,0.05,,,2026-12-11,"2026-12-11: target changed to $128.20 (TP2 $130.00), stop $117.80"
 ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,31.56,2.14,31.29,2026-12-11,80.0,0.86,,,2026-12-11,"2026-12-14: stop moved up to $31.05 (below $31.15 support), target $33.30"
 ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,196.14,2.0,192.3,2026-12-09,13.0,2.0,,,2026-12-11,2026-12-09: bought 13 at $192.30
+HLN,Bought,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.55,0.0,9.55,2026-12-14,255.0,0.0,,,2026-12-14,"2026-12-14: bought 255 at $9.55 (Pullback 4/4), stop $9.32, target $10.12"
 AVGO,Watching,Reversal,Pass,2026-12-11,2026-12-25,351.93,323.06,400.06,409.68,351.93,0.0,,,,,,,2026-12-11,2026-12-11: new Reversal setup · 🕯 Bullish Marubozu at support zone $328.58 (2026-12-11) — buy above $353.06
 CSL,Watching,Pullback,Pass,2026-12-11,2026-12-25,417.86,398.36,450.37,456.87,417.86,0.0,,,,,,,2026-12-11,2026-12-11: new Pullback setup · 🕯 Inverted Hammer at support zone $399.95 (2026-12-10) — buy above $410.34
 CTAS,Watching,Pullback,Pass,2026-12-11,2026-12-25,223.86,216.58,235.99,238.42,223.86,0.0,,,,,,,2026-12-11,2026-12-11: new Pullback setup · ⚠️ earnings in 6 day(s) (2026-12-17): the price can gap past your stop · 🕯 Bullish Marubozu at support zone $219.66 (2026-12-11) — buy above $224.46
