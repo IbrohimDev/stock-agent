@@ -25,6 +25,7 @@ small team:
 | 🕌 **halal-checker** | Business activity, non-halal income ≤ 5%, debt and cash ≤ 30%. It reads the reports and searches the web for missing data. |
 | 📈 **technical-analyst** | Weekly, daily and hourly zones, trend lines, and your Reversal, Breakout and Pullback criteria one by one, plus earnings and news. |
 | 🛡️ **risk-manager** | ATR stop and take profit, the 1.5–4% check, the 2% and 25% rules, and position size. |
+| 🌍 **market-analyst** | Overall market: S&P 500 / Nasdaq / Russell trend, VIX, distribution days, breadth, sector strength, futures and today's economic news. Says 🟢 / 🟡 / 🔴 and what it means for your strategies. |
 
 **How to use them:** install Claude Code, open a terminal in this folder, and run `claude`. Then type:
 
@@ -32,6 +33,8 @@ small team:
 /analyze NVDA            → swing mode: halal, quick safety check, chart setup, risk
 /analyze NVDA 2000       → the same, plus position size for $2,000
 /analyze NVDA long       → long-term mode: adds the full fundamental report
+/market                  → overall market: S&P 500, VIX, sectors, futures, today's news
+check overall market     → the same, in your own words
 is ASML halal?           → only the halal-checker
 where is my stop for AMD → only the risk-manager
 what matched today?      → reads today's scan report

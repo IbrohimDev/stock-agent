@@ -467,7 +467,16 @@ def scan(tickers, daily, hourly, halal):
     return results
 
 
-def run(tickers, fetch_daily=None, fetch_hourly=None, fetch_halal=None):
+def market_warning(regime: str | None, strategy: str) -> str | None:
+    if regime == "red":
+        return ("⚠️ weak market (downtrend): most breakouts fail now" if strategy == "Breakout"
+                else "⚠️ weak market (downtrend): only the strongest setups, small size")
+    if regime == "yellow" and strategy == "Breakout":
+        return "⚠️ market under pressure: wait for volume and a candle confirmation"
+    return None
+
+
+def run(tickers, fetch_daily=None, fetch_hourly=None, fetch_halal=None, fetch_market=None):
     fetch_daily = fetch_daily or (lambda ts: download(ts, "2y", "1d"))
     fetch_hourly = fetch_hourly or (lambda ts: download(ts, "6mo", "60m"))
     fetch_halal = fetch_halal or halal_status
@@ -489,7 +498,17 @@ def run(tickers, fetch_daily=None, fetch_hourly=None, fetch_halal=None):
         raise SystemExit(f"Price data missing for {len(missing)} of {len(allowed)} stocks "
                          "— the data source may be blocking this computer. Scan stopped.")
     excluded = {t: halal[t] for t in tickers if t not in allowed}
-    return results, market_context(daily), missing, excluded
+    context = market_context(daily)
+    try:                                  # overall market check (market.py)
+        import market
+        mres = market.check(fetch_market)
+        if not mres.get("error"):
+            context = market.status_line(mres)
+            for r in results:
+                r["market_warning"] = market_warning(mres["regime"], r["strategy"])
+    except Exception as e:
+        print(f"    market check skipped: {e}")
+    return results, context, missing, excluded
 
 # ─────────────────────────────── report ───────────────────────────────
 
@@ -525,7 +544,9 @@ def _row(r, full=True):
     sl_cls = "ok" if k["sl_ok"] else "warn"
     size = f"{k['shares']} sh (${k['cost']:,.0f})" if k["shares"] is not None else "—"
     return (f"<tr><td><a href='{link}' target='_blank'>{r['ticker']}</a><br>"
-            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}{_fund_html(r)}</td>"
+            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}{_fund_html(r)}"
+            + (f"<br><span class='warn'>{html.escape(r['market_warning'])}</span>" if r.get("market_warning") else "")
+            + "</td>"
             f"<td class='num'>${k['price']:.2f}</td>"
             f"<td class='num'>${k['sl']:.2f}<br><span class='{sl_cls}'>-{k['sl_pct']:.1f}%</span></td>"
             f"<td class='num'>${k['tp1']:.2f}<br><span class='muted'>${k['tp2']:.2f}</span></td>"
@@ -640,6 +661,7 @@ def send_telegram(context, full, near):
                  if (r.get("fundamental") or {}).get("score") is not None else "")
               + (f"\n     {r['fundamental']['earnings_warning']}"
                  if (r.get("fundamental") or {}).get("earnings_warning") else "")
+              + (f"\n     {r['market_warning']}" if r.get("market_warning") else "")
               for r in full] or ["✅ No full matches"]
     lines += ["", "🕯 = confirmed by a Nison candle pattern at a key level"] if full else []
     if near:
@@ -674,7 +696,8 @@ def main():
           "halal": r["halal"].get("status", "check"), "risk": r["risk"],
           "candle": r.get("candle"),
           "fundamental_score": (r.get("fundamental") or {}).get("score"),
-          "earnings_warning": (r.get("fundamental") or {}).get("earnings_warning")} for r in full], indent=1))
+          "earnings_warning": (r.get("fundamental") or {}).get("earnings_warning"),
+          "market_warning": r.get("market_warning")} for r in full], indent=1))
     send_telegram(context, full, near)
     if args.open:
         webbrowser.open(path.resolve().as_uri())

@@ -16,9 +16,16 @@ This folder is the user's halal stock-analysis workspace. All rules come from th
   - **fundamental-analyst**: the user's fundamental rules, score /100, cheap / fair / expensive
   - **technical-analyst**: the user's Reversal, Breakout and Pullback strategies
   - **risk-manager**: ATR stop loss and take profit, the 2% and 25% rules
+  - **market-analyst**: overall market (S&P 500, VIX, distribution days, breadth, sectors, futures,
+    economic calendar). `python market.py` gives the numbers. When the user says "check overall
+    market" or similar, use this agent (or `/market`).
 - `/analyze TICKER [swing|long] [capital]`: **swing** (default) = halal → quick check (`analyze.py TICKER swing`:
   PASS/AVOID, red flags, earnings date; no fundamental agent) → technical → risk. **long** = halal →
   full fundamental-analyst → technical → risk. One summary at the end.
+
+- `/market`: the market-analyst agent. The daily scan also puts a market status line at the top of
+  the report and Telegram, and adds a ⚠️ to matches when the market is weak (🔴) or to breakouts when
+  it is under pressure (🟡).
 
 When the user asks about the daily scan's results ("what matched today?"), read the newest report
 in `reports/` and offer to run `/analyze` on the full matches.
