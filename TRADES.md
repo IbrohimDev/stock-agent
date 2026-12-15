@@ -15,7 +15,7 @@ _Updated 2026-12-15 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 🎯 | [EXPO](https://www.tradingview.com/chart/?symbol=EXPO) | Entry hit (Pullback) | $93.81 | $90.56 | $99.23 | $93.51 | -0.3% | — | — | 2026-12-11 |
 | 🎯 | [OPCH](https://www.tradingview.com/chart/?symbol=OPCH) | Entry hit (Pullback) | $31.55 | $31.34 | $31.91 | $31.57 | +0.1% | — | — | 2026-12-11 |
 | 💼 | [ARQT](https://www.tradingview.com/chart/?symbol=ARQT) | Bought (Pullback) | $30.90 | $31.05 | $33.30 | $31.85 | +3.1% | $31.29 | +1.8% | 2026-12-10 |
-| 💼 | [AVPT](https://www.tradingview.com/chart/?symbol=AVPT) | Bought (Pullback) | $18.08 | $17.40 | $19.25 | $18.08 | +0.0% | $18.08 | +0.0% | 2026-12-15 |
+| 💼 | [AVPT](https://www.tradingview.com/chart/?symbol=AVPT) | Bought (Pullback) | $18.00 | $17.40 | $19.25 | $18.08 | +0.0% | $18.00 | +0.0% | 2026-12-15 |
 | 💼 | [ENSG](https://www.tradingview.com/chart/?symbol=ENSG) | Bought (Manual) | $192.30 | $185.61 | $203.45 | $196.99 | +2.4% | $192.30 | +2.4% | 2026-12-09 |
 | 💼 | [HLN](https://www.tradingview.com/chart/?symbol=HLN) | Bought (Pullback) | $9.55 | $9.32 | $10.12 | $9.53 | -0.2% | $9.55 | -0.2% | 2026-12-14 |
 | 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $225.26 | +0.4% | — | — | 2026-12-10 |
