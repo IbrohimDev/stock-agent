@@ -11,11 +11,11 @@ ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,32.23,4.3,3
 AVPT,Bought,Pullback,Pass,2026-12-15,2026-12-29,18.0,17.4,19.25,19.88,17.79,-1.17,18.0,2026-12-15,120.0,-1.17,,,2026-12-16,"2026-12-15: bought 120 at $18.00 (Pullback 4/4), stop $17.40, target $19.25 (TP2 $19.88 needs a break of $19.29)"
 ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,190.66,-0.85,192.3,2026-12-09,13.0,-0.85,,,2026-12-16,"2026-12-15: ⚠️ ENSG: bearish Evening Star on 2026-12-15 (Nison warning). Your plan still rules: stop $185.61, target $203.45 — consider whether to tighten your stop or exit early"
 HLN,Bought,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.48,-0.73,9.55,2026-12-14,255.0,-0.73,,,2026-12-16,"2026-12-14: bought 255 at $9.55 (Pullback 4/4), stop $9.32, target $10.12"
+MMSI,Bought,Pullback,Pass,2026-12-15,2026-12-29,89.89,87.55,92.26,94.85,88.71,-0.0,89.89,2026-12-16,27.0,0.0,,,2026-12-16,"2026-12-16: bought 27 at $89.89 (Nison entry above Bullish Engulfing; stop $87.55, sell 1/2 at $92.26, rest $94.85)"
 AXSM,Watching,Pullback,Pass,2026-12-15,2026-12-29,150.33,140.32,167.01,170.34,150.33,0.0,,,,,,,2026-12-16,2026-12-15: new Pullback setup
 BSX,Watching,Reversal,Pass,2026-12-15,2026-12-29,45.65,43.36,49.46,50.23,45.65,0.0,,,,,,,2026-12-16,2026-12-15: new Reversal setup
 CORT,Watching,Pullback,Pass,2026-12-15,2026-12-29,77.13,70.41,88.33,90.57,76.0,-1.47,,,,,,,2026-12-16,2026-12-15: new Pullback setup
 MIRM,Watching,Breakout,Pass,2026-12-15,2026-12-29,112.2,106.29,122.06,124.03,112.2,-0.0,,,,,,,2026-12-16,2026-12-15: new Breakout setup
-MMSI,Watching,Pullback,Pass,2026-12-15,2026-12-29,88.71,84.59,95.58,96.95,88.71,-0.0,,,,,,,2026-12-16,2026-12-15: new Pullback setup
 PEN,Watching,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,325.26,0.0,,,,,,,2026-12-16,2026-12-15: new Reversal setup · 🕯 Bullish Marubozu at EMA 20 $322.81 (2026-12-14) — buy above $326.20
 RBC,Watching,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,518.44,0.67,,,,,,,2026-12-16,2026-12-15: new Pullback setup
 SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,225.43,0.46,,,,,,,2026-12-16,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
