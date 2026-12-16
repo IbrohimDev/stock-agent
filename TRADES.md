@@ -1,6 +1,6 @@
 # Trade Watchlist
 
-_Updated 2026-12-15 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
+_Updated 2026-12-16 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
 
 ## Active
 
@@ -21,8 +21,8 @@ _Updated 2026-12-15 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [AXSM](https://www.tradingview.com/chart/?symbol=AXSM) | Watching (Pullback) | $150.33 | $140.32 | $167.01 | $150.33 | +0.0% | — | — | 2026-12-15 |
 | 👀 | [BSX](https://www.tradingview.com/chart/?symbol=BSX) | Watching (Reversal) | $45.65 | $43.36 | $49.46 | $45.65 | +0.0% | — | — | 2026-12-15 |
 | 👀 | [CORT](https://www.tradingview.com/chart/?symbol=CORT) | Watching (Pullback) | $77.13 | $70.41 | $88.33 | $76.00 | -1.5% | — | — | 2026-12-15 |
-| 👀 | [MIRM](https://www.tradingview.com/chart/?symbol=MIRM) | Watching (Breakout) | $112.20 | $106.29 | $122.06 | $112.20 | +0.0% | — | — | 2026-12-15 |
-| 👀 | [MMSI](https://www.tradingview.com/chart/?symbol=MMSI) | Watching (Pullback) | $88.71 | $84.59 | $95.58 | $88.71 | +0.0% | — | — | 2026-12-15 |
+| 👀 | [MIRM](https://www.tradingview.com/chart/?symbol=MIRM) | Watching (Breakout) | $112.20 | $106.29 | $122.06 | $112.20 | -0.0% | — | — | 2026-12-15 |
+| 👀 | [MMSI](https://www.tradingview.com/chart/?symbol=MMSI) | Watching (Pullback) | $88.71 | $84.59 | $95.58 | $88.71 | -0.0% | — | — | 2026-12-15 |
 | 👀 | [PEN](https://www.tradingview.com/chart/?symbol=PEN) | Watching (Reversal) | $325.26 | $321.92 | $330.83 | $325.26 | +0.0% | — | — | 2026-12-15 |
 | 👀 | [RBC](https://www.tradingview.com/chart/?symbol=RBC) | Watching (Pullback) | $515.00 | $492.29 | $552.85 | $518.44 | +0.7% | — | — | 2026-12-15 |
 | 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $225.43 | +0.5% | — | — | 2026-12-10 |
