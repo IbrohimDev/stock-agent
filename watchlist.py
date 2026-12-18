@@ -37,6 +37,7 @@ CSV_FILE = ROOT / "trades.csv"
 MD_FILE = ROOT / "TRADES.md"
 VALID_DAYS = 14
 ACTIVE = ("Watching", "Entry hit", "Bought", "SELL: target", "SELL: stop")
+CLOSE_ABOVE = "close above"   # in the strategy name: entry = a daily close above the level (breakouts)
 FIELDS = ["ticker", "status", "strategy", "halal", "added", "valid_until", "entry", "stop", "tp1", "tp2",
           "last", "to_entry_pct", "bought_price", "bought_date", "shares", "pl_pct",
           "closed_price", "closed_date", "last_checked", "event"]
@@ -153,7 +154,15 @@ def step(r: dict, bars) -> str | None:
     t, alert = r["ticker"], None
     for day, bar in bars.iterrows():
         d, lo, hi = day.date(), float(bar["Low"]), float(bar["High"])
-        if r["status"] == "Watching":
+        if r["status"] == "Watching" and CLOSE_ABOVE in (r.get("strategy") or ""):
+            # breakout plan: the entry is a DAILY CLOSE above the level; dips inside the base are normal
+            close = float(bar["Close"])
+            if r["entry"] and close > r["entry"]:
+                r["status"] = "Entry hit"
+                alert = (f"🚀 {t}: closed at {money(close)} on {d}, above your breakout level "
+                         f"{money(r['entry'])}. If you buy, tell Claude \"I bought {t} at PRICE\". "
+                         f"Plan: stop {money(r['stop'])}, target {money(r['tp1'])}")
+        elif r["status"] == "Watching":
             if r["stop"] and lo <= r["stop"]:
                 r["status"] = "Cancelled"
                 return f"❌ {t}: fell to the stop {money(r['stop'])} on {d} before reaching entry — setup cancelled"

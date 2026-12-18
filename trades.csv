@@ -40,7 +40,7 @@ SONO,Watching,Pullback,Pass,2026-12-17,2026-12-31,19.14,17.85,21.29,21.72,19.42,
 TEM,Watching,Reversal,Pass,2026-12-18,2027-01-01,65.79,58.25,78.36,80.88,65.79,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
 TENB,Watching,Pullback,Pass,2026-12-18,2027-01-01,53.03,48.24,61.01,62.6,53.03,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
 VICR,Watching,Reversal,Pass,2026-12-18,2027-01-01,146.65,127.15,179.15,185.65,146.65,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
-WELL,Watching,Breakout,Pass,2026-12-15,2026-12-29,253.91,246.53,266.21,268.67,254.45,0.21,,,,,,,2026-12-18,2026-12-15: new Breakout setup
+WELL,Watching,Breakout (close above),Pass,2026-12-15,2026-12-29,258.29,253.19,271.9,274.48,254.45,0.21,,,,,,,2026-12-18,"2026-12-18: breakout plan: alert on a daily close above $258.29 (all-time high), ideally on above-average volume; buy ~$259, stop $253.19, target $271.90 (TP2 $274.48). Halal per Hyssa."
 ZS,Watching,Pullback,Pass,2026-12-18,2027-01-01,268.91,244.38,309.79,317.96,268.91,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
 ALV,Closed,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,-2.96,118.88,2026-12-14,2026-12-11,2026-12-14: sold at $118.88 (-3.0%)
 ANET,Cancelled,Pullback,Pass,2026-12-17,2026-12-31,204.11,186.51,233.45,239.32,219.67,7.62,,,,,,,2026-12-18,2026-12-18: cancelled by you

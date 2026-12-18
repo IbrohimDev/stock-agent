@@ -47,7 +47,7 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [TEM](https://www.tradingview.com/chart/?symbol=TEM) | Watching (Reversal) | $65.79 | $58.25 | $78.36 | $65.79 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [TENB](https://www.tradingview.com/chart/?symbol=TENB) | Watching (Pullback) | $53.03 | $48.24 | $61.01 | $53.03 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [VICR](https://www.tradingview.com/chart/?symbol=VICR) | Watching (Reversal) | $146.65 | $127.15 | $179.15 | $146.65 | +0.0% | — | — | 2026-12-18 |
-| 👀 | [WELL](https://www.tradingview.com/chart/?symbol=WELL) | Watching (Breakout) | $253.91 | $246.53 | $266.21 | $254.45 | +0.2% | — | — | 2026-12-15 |
+| 👀 | [WELL](https://www.tradingview.com/chart/?symbol=WELL) | Watching (Breakout (close above)) | $258.29 | $253.19 | $271.90 | $254.45 | +0.2% | — | — | 2026-12-15 |
 | 👀 | [ZS](https://www.tradingview.com/chart/?symbol=ZS) | Watching (Pullback) | $268.91 | $244.38 | $309.79 | $268.91 | +0.0% | — | — | 2026-12-18 |
 
 ## Finished (last 30)

@@ -41,6 +41,8 @@ in `reports/` and offer to run `/analyze` on the full matches.
   - "I sold NVDA at 195" → `python watchlist.py close NVDA 195`
   - "watch AMD at 150" → `python watchlist.py add AMD 150`; "stop watching AMD" → `python watchlist.py cancel AMD`
   - "what am I holding / watching?" → `python watchlist.py show`
+  - Breakout plans: put "close above" in the row's strategy (e.g. "Breakout (close above)"); the entry then
+    triggers on a daily close above the level, and dips inside the base don't cancel it.
   Run `git pull --rebase` first, because the daily bot also commits to these files.
 - `candles.py`: Steve Nison candlestick patterns, used **only as extra confirmation** at key levels.
   The scan marks confirmed setups with 🕯 and gives a Nison entry (above the pattern high) and stop
