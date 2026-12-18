@@ -37,6 +37,7 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [PAY](https://www.tradingview.com/chart/?symbol=PAY) | Watching (Breakout) | $35.25 | $33.03 | $38.95 | $35.25 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [PEN](https://www.tradingview.com/chart/?symbol=PEN) | Watching (Reversal) | $325.26 | $321.92 | $330.83 | $325.51 | +0.1% | — | — | 2026-12-15 |
 | 👀 | [POWI](https://www.tradingview.com/chart/?symbol=POWI) | Watching (Reversal) | $43.18 | $39.36 | $49.54 | $45.99 | +6.5% | — | — | 2026-12-17 |
+| 👀 | [PRVA](https://www.tradingview.com/chart/?symbol=PRVA) | Watching (Pullback) | $27.20 | $26.25 | $29.05 | $27.20 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [RBC](https://www.tradingview.com/chart/?symbol=RBC) | Watching (Pullback) | $515.00 | $492.29 | $552.85 | $528.12 | +2.5% | — | — | 2026-12-15 |
 | 👀 | [RMBS](https://www.tradingview.com/chart/?symbol=RMBS) | Watching (Pullback) | $87.92 | $79.11 | $102.61 | $95.55 | +8.7% | — | — | 2026-12-17 |
 | 👀 | [RXO](https://www.tradingview.com/chart/?symbol=RXO) | Watching (Breakout) | $29.67 | $28.89 | $30.97 | $29.67 | +0.0% | — | — | 2026-12-18 |
