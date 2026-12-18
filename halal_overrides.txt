@@ -6,3 +6,5 @@ ASND   # 2026-12-18 Hyssa: non-compliant revenue 15.83% > 5%
 ANET   # 2026-12-18 Hyssa: non-compliant
 FIX    # 2026-12-18 Hyssa: non-compliant
 AVGO   # 2026-12-18 Hyssa: non-compliant
+NYT    # 2026-12-18 Hyssa: non-compliant
+RBC    # 2026-12-18 Hyssa: non-compliant

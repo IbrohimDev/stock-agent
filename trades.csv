@@ -31,7 +31,6 @@ PAY,Watching,Breakout,Pass,2026-12-18,2027-01-01,35.25,33.03,38.95,39.69,35.25,0
 PEN,Watching,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,325.51,0.08,,,,,,,2026-12-18,2026-12-15: new Reversal setup · 🕯 Bullish Marubozu at EMA 20 $322.81 (2026-12-14) — buy above $326.20
 POWI,Watching,Reversal,Pass,2026-12-17,2026-12-31,43.18,39.36,49.54,50.82,45.99,6.51,,,,,,,2026-12-18,2026-12-17: new Reversal setup
 PRVA,Watching,Pullback,Pass,2026-12-18,2027-01-01,27.2,26.25,29.05,29.42,27.2,0.0,,,,,,,2026-12-18,"2026-12-18: limit buy order placed at $27.20 (Pullback 4/4, Bullish Engulfing 12/16), stop $26.25, target $29.05 (TP2 $29.42); partial profit near $28.80. Halal per Hyssa."
-RBC,Watching,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,528.12,2.55,,,,,,,2026-12-18,2026-12-15: new Pullback setup
 RMBS,Watching,Pullback,Pass,2026-12-17,2026-12-31,87.92,79.11,102.61,105.55,95.55,8.68,,,,,,,2026-12-18,2026-12-17: new Pullback setup
 RXO,Watching,Breakout,Pass,2026-12-18,2027-01-01,29.67,28.89,30.97,31.23,29.67,0.0,,,,,,,2026-12-18,2026-12-18: new Breakout setup · 🕯 Morning Star at support zone $28.73 (2026-12-17) — buy above $29.72
 SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,226.0,0.71,,,,,,,2026-12-18,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
@@ -53,4 +52,5 @@ HLN,Closed,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.2,-3.66,9
 INSW,Cancelled,Breakout,Pass,2026-12-10,2026-12-24,103.6,97.81,113.25,115.18,97.86,-5.54,,,,,,,2026-12-11,2026-12-11: ❌ INSW: fell to the stop $97.81 on 2026-12-11 before reaching entry — setup cancelled
 LH,Cancelled,Breakout,Pass,2026-12-11,2026-12-25,377.0,369.9,388.8,398.8,377.0,0.0,,,,,,,2026-12-11,2026-12-11: cancelled by you
 MMSI,Closed,Pullback,Pass,2026-12-15,2026-12-29,89.89,87.55,92.26,94.85,86.97,-3.25,89.89,2026-12-16,27.0,-3.25,86.97,2026-12-18,2026-12-18,2026-12-18: sold at $86.97 (-3.2%)
+RBC,Cancelled,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,528.12,2.55,,,,,,,2026-12-18,2026-12-18: cancelled by you
 XOM,Closed,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,161.9,-1.22,163.21,2026-12-09,15.0,-2.86,158.55,2026-12-11,2026-12-09,2026-12-11: sold at $158.55 (-2.9%)

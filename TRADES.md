@@ -38,7 +38,6 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [PEN](https://www.tradingview.com/chart/?symbol=PEN) | Watching (Reversal) | $325.26 | $321.92 | $330.83 | $325.51 | +0.1% | — | — | 2026-12-15 |
 | 👀 | [POWI](https://www.tradingview.com/chart/?symbol=POWI) | Watching (Reversal) | $43.18 | $39.36 | $49.54 | $45.99 | +6.5% | — | — | 2026-12-17 |
 | 👀 | [PRVA](https://www.tradingview.com/chart/?symbol=PRVA) | Watching (Pullback) | $27.20 | $26.25 | $29.05 | $27.20 | +0.0% | — | — | 2026-12-18 |
-| 👀 | [RBC](https://www.tradingview.com/chart/?symbol=RBC) | Watching (Pullback) | $515.00 | $492.29 | $552.85 | $528.12 | +2.5% | — | — | 2026-12-15 |
 | 👀 | [RMBS](https://www.tradingview.com/chart/?symbol=RMBS) | Watching (Pullback) | $87.92 | $79.11 | $102.61 | $95.55 | +8.7% | — | — | 2026-12-17 |
 | 👀 | [RXO](https://www.tradingview.com/chart/?symbol=RXO) | Watching (Breakout) | $29.67 | $28.89 | $30.97 | $29.67 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [SLAB](https://www.tradingview.com/chart/?symbol=SLAB) | Watching (Pullback) | $224.40 | $222.81 | $227.05 | $226.00 | +0.7% | — | — | 2026-12-10 |
@@ -56,6 +55,7 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | Stock | Result | Entry | Bought | Sold | P/L | Note |
 |---|---|---|---|---|---|---|
 | XOM | Closed | $163.90 | $163.21 | $158.55 | -2.9% | 2026-12-11: sold at $158.55 (-2.9%) |
+| RBC | Cancelled | $515.00 | — | — | — | 2026-12-18: cancelled by you |
 | MMSI | Closed | $89.89 | $89.89 | $86.97 | -3.2% | 2026-12-18: sold at $86.97 (-3.2%) |
 | LH | Cancelled | $377.00 | — | — | — | 2026-12-11: cancelled by you |
 | INSW | Cancelled | $103.60 | — | — | — | 2026-12-11: ❌ INSW: fell to the stop $97.81 on 2026-12-11 before reaching entry  |
