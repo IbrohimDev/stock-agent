@@ -14,7 +14,6 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 🎯 | [EXPO](https://www.tradingview.com/chart/?symbol=EXPO) | Entry hit (Pullback) | $93.81 | $90.56 | $99.23 | $93.00 | -0.9% | — | — | 2026-12-11 |
 | 🎯 | [OPCH](https://www.tradingview.com/chart/?symbol=OPCH) | Entry hit (Pullback) | $31.55 | $31.34 | $31.91 | $31.45 | -0.3% | — | — | 2026-12-11 |
 | 👀 | [ALKS](https://www.tradingview.com/chart/?symbol=ALKS) | Watching (Breakout) | $67.91 | $63.46 | $75.32 | $69.01 | +1.6% | — | — | 2026-12-17 |
-| 👀 | [ANET](https://www.tradingview.com/chart/?symbol=ANET) | Watching (Pullback) | $204.11 | $186.51 | $233.45 | $219.67 | +7.6% | — | — | 2026-12-17 |
 | 👀 | [ANF](https://www.tradingview.com/chart/?symbol=ANF) | Watching (Pullback) | $182.29 | $169.39 | $203.78 | $182.29 | +0.0% | — | — | 2026-12-18 |
 | 👀 | [AXSM](https://www.tradingview.com/chart/?symbol=AXSM) | Watching (Pullback) | $150.33 | $140.32 | $167.01 | $141.06 | -6.2% | — | — | 2026-12-15 |
 | 👀 | [BB](https://www.tradingview.com/chart/?symbol=BB) | Watching (Breakout) | $11.71 | $10.80 | $13.22 | $11.71 | +0.0% | — | — | 2026-12-18 |
@@ -64,6 +63,7 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | AVPT | Closed | $18.00 | $18.00 | $18.46 | +2.6% | 2026-12-18: sold at $18.46 (+2.6%) |
 | AVGO | Cancelled | $351.93 | — | — | — | 2026-12-18: cancelled by you |
 | ARQT | Closed | $30.90 | $31.29 | $33.10 | +5.8% | 2026-12-18: sold at $33.10 (+5.8%) |
+| ANET | Cancelled | $204.11 | — | — | — | 2026-12-18: cancelled by you |
 | ALV | Closed | $120.40 | $122.50 | $118.88 | -3.0% | 2026-12-14: sold at $118.88 (-3.0%) |
 
 Tracking and alerts only — every buy and sell is your own decision.
