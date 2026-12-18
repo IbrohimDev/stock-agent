@@ -1,5 +1,4 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
-AVGO,Entry hit,Reversal,Pass,2026-12-11,2026-12-25,351.93,323.06,400.06,409.68,389.05,10.55,,,,,,,2026-12-18,"2026-12-14: 🎯 AVGO: reached your entry $351.93 on 2026-12-14. If you buy, tell Claude ""I bought AVGO at PRICE"". Plan: stop $323.06, target $400.06"
 CHWY,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.69,0.27,,,,,,,2026-12-18,"2026-12-11: 🎯 CHWY: reached your entry $25.62 on 2026-12-11. If you buy, tell Claude ""I bought CHWY at PRICE"". Plan: stop $23.73, target $28.77"
 CSCO,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,125.22,6.16,,,,,,,2026-12-18,"2026-12-11: 🎯 CSCO: reached your entry $117.95 on 2026-12-11. If you buy, tell Claude ""I bought CSCO at PRICE"". Plan: stop $111.39, target $128.88"
 CSL,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,417.86,398.36,450.37,456.87,397.48,-4.88,,,,,,,2026-12-18,"2026-12-14: 🎯 CSL: reached your entry $417.86 on 2026-12-14. If you buy, tell Claude ""I bought CSL at PRICE"". Plan: stop $398.36, target $450.37"
@@ -46,6 +45,7 @@ WELL,Watching,Breakout,Pass,2026-12-15,2026-12-29,253.91,246.53,266.21,268.67,25
 ZS,Watching,Pullback,Pass,2026-12-18,2027-01-01,268.91,244.38,309.79,317.96,268.91,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
 ALV,Closed,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,-2.96,118.88,2026-12-14,2026-12-11,2026-12-14: sold at $118.88 (-3.0%)
 ARQT,Closed,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,33.1,7.12,31.29,2026-12-11,80.0,5.78,33.1,2026-12-18,2026-12-18,2026-12-18: sold at $33.10 (+5.8%)
+AVGO,Cancelled,Reversal,Pass,2026-12-11,2026-12-25,351.93,323.06,400.06,409.68,389.05,10.55,,,,,,,2026-12-18,2026-12-18: cancelled by you
 AVPT,Closed,Pullback,Pass,2026-12-15,2026-12-29,18.0,17.4,19.25,19.88,18.46,2.56,18.0,2026-12-15,120.0,2.56,18.46,2026-12-18,2026-12-18,2026-12-18: sold at $18.46 (+2.6%)
 ENSG,Closed,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,194.11,0.94,192.3,2026-12-09,13.0,0.94,194.11,2026-12-18,2026-12-18,2026-12-18: sold at $194.11 (+0.9%)
 HLN,Closed,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.2,-3.66,9.55,2026-12-14,255.0,-3.66,9.2,2026-12-18,2026-12-18,2026-12-18: sold at $9.20 (-3.7%)

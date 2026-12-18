@@ -1,0 +1,8 @@
+# Stocks the user's halal app (Hyssa, AAOIFI) marks NON-COMPLIANT.
+# The app sees revenue by source; the scanner only sees interest income and ratios,
+# so this list always wins: these stocks are never scanned or shown as halal.
+# One ticker per line; text after # is a note.
+ASND   # 2026-12-18 Hyssa: non-compliant revenue 15.83% > 5%
+ANET   # 2026-12-18 Hyssa: non-compliant
+FIX    # 2026-12-18 Hyssa: non-compliant
+AVGO   # 2026-12-18 Hyssa: non-compliant

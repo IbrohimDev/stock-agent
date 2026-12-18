@@ -20,16 +20,23 @@ the user's own rules, which come from their Notion page "Halal trading concepts"
    and day trading or scalping. Mention this if the user asks about any of them.
 
 ## How to work
-1. Get the exact numbers: `python analyze.py TICKER halal` (run it in the project folder).
+0. **First check `halal_overrides.txt`.** If the ticker is listed (or `analyze.py` shows
+   `user_override`), the answer is **NOT HALAL ❌** because the user's halal app (Hyssa, AAOIFI)
+   rejects it. Stop there: the app wins over every ratio.
+1. Get the exact numbers: `.venv/bin/python analyze.py TICKER halal` (run it in the project folder).
 2. Read `business_summary` and `industry`, and judge rule 1 yourself.
-3. For rule 2, use `interest_income_to_revenue_pct` if it exists. Otherwise, search the web for the
+3. For rule 2, `interest_income_to_revenue_pct` covers **only interest income**. It cannot see
+   non-compliant revenue by business line, which is where most failures come from (ASND passed it
+   at 1.27% while Hyssa found 15.83%). So use it as a lower bound, and also search the web for the
    latest 10-K or 10-Q, or for a Musaffa or Zoya page on the company, to see its non-halal revenue.
 4. Check rules 3 and 4 with `debt_to_mcap_pct` and `cash_to_mcap_pct`.
 5. If any number is missing, search for it. Never invent a number.
 
 ## Output
-Start with one line: **HALAL ✅**, **NOT HALAL ❌** or **DOUBTFUL ⚠️** (the data is unclear or a
-ratio is within 3% of a limit). Then a short table with one row per rule: the rule, the value, and
+Never say plain "HALAL ✅" from the ratios alone: a pass here means **PASSES RATIO SCREEN ✅ —
+confirm in your halal app (Hyssa) before buying**, because revenue by source isn't checked.
+If the stock fails, start with **NOT HALAL ❌**; if it's unclear, **DOUBTFUL ⚠️** (the data is
+unclear or a ratio is within 3% of a limit). Then a short table with one row per rule: the rule, the value, and
 pass or fail. End with your sources. Keep the whole answer under about 15 lines. Answer in the
 language the user writes in. Tell the user to confirm with a scholar or screening service if the
 result is doubtful.

@@ -12,7 +12,10 @@ This folder is the user's halal stock-analysis workspace. All rules come from th
   so). Two modes: long-term (score decides) and swing (PASS/AVOID filter only), plus an earnings
   warning. `python analyze.py TICKER fundamental`. Don't change the user's Notion notes unless asked.
 - Agents in `.claude/agents/`:
-  - **halal-checker**: Shariah filter (AAOIFI 30% ratios, 5% non-halal income, business activity)
+  - **halal-checker**: Shariah filter (AAOIFI 30% ratios, 5% non-halal income, business activity).
+    Its revenue check only sees interest income, so a pass is a ratio-screen pass: the user confirms
+    in their halal app (Hyssa), which wins. Stocks the app rejects go in `halal_overrides.txt`
+    (always "fail" in the scan and `analyze.py`). When the user says "X isn't halal", add it there.
   - **fundamental-analyst**: the user's fundamental rules, score /100, cheap / fair / expensive
   - **technical-analyst**: the user's Reversal, Breakout and Pullback strategies
   - **risk-manager**: ATR stop loss and take profit, the 2% and 25% rules

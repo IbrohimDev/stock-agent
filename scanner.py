@@ -68,6 +68,7 @@ HALAL_BLOCKED_INDUSTRIES = (
 )
 HALAL_CACHE_FILE = "halal_cache.json"
 HALAL_CACHE_DAYS = 30         # fundamentals change quarterly; refresh monthly
+HALAL_OVERRIDES_FILE = "halal_overrides.txt"   # tickers the user's halal app rejects: always "fail"
 HALAL_FETCH_THREADS = 4       # more parallel requests get throttled by Yahoo (empty answers)
 SCAN_UNKNOWN_HALAL = True     # scan stocks whose halal data is missing (marked "check")
 
@@ -382,6 +383,20 @@ BENCH_FIELDS = ("sector", "industry", "trailingPE", "priceToSalesTrailing12Month
                 "revenueGrowth", "earningsGrowth", "freeCashflow", "totalRevenue", "marketCap")
 
 
+def halal_overrides() -> dict[str, str]:
+    """Tickers the user's halal app (Hyssa) marks non-compliant, with the note. These always fail:
+    the app sees revenue by source, this scanner only sees interest income and balance-sheet ratios."""
+    out = {}
+    p = Path(HALAL_OVERRIDES_FILE)
+    if p.exists():
+        for line in p.read_text(encoding="utf-8").splitlines():
+            t, _, note = line.partition("#")
+            t = t.strip().upper()
+            if t:
+                out[t] = note.strip()
+    return out
+
+
 def halal_status(tickers: list[str]) -> dict[str, dict]:
     cache = {}
     if Path(HALAL_CACHE_FILE).exists():
@@ -424,7 +439,14 @@ def halal_status(tickers: list[str]) -> dict[str, dict]:
                     print(f"    {n}/{len(stale)}", file=sys.stderr, flush=True)
                     Path(HALAL_CACHE_FILE).write_text(json.dumps(cache, indent=1))
         Path(HALAL_CACHE_FILE).write_text(json.dumps(cache, indent=1))
-    return {t: cache[t] for t in tickers}
+    over = halal_overrides()
+    out = {}
+    for t in tickers:
+        out[t] = cache[t]
+        if t in over:
+            out[t] = {**cache[t], "status": "fail",
+                      "reason": f"non-compliant per your halal app ({over[t] or 'halal_overrides.txt'})"}
+    return out
 
 
 def evaluate_halal(info: dict) -> dict:

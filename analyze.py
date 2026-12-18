@@ -84,6 +84,11 @@ def halal(ticker: str) -> dict:
                 out[row.lower().replace(" ", "_")] = _r(inc.loc[row].iloc[0], 0)
     except Exception:
         pass
+    over = s.halal_overrides()
+    if ticker.upper() in over:
+        out["auto_check"] = {"status": "fail", "reason": "non-compliant per the user's halal app (Hyssa): "
+                             + (over[ticker.upper()] or "listed in halal_overrides.txt")}
+        out["user_override"] = "NOT HALAL: the user's halal app rejects it; this overrides every ratio below"
     if out["market_cap"]:
         out["debt_to_mcap_pct"] = _r((out["total_debt"] or 0) / out["market_cap"] * 100, 1)
         out["cash_to_mcap_pct"] = _r((out["total_cash"] or 0) / out["market_cap"] * 100, 1)

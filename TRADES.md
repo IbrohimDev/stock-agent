@@ -6,7 +6,6 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 🎯 | [AVGO](https://www.tradingview.com/chart/?symbol=AVGO) | Entry hit (Reversal) | $351.93 | $323.06 | $400.06 | $389.05 | +10.6% | — | — | 2026-12-11 |
 | 🎯 | [CHWY](https://www.tradingview.com/chart/?symbol=CHWY) | Entry hit (Reversal) | $25.62 | $23.73 | $28.77 | $25.69 | +0.3% | — | — | 2026-12-10 |
 | 🎯 | [CSCO](https://www.tradingview.com/chart/?symbol=CSCO) | Entry hit (Reversal) | $117.95 | $111.39 | $128.88 | $125.22 | +6.2% | — | — | 2026-12-10 |
 | 🎯 | [CSL](https://www.tradingview.com/chart/?symbol=CSL) | Entry hit (Pullback) | $417.86 | $398.36 | $450.37 | $397.48 | -4.9% | — | — | 2026-12-11 |
@@ -63,6 +62,7 @@ _Updated 2026-12-18 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | HLN | Closed | $9.55 | $9.55 | $9.20 | -3.7% | 2026-12-18: sold at $9.20 (-3.7%) |
 | ENSG | Closed | $192.30 | $192.30 | $194.11 | +0.9% | 2026-12-18: sold at $194.11 (+0.9%) |
 | AVPT | Closed | $18.00 | $18.00 | $18.46 | +2.6% | 2026-12-18: sold at $18.46 (+2.6%) |
+| AVGO | Cancelled | $351.93 | — | — | — | 2026-12-18: cancelled by you |
 | ARQT | Closed | $30.90 | $31.29 | $33.10 | +5.8% | 2026-12-18: sold at $33.10 (+5.8%) |
 | ALV | Closed | $120.40 | $122.50 | $118.88 | -3.0% | 2026-12-14: sold at $118.88 (-3.0%) |
 
