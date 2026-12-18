@@ -1,6 +1,6 @@
 # Stock Scanner Agent
 
-Every day this agent checks the 548 stocks in `watchlist.txt` against the rules in your Notion
+Every day this agent checks the ~1,640 stocks in `watchlist.txt` (all liquid Nasdaq + NYSE stocks; rebuild with `python build_watchlist.py`) against the rules in your Notion
 **Trading** notes and writes a report showing which stocks match.
 
 | Step | Your rule (from Notion) |
@@ -48,7 +48,7 @@ The agents get their numbers from `analyze.py`, so the prices and indicators are
 with five improvements:
 
 1. **Your rule + sector peers:** each metric is also compared with the median of its industry
-   (from the data of all 548 stocks), and the final rating is the average of the two.
+   (from the data of all ~1,640 stocks), and the final rating is the average of the two.
 2. **Weighted categories:** Growth 25 · Profitability 20 · Valuation 15 · Health 15 · Efficiency 15 ·
    Cash & shareholders 10.
 3. **3-year growth** (CAGR) and its consistency.
@@ -89,7 +89,7 @@ python scanner.py --tickers NVDA AMD ASML --open   # quick test with a few stock
 ```
 
 The first full run takes about 10–15 minutes, because it reads the halal ratios of all
-548 companies. Those ratios are cached for 30 days, so later runs take about 3–5 minutes.
+~1,640 companies. Those ratios are cached for 30 days, so later runs take about 3–5 minutes.
 Reports are saved in `reports/` as `report_YYYY-MM-DD.html` and a `.csv` you can open in Excel.
 
 ## 3. Make it run by itself every day

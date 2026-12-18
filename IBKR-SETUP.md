@@ -12,7 +12,7 @@ Once connected, your agents read data from your IBKR account:
 the project, and in step 3 you also lock the API to read-only on IBKR's side.
 
 The daily scanner (`scanner.py`, GitHub Actions) keeps using Yahoo. IBKR limits how fast you can
-download history, so 548 stocks a day is too many. IBKR is used for the stocks the agents analyze.
+download history, so ~1,640 stocks a day is too many. IBKR is used for the stocks the agents analyze.
 
 ---
 

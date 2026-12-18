@@ -1,7 +1,7 @@
 # Run the scanner every day on GitHub (Mac can be off)
 
 Setup takes about 10 minutes. After that, every weekday at **08:00 Tashkent time**, GitHub scans
-your 548 stocks and sends the result to your Telegram.
+your ~1,640 stocks and sends the result to your Telegram.
 
 ## Step 1: Create a Telegram bot
 
@@ -50,7 +50,7 @@ Secrets are encrypted. They never appear in the code or the logs.
 2. For a quick first test, type `NVDA AMD ASML` in the tickers box → **Run workflow**.
 3. After about 2 minutes you should get a Telegram message.
 4. Then run it once with the tickers box **empty** to scan everything. The first full run takes about 15 minutes,
-   because it checks the halal ratios of all 548 companies. Later runs take about 5 minutes.
+   because it checks the halal ratios of all ~1,640 companies. Later runs take about 5 minutes.
 
 That's it. From now on it runs automatically every weekday.
 

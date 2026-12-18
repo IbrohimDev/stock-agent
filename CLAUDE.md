@@ -3,12 +3,12 @@
 This folder is the user's halal stock-analysis workspace. All rules come from their Notion
 "Trading" notes.
 
-- `scanner.py`: daily scan of all 548 stocks in `watchlist.txt`. It writes `reports/report_DATE.html`.
+- `scanner.py`: daily scan of all ~1,640 stocks in `watchlist.txt` (every liquid Nasdaq + NYSE common stock: price ≥ $10, 50-day avg dollar volume ≥ $20M, plus the original 548, minus businesses that fail halal: banks, insurers, etc.). Rebuild it with `python build_watchlist.py`. It writes `reports/report_DATE.html`.
 - `analyze.py TICKER [halal|fundamental|swing|technical|risk|all]`: exact numbers for one stock as JSON.
   Always use it for prices and indicators; never guess numbers.
 - `fundamentals.py`: the user's fundamental rules (Notion → Fundamental analysis), improved: each
-  metric is rated by the fixed rule AND against industry peers (medians from the cached data of all
-  548 stocks), weighted categories, 3-year growth, plus FCF and dilution (added by Claude, label them
+  metric is rated by the fixed rule AND against industry peers (medians from the cached data of all the watchlist
+  stocks), weighted categories, 3-year growth, plus FCF and dilution (added by Claude, label them
   so). Two modes: long-term (score decides) and swing (PASS/AVOID filter only), plus an earnings
   warning. `python analyze.py TICKER fundamental`. Don't change the user's Notion notes unless asked.
 - Agents in `.claude/agents/`:

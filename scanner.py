@@ -68,6 +68,7 @@ HALAL_BLOCKED_INDUSTRIES = (
 )
 HALAL_CACHE_FILE = "halal_cache.json"
 HALAL_CACHE_DAYS = 30         # fundamentals change quarterly; refresh monthly
+HALAL_FETCH_THREADS = 4       # more parallel requests get throttled by Yahoo (empty answers)
 SCAN_UNKNOWN_HALAL = True     # scan stocks whose halal data is missing (marked "check")
 
 VOLUME_MULT = 1.0             # breakout volume must be > average * this
@@ -386,15 +387,28 @@ def halal_status(tickers: list[str]) -> dict[str, dict]:
     if Path(HALAL_CACHE_FILE).exists():
         cache = json.loads(Path(HALAL_CACHE_FILE).read_text())
     today = dt.date.today()
-    stale = [t for t in tickers if t not in cache or "fund" not in cache[t] or
-             (today - dt.date.fromisoformat(cache[t]["date"])).days > HALAL_CACHE_DAYS]
+    def is_stale(t):
+        c = cache.get(t)
+        if not c or "fund" not in c:
+            return True
+        age = (today - dt.date.fromisoformat(c["date"])).days
+        # an empty Yahoo answer (often rate limiting) is retried on the next day's run, not kept 30 days
+        return age > HALAL_CACHE_DAYS or (c.get("reason") == "no fundamentals data" and age >= 1)
+
+    stale = [t for t in tickers if is_stale(t)]
 
     def fetch(t):
+        import time
         import yfinance as yf
-        try:
-            info = yf.Ticker(t).info or {}
-        except Exception:
-            info = {}
+        info = {}
+        for attempt in range(3):           # Yahoo throttles bursts: back off and retry
+            try:
+                info = yf.Ticker(t).info or {}
+            except Exception:
+                info = {}
+            if info.get("marketCap"):
+                break
+            time.sleep(3 * (attempt + 1))
         res = evaluate_halal(info)
         # also keep a few fundamentals: fundamentals.py builds sector medians from them
         res["fund"] = {k: info.get(k) for k in BENCH_FIELDS}
@@ -402,10 +416,13 @@ def halal_status(tickers: list[str]) -> dict[str, dict]:
 
     if stale:
         print(f"  checking halal ratios for {len(stale)} stocks (cached for {HALAL_CACHE_DAYS} days)…")
-        with ThreadPoolExecutor(8) as ex:
-            for t, res in ex.map(fetch, stale):
+        with ThreadPoolExecutor(HALAL_FETCH_THREADS) as ex:
+            for n, (t, res) in enumerate(ex.map(fetch, stale), 1):
                 res["date"] = today.isoformat()
                 cache[t] = res
+                if n % 100 == 0:           # save progress so an interrupted run isn't lost
+                    print(f"    {n}/{len(stale)}", file=sys.stderr, flush=True)
+                    Path(HALAL_CACHE_FILE).write_text(json.dumps(cache, indent=1))
         Path(HALAL_CACHE_FILE).write_text(json.dumps(cache, indent=1))
     return {t: cache[t] for t in tickers}
 

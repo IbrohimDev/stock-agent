@@ -2,7 +2,7 @@
 Fundamental analysis by YOUR rules (Notion → Trading → Fundamental analysis), improved:
 
   1. Sector-relative: every metric gets your fixed rule AND a comparison with the median of its
-     sector/industry peers (from the 548-stock cache). The final rating is the average of both,
+     sector/industry peers (from the ~1,640-stock cache). The final rating is the average of both,
      so tech isn't punished for always "looking expensive" and energy for "low" margins.
   2. Weighted categories: overlapping metrics (P/E, P/S, P/B, P/CF…) share ONE category score.
   3. Growth uses the 3-year growth rate (CAGR) and how consistent it was, not one noisy year.
