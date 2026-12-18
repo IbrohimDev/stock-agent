@@ -1,39 +1,54 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
-AVGO,Entry hit,Reversal,Pass,2026-12-11,2026-12-25,351.93,323.06,400.06,409.68,360.68,2.49,,,,,,,2026-12-17,"2026-12-14: 🎯 AVGO: reached your entry $351.93 on 2026-12-14. If you buy, tell Claude ""I bought AVGO at PRICE"". Plan: stop $323.06, target $400.06"
-CHWY,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.53,-0.35,,,,,,,2026-12-17,"2026-12-11: 🎯 CHWY: reached your entry $25.62 on 2026-12-11. If you buy, tell Claude ""I bought CHWY at PRICE"". Plan: stop $23.73, target $28.77"
-CSCO,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,120.15,1.87,,,,,,,2026-12-17,"2026-12-11: 🎯 CSCO: reached your entry $117.95 on 2026-12-11. If you buy, tell Claude ""I bought CSCO at PRICE"". Plan: stop $111.39, target $128.88"
-CSL,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,417.86,398.36,450.37,456.87,398.12,-4.72,,,,,,,2026-12-17,"2026-12-14: 🎯 CSL: reached your entry $417.86 on 2026-12-14. If you buy, tell Claude ""I bought CSL at PRICE"". Plan: stop $398.36, target $450.37"
-CTAS,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,223.86,216.58,235.99,238.42,217.59,-2.8,,,,,,,2026-12-17,2026-12-15: 📅 CTAS: earnings 2026-12-17 (in 2 day(s)). Entering just before earnings is a gamble; consider waiting until after the report.
-DOCU,Entry hit,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,80.9,-2.66,,,,,,,2026-12-17,"2026-12-11: 🎯 DOCU: reached your entry $83.11 on 2026-12-11. If you buy, tell Claude ""I bought DOCU at PRICE"". Plan: stop $76.72, target $93.78"
-EXPO,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,93.81,90.56,99.23,100.32,92.3,-1.61,,,,,,,2026-12-17,"2026-12-14: 🎯 EXPO: reached your entry $93.81 on 2026-12-14. If you buy, tell Claude ""I bought EXPO at PRICE"". Plan: stop $90.56, target $99.23"
-OPCH,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,31.55,31.34,31.91,31.98,31.45,-0.32,,,,,,,2026-12-17,"2026-12-14: 🎯 OPCH: reached your entry $31.55 on 2026-12-14. If you buy, tell Claude ""I bought OPCH at PRICE"". Plan: stop $31.34, target $31.91"
-ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,32.46,5.05,31.29,2026-12-11,80.0,3.74,,,2026-12-17,"2026-12-14: stop moved up to $31.05 (below $31.15 support), target $33.30"
-AVPT,Bought,Pullback,Pass,2026-12-15,2026-12-29,18.0,17.4,19.25,19.88,18.63,3.5,18.0,2026-12-15,120.0,3.5,,,2026-12-17,"2026-12-15: bought 120 at $18.00 (Pullback 4/4), stop $17.40, target $19.25 (TP2 $19.88 needs a break of $19.29)"
-ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,189.02,-1.71,192.3,2026-12-09,13.0,-1.71,,,2026-12-17,"2026-12-15: ⚠️ ENSG: bearish Evening Star on 2026-12-15 (Nison warning). Your plan still rules: stop $185.61, target $203.45 — consider whether to tighten your stop or exit early"
-HLN,Bought,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.3,-2.62,9.55,2026-12-14,255.0,-2.62,,,2026-12-17,"2026-12-14: bought 255 at $9.55 (Pullback 4/4), stop $9.32, target $10.12"
-MMSI,Bought,Pullback,Pass,2026-12-15,2026-12-29,89.89,87.55,92.26,94.85,87.99,-2.11,89.89,2026-12-16,27.0,-2.11,,,2026-12-17,"2026-12-16: bought 27 at $89.89 (Nison entry above Bullish Engulfing; stop $87.55, sell 1/2 at $92.26, rest $94.85)"
-ALKS,Watching,Breakout,Pass,2026-12-17,2026-12-31,67.91,63.46,75.32,76.8,67.91,0.0,,,,,,,2026-12-17,2026-12-17: new Breakout setup
-ANET,Watching,Pullback,Pass,2026-12-17,2026-12-31,204.11,186.51,233.45,239.32,204.11,0.0,,,,,,,2026-12-17,2026-12-17: new Pullback setup
-AXSM,Watching,Pullback,Pass,2026-12-15,2026-12-29,150.33,140.32,167.01,170.34,135.61,-9.79,,,,,,,2026-12-17,2026-12-15: new Pullback setup
-BSX,Watching,Reversal,Pass,2026-12-15,2026-12-29,45.65,43.36,49.46,50.23,45.71,0.13,,,,,,,2026-12-17,2026-12-15: new Reversal setup
-CORT,Watching,Pullback,Pass,2026-12-15,2026-12-29,77.13,70.41,88.33,90.57,76.68,-0.58,,,,,,,2026-12-17,2026-12-15: new Pullback setup
-FLEX,Watching,Reversal,Pass,2026-12-17,2026-12-31,81.51,72.52,96.49,99.49,81.51,0.0,,,,,,,2026-12-17,2026-12-17: new Reversal setup
-FROG,Watching,Pullback,Pass,2026-12-17,2026-12-31,111.47,99.47,131.47,135.48,111.47,0.0,,,,,,,2026-12-17,2026-12-17: new Pullback setup
-GH,Watching,Reversal,Pass,2026-12-17,2026-12-31,175.28,162.48,196.61,200.88,175.28,0.0,,,,,,,2026-12-17,2026-12-17: new Reversal setup
-GNRC,Watching,Pullback,Pass,2026-12-17,2026-12-31,218.45,201.21,247.19,252.93,218.45,0.0,,,,,,,2026-12-17,2026-12-17: new Pullback setup · 🕯 Inverted Hammer at support zone $206.30 (2026-12-14) — buy above $211.08
-JBL,Watching,Breakout,Pass,2026-12-17,2026-12-31,287.42,265.29,324.31,331.68,287.42,0.0,,,,,,,2026-12-17,2026-12-17: new Breakout setup
-KEYS,Watching,Reversal,Pass,2026-12-17,2026-12-31,314.82,294.4,348.86,355.66,314.82,0.0,,,,,,,2026-12-17,2026-12-17: new Reversal setup
-MIRM,Watching,Breakout,Pass,2026-12-15,2026-12-29,112.2,106.29,122.06,124.03,112.25,0.04,,,,,,,2026-12-17,2026-12-15: new Breakout setup
-MTSI,Watching,Reversal,Pass,2026-12-17,2026-12-31,247.8,220.59,293.14,302.21,247.8,0.0,,,,,,,2026-12-17,2026-12-17: new Reversal setup
-MU,Watching,Breakout,Pass,2026-12-17,2026-12-31,801.79,709.42,955.74,986.53,801.79,0.0,,,,,,,2026-12-17,2026-12-17: new Breakout setup · ⚠️ earnings in 0 day(s) (2026-12-17): the price can gap past your stop
-PEN,Watching,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,325.71,0.14,,,,,,,2026-12-17,2026-12-15: new Reversal setup · 🕯 Bullish Marubozu at EMA 20 $322.81 (2026-12-14) — buy above $326.20
-POWI,Watching,Reversal,Pass,2026-12-17,2026-12-31,43.18,39.36,49.54,50.82,43.18,0.0,,,,,,,2026-12-17,2026-12-17: new Reversal setup
-RBC,Watching,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,520.31,1.03,,,,,,,2026-12-17,2026-12-15: new Pullback setup
-RMBS,Watching,Pullback,Pass,2026-12-17,2026-12-31,87.92,79.11,102.61,105.55,87.92,0.0,,,,,,,2026-12-17,2026-12-17: new Pullback setup
-SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,225.51,0.49,,,,,,,2026-12-17,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
-SMTC,Watching,Reversal,Pass,2026-12-15,2026-12-29,107.16,92.4,131.76,136.68,115.51,7.79,,,,,,,2026-12-17,2026-12-15: new Reversal setup
-SONO,Watching,Pullback,Pass,2026-12-17,2026-12-31,19.14,17.85,21.29,21.72,19.14,0.0,,,,,,,2026-12-17,2026-12-17: new Pullback setup · 🕯 Bullish Engulfing at support zone $17.94 (2026-12-16) — buy above $19.39
-WELL,Watching,Breakout,Pass,2026-12-15,2026-12-29,253.91,246.53,266.21,268.67,253.16,-0.3,,,,,,,2026-12-17,2026-12-15: new Breakout setup
+AVGO,Entry hit,Reversal,Pass,2026-12-11,2026-12-25,351.93,323.06,400.06,409.68,389.05,10.55,,,,,,,2026-12-18,"2026-12-14: 🎯 AVGO: reached your entry $351.93 on 2026-12-14. If you buy, tell Claude ""I bought AVGO at PRICE"". Plan: stop $323.06, target $400.06"
+CHWY,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,25.62,23.73,28.77,29.4,25.69,0.27,,,,,,,2026-12-18,"2026-12-11: 🎯 CHWY: reached your entry $25.62 on 2026-12-11. If you buy, tell Claude ""I bought CHWY at PRICE"". Plan: stop $23.73, target $28.77"
+CSCO,Entry hit,Reversal,Pass,2026-12-10,2026-12-24,117.95,111.39,128.88,131.06,125.22,6.16,,,,,,,2026-12-18,"2026-12-11: 🎯 CSCO: reached your entry $117.95 on 2026-12-11. If you buy, tell Claude ""I bought CSCO at PRICE"". Plan: stop $111.39, target $128.88"
+CSL,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,417.86,398.36,450.37,456.87,397.48,-4.88,,,,,,,2026-12-18,"2026-12-14: 🎯 CSL: reached your entry $417.86 on 2026-12-14. If you buy, tell Claude ""I bought CSL at PRICE"". Plan: stop $398.36, target $450.37"
+CTAS,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,223.86,216.58,235.99,238.42,225.39,0.68,,,,,,,2026-12-18,2026-12-15: 📅 CTAS: earnings 2026-12-17 (in 2 day(s)). Entering just before earnings is a gamble; consider waiting until after the report.
+DOCU,Entry hit,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,78.32,-5.76,,,,,,,2026-12-18,"2026-12-11: 🎯 DOCU: reached your entry $83.11 on 2026-12-11. If you buy, tell Claude ""I bought DOCU at PRICE"". Plan: stop $76.72, target $93.78"
+EXPO,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,93.81,90.56,99.23,100.32,93.0,-0.86,,,,,,,2026-12-18,"2026-12-14: 🎯 EXPO: reached your entry $93.81 on 2026-12-14. If you buy, tell Claude ""I bought EXPO at PRICE"". Plan: stop $90.56, target $99.23"
+OPCH,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,31.55,31.34,31.91,31.98,31.45,-0.32,,,,,,,2026-12-18,"2026-12-14: 🎯 OPCH: reached your entry $31.55 on 2026-12-14. If you buy, tell Claude ""I bought OPCH at PRICE"". Plan: stop $31.34, target $31.91"
+ARQT,Bought,Pullback,Pass,2026-12-10,2026-12-24,30.9,31.05,33.3,34.8,33.1,7.12,31.29,2026-12-11,80.0,5.78,,,2026-12-18,"2026-12-14: stop moved up to $31.05 (below $31.15 support), target $33.30"
+AVPT,Bought,Pullback,Pass,2026-12-15,2026-12-29,18.0,17.4,19.25,19.88,18.46,2.56,18.0,2026-12-15,120.0,2.56,,,2026-12-18,"2026-12-15: bought 120 at $18.00 (Pullback 4/4), stop $17.40, target $19.25 (TP2 $19.88 needs a break of $19.29)"
+ENSG,Bought,Manual,Pass,2026-12-09,2026-12-23,192.3,185.61,203.45,205.68,194.11,0.94,192.3,2026-12-09,13.0,0.94,,,2026-12-18,"2026-12-15: ⚠️ ENSG: bearish Evening Star on 2026-12-15 (Nison warning). Your plan still rules: stop $185.61, target $203.45 — consider whether to tighten your stop or exit early"
+HLN,Bought,Pullback,pass,2026-12-14,2026-12-28,9.55,9.32,10.12,10.22,9.2,-3.66,9.55,2026-12-14,255.0,-3.66,,,2026-12-18,"2026-12-14: bought 255 at $9.55 (Pullback 4/4), stop $9.32, target $10.12"
+MMSI,Bought,Pullback,Pass,2026-12-15,2026-12-29,89.89,87.55,92.26,94.85,86.97,-3.25,89.89,2026-12-16,27.0,-3.25,,,2026-12-18,"2026-12-16: bought 27 at $89.89 (Nison entry above Bullish Engulfing; stop $87.55, sell 1/2 at $92.26, rest $94.85)"
+ALKS,Watching,Breakout,Pass,2026-12-17,2026-12-31,67.91,63.46,75.32,76.8,69.01,1.62,,,,,,,2026-12-18,2026-12-17: new Breakout setup
+ANET,Watching,Pullback,Pass,2026-12-17,2026-12-31,204.11,186.51,233.45,239.32,219.67,7.62,,,,,,,2026-12-18,2026-12-17: new Pullback setup
+ANF,Watching,Pullback,Pass,2026-12-18,2027-01-01,182.29,169.39,203.78,208.08,182.29,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup · 🕯 Piercing Line at EMA 20 $174.56 (2026-12-16) — buy above $184.46
+AXSM,Watching,Pullback,Pass,2026-12-15,2026-12-29,150.33,140.32,167.01,170.34,141.06,-6.17,,,,,,,2026-12-18,2026-12-15: new Pullback setup
+BB,Watching,Breakout,Pass,2026-12-18,2027-01-01,11.71,10.8,13.22,13.53,11.71,0.0,,,,,,,2026-12-18,2026-12-18: new Breakout setup
+BSX,Watching,Reversal,Pass,2026-12-15,2026-12-29,45.65,43.36,49.46,50.23,45.34,-0.68,,,,,,,2026-12-18,2026-12-15: new Reversal setup
+CEG,Watching,Reversal,Pass,2026-12-18,2027-01-01,268.03,249.64,298.68,304.81,268.03,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
+COHR,Watching,Pullback,Pass,2026-12-18,2027-01-01,287.37,252.58,345.36,356.96,287.37,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
+CORT,Watching,Pullback,Pass,2026-12-15,2026-12-29,77.13,70.41,88.33,90.57,80.45,4.3,,,,,,,2026-12-18,2026-12-15: new Pullback setup
+DT,Watching,Reversal,Pass,2026-12-18,2027-01-01,50.47,47.21,55.91,56.99,50.47,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
+FLEX,Watching,Reversal,Pass,2026-12-17,2026-12-31,81.51,72.52,96.49,99.49,87.2,6.98,,,,,,,2026-12-18,2026-12-17: new Reversal setup
+FROG,Watching,Pullback,Pass,2026-12-17,2026-12-31,111.47,99.47,131.47,135.48,118.43,6.24,,,,,,,2026-12-18,2026-12-17: new Pullback setup
+FSS,Watching,Breakout,Pass,2026-12-18,2027-01-01,121.83,115.94,131.64,133.61,121.83,0.0,,,,,,,2026-12-18,2026-12-18: new Breakout setup
+GH,Watching,Reversal,Pass,2026-12-17,2026-12-31,175.28,162.48,196.61,200.88,178.01,1.56,,,,,,,2026-12-18,2026-12-17: new Reversal setup
+GNRC,Watching,Pullback,Pass,2026-12-17,2026-12-31,218.45,201.21,247.19,252.93,227.57,4.17,,,,,,,2026-12-18,2026-12-17: new Pullback setup · 🕯 Inverted Hammer at support zone $206.30 (2026-12-14) — buy above $211.08
+JBL,Watching,Breakout,Pass,2026-12-17,2026-12-31,287.42,265.29,324.31,331.68,308.0,7.16,,,,,,,2026-12-18,2026-12-17: new Breakout setup
+KEYS,Watching,Reversal,Pass,2026-12-17,2026-12-31,314.82,294.4,348.86,355.66,330.58,5.01,,,,,,,2026-12-18,2026-12-17: new Reversal setup
+MIRM,Watching,Breakout,Pass,2026-12-15,2026-12-29,112.2,106.29,122.06,124.03,110.85,-1.2,,,,,,,2026-12-18,2026-12-15: new Breakout setup
+MPWR,Watching,Breakout,Pass,2026-12-18,2027-01-01,1539.97,1395.97,1779.96,1827.96,1539.97,0.0,,,,,,,2026-12-18,"2026-12-18: new Breakout setup · 🕯 Bullish Marubozu at support zone $1491.64 (2026-12-17) — buy above $1,546.18"
+MTSI,Watching,Reversal,Pass,2026-12-17,2026-12-31,247.8,220.59,293.14,302.21,271.1,9.4,,,,,,,2026-12-18,2026-12-17: new Reversal setup
+MU,Watching,Breakout,Pass,2026-12-17,2026-12-31,801.79,709.42,955.74,986.53,859.81,7.24,,,,,,,2026-12-18,2026-12-17: new Breakout setup · ⚠️ earnings in 0 day(s) (2026-12-17): the price can gap past your stop
+MYRG,Watching,Reversal,Pass,2026-12-18,2027-01-01,298.77,276.33,336.17,343.65,298.77,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
+PAY,Watching,Breakout,Pass,2026-12-18,2027-01-01,35.25,33.03,38.95,39.69,35.25,0.0,,,,,,,2026-12-18,2026-12-18: new Breakout setup · 🕯 Bullish Marubozu at support zone $33.14 (2026-12-16) — buy above $35.03
+PEN,Watching,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,325.51,0.08,,,,,,,2026-12-18,2026-12-15: new Reversal setup · 🕯 Bullish Marubozu at EMA 20 $322.81 (2026-12-14) — buy above $326.20
+POWI,Watching,Reversal,Pass,2026-12-17,2026-12-31,43.18,39.36,49.54,50.82,45.99,6.51,,,,,,,2026-12-18,2026-12-17: new Reversal setup
+RBC,Watching,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,528.12,2.55,,,,,,,2026-12-18,2026-12-15: new Pullback setup
+RMBS,Watching,Pullback,Pass,2026-12-17,2026-12-31,87.92,79.11,102.61,105.55,95.55,8.68,,,,,,,2026-12-18,2026-12-17: new Pullback setup
+RXO,Watching,Breakout,Pass,2026-12-18,2027-01-01,29.67,28.89,30.97,31.23,29.67,0.0,,,,,,,2026-12-18,2026-12-18: new Breakout setup · 🕯 Morning Star at support zone $28.73 (2026-12-17) — buy above $29.72
+SLAB,Watching,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,226.0,0.71,,,,,,,2026-12-18,2026-12-10: new Pullback setup · 🕯 Bullish Marubozu at support zone $222.49 (2026-12-10) — buy above $224.62
+SMTC,Watching,Reversal,Pass,2026-12-15,2026-12-29,107.16,92.4,131.76,136.68,123.62,15.36,,,,,,,2026-12-18,2026-12-15: new Reversal setup
+SNPS,Watching,Pullback,Pass,2026-12-18,2027-01-01,474.32,443.37,525.91,536.23,474.32,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
+SONO,Watching,Pullback,Pass,2026-12-17,2026-12-31,19.14,17.85,21.29,21.72,19.42,1.46,,,,,,,2026-12-18,2026-12-17: new Pullback setup · 🕯 Bullish Engulfing at support zone $17.94 (2026-12-16) — buy above $19.39
+TEM,Watching,Reversal,Pass,2026-12-18,2027-01-01,65.79,58.25,78.36,80.88,65.79,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
+TENB,Watching,Pullback,Pass,2026-12-18,2027-01-01,53.03,48.24,61.01,62.6,53.03,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
+VICR,Watching,Reversal,Pass,2026-12-18,2027-01-01,146.65,127.15,179.15,185.65,146.65,0.0,,,,,,,2026-12-18,2026-12-18: new Reversal setup
+WELL,Watching,Breakout,Pass,2026-12-15,2026-12-29,253.91,246.53,266.21,268.67,254.45,0.21,,,,,,,2026-12-18,2026-12-15: new Breakout setup
+ZS,Watching,Pullback,Pass,2026-12-18,2027-01-01,268.91,244.38,309.79,317.96,268.91,0.0,,,,,,,2026-12-18,2026-12-18: new Pullback setup
 ALV,Closed,Pullback,Check,2026-12-11,2026-12-25,120.4,117.8,128.2,130.0,122.57,1.8,122.5,2026-12-11,20.0,-2.96,118.88,2026-12-14,2026-12-11,2026-12-14: sold at $118.88 (-3.0%)
 INSW,Cancelled,Breakout,Pass,2026-12-10,2026-12-24,103.6,97.81,113.25,115.18,97.86,-5.54,,,,,,,2026-12-11,2026-12-11: ❌ INSW: fell to the stop $97.81 on 2026-12-11 before reaching entry — setup cancelled
 LH,Cancelled,Breakout,Pass,2026-12-11,2026-12-25,377.0,369.9,388.8,398.8,377.0,0.0,,,,,,,2026-12-11,2026-12-11: cancelled by you
