@@ -917,7 +917,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "APPF": {
   "status": "pass",
@@ -1009,7 +1009,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "ARLP": {
   "status": "pass",
@@ -1170,7 +1170,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "ATKR": {
   "status": "pass",
@@ -1745,7 +1745,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "BLDR": {
   "status": "fail",
@@ -1883,7 +1883,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "BRZE": {
   "status": "pass",
@@ -2803,7 +2803,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "CRDO": {
   "status": "pass",
@@ -3079,7 +3079,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "CTVA": {
   "status": "fail",
@@ -3263,7 +3263,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "DD": {
   "status": "pass",
@@ -4045,7 +4045,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "EXE": {
   "status": "pass",
@@ -4505,7 +4505,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "FORM": {
   "status": "pass",
@@ -5264,7 +5264,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "HIMS": {
   "status": "fail",
@@ -5379,7 +5379,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "HQY": {
   "status": "pass",
@@ -6460,7 +6460,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "KWR": {
   "status": "fail",
@@ -7081,7 +7081,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "MATX": {
   "status": "pass",
@@ -7633,7 +7633,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "MRVL": {
   "status": "pass",
@@ -8461,7 +8461,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "OSIS": {
   "status": "fail",
@@ -8576,7 +8576,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "PATH": {
   "status": "pass",
@@ -9036,7 +9036,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "PTC": {
   "status": "pass",
@@ -9358,7 +9358,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RGEN": {
   "status": "pass",
@@ -9657,7 +9657,7 @@
    "totalRevenue": null,
    "marketCap": null
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RVTY": {
   "status": "pass",
@@ -36915,372 +36915,372 @@
   "date": "2026-12-18"
  },
  "RPRX": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 22%, cash 1%",
+  "industry": "biotechnology",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "trailingPE": 43.575165,
+   "priceToSalesTrailing12Months": 14.649349,
+   "priceToBook": 4.341908,
+   "grossMargins": 0.99789,
+   "operatingMargins": 0.64414,
+   "profitMargins": 0.25697002,
+   "returnOnEquity": 0.12086,
+   "returnOnAssets": 0.05429,
+   "revenueGrowth": 0.133,
+   "earningsGrowth": -0.508,
+   "freeCashflow": -450273632,
+   "totalRevenue": 2616809984,
+   "marketCap": 38334562304
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RRC": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 9%, cash 0%",
+  "industry": "oil & gas e&p",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Energy",
+   "industry": "Oil & Gas E&P",
+   "trailingPE": 12.204244,
+   "priceToSalesTrailing12Months": 3.1629064,
+   "priceToBook": 2.2068202,
+   "grossMargins": 0.52337,
+   "operatingMargins": 0.37015,
+   "profitMargins": 0.26221,
+   "returnOnEquity": 0.19643,
+   "returnOnAssets": 0.10597,
+   "revenueGrowth": 0.197,
+   "earningsGrowth": 0.236,
+   "freeCashflow": 410440864,
+   "totalRevenue": 3399440896,
+   "marketCap": 10752113664
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RRR": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "industry: Resorts & Casinos; debt/mcap 78%",
+  "industry": "resorts & casinos",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "sector": "Consumer Cyclical",
+   "industry": "Resorts & Casinos",
+   "trailingPE": 23.954313,
+   "priceToSalesTrailing12Months": 2.3967009,
+   "priceToBook": 16.751863,
+   "grossMargins": 0.63935,
+   "operatingMargins": 0.23236,
+   "profitMargins": 0.05785,
+   "returnOnEquity": 0.73673,
+   "returnOnAssets": 0.06878,
+   "revenueGrowth": 0.028,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": -25868250,
+   "totalRevenue": 2018059008,
+   "marketCap": 4836683776
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RRX": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "debt/mcap 41%",
+  "industry": "specialty industrial machinery",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery",
+   "trailingPE": 48.665703,
+   "priceToSalesTrailing12Months": 1.8290191,
+   "priceToBook": 1.6375272,
+   "grossMargins": 0.37237,
+   "operatingMargins": 0.11427,
+   "profitMargins": 0.03773,
+   "returnOnEquity": 0.03408,
+   "returnOnAssets": 0.03198,
+   "revenueGrowth": 0.061,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 437124992,
+   "totalRevenue": 6148800000,
+   "marketCap": 11246272512
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RSI": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "industry: Gambling",
+  "industry": "gambling",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Consumer Cyclical",
+   "industry": "Gambling",
+   "trailingPE": 37.54286,
+   "priceToSalesTrailing12Months": 2.1698568,
+   "priceToBook": 7.7613707,
+   "grossMargins": 0.35526,
+   "operatingMargins": 0.10873,
+   "profitMargins": 0.025559999,
+   "returnOnEquity": 0.32453,
+   "returnOnAssets": 0.14099,
+   "revenueGrowth": 0.388,
+   "earningsGrowth": 0.559,
+   "freeCashflow": 149346624,
+   "totalRevenue": 1474881024,
+   "marketCap": 3200280576
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RSKD": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 2%, cash 16%",
+  "industry": "software - application",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Technology",
+   "industry": "Software - Application",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "priceToSalesTrailing12Months": 3.5941806,
+   "priceToBook": 6.7542214,
+   "grossMargins": 0.49062002,
+   "operatingMargins": -0.03735,
+   "profitMargins": -0.02263,
+   "returnOnEquity": -0.03429,
+   "returnOnAssets": -0.02464,
+   "revenueGrowth": 0.407,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 56759500,
+   "totalRevenue": 401468992,
+   "marketCap": 1442952064
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RTO": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "debt/mcap 51%",
+  "industry": "specialty business services",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Industrials",
+   "industry": "Specialty Business Services",
+   "trailingPE": 37.4375,
+   "priceToSalesTrailing12Months": 1.680104,
+   "priceToBook": 2.194139,
+   "grossMargins": 0.14005,
+   "operatingMargins": 0.12898,
+   "profitMargins": 0.06701,
+   "returnOnEquity": 0.05973,
+   "returnOnAssets": 0.03995,
+   "revenueGrowth": 0.067,
+   "earningsGrowth": 0.042,
+   "freeCashflow": 1050875008,
+   "totalRevenue": 7133000192,
+   "marketCap": 11984182272
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RTX": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 14%, cash 3%",
+  "industry": "aerospace & defense",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "trailingPE": 31.965134,
+   "priceToSalesTrailing12Months": 2.8356147,
+   "priceToBook": 3.9303946,
+   "grossMargins": 0.21096,
+   "operatingMargins": 0.13109,
+   "profitMargins": 0.08754,
+   "returnOnEquity": 0.1285,
+   "returnOnAssets": 0.045560002,
+   "revenueGrowth": 0.111,
+   "earningsGrowth": 0.34,
+   "freeCashflow": 8301749760,
+   "totalRevenue": 95986999296,
+   "marketCap": 272182149120
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RUSHA": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 29%, cash 4%",
+  "industry": "auto & truck dealerships",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Consumer Cyclical",
+   "industry": "Auto & Truck Dealerships",
+   "trailingPE": 18.724138,
+   "priceToSalesTrailing12Months": 0.6757273,
+   "priceToBook": 2.1192312,
+   "grossMargins": 0.19398001,
+   "operatingMargins": 0.050780002,
+   "profitMargins": 0.03703,
+   "returnOnEquity": 0.119569995,
+   "returnOnAssets": 0.051030003,
+   "revenueGrowth": 0.124,
+   "earningsGrowth": 0.182,
+   "freeCashflow": 102177624,
+   "totalRevenue": 7468858880,
+   "marketCap": 5046912000
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RVLV": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 3%, cash 20%",
+  "industry": "internet retail",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Consumer Cyclical",
+   "industry": "Internet Retail",
+   "trailingPE": 22.010752,
+   "priceToSalesTrailing12Months": 1.0618064,
+   "priceToBook": 2.6230137,
+   "grossMargins": 0.53691,
+   "operatingMargins": 0.05404,
+   "profitMargins": 0.0481,
+   "returnOnEquity": 0.12691,
+   "returnOnAssets": 0.0574,
+   "revenueGrowth": 0.204,
+   "earningsGrowth": -0.315,
+   "freeCashflow": -12105000,
+   "totalRevenue": 1370615040,
+   "marketCap": 1455327872
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RVMD": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 3%, cash 10%",
+  "industry": "biotechnology",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
+   "priceToSalesTrailing12Months": 192.06494,
+   "priceToBook": 15.797389,
+   "grossMargins": 0.0,
+   "operatingMargins": -8.52975,
+   "profitMargins": 0.0,
+   "returnOnEquity": -0.93564004,
+   "returnOnAssets": -0.32132,
    "revenueGrowth": null,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": -886292352,
+   "totalRevenue": 197559008,
+   "marketCap": 37944160256
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RY": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "industry: Banks - Diversified; debt/mcap 237%; cash/mcap 382%",
+  "industry": "banks - diversified",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
+   "sector": "Financial Services",
+   "industry": "Banks - Diversified",
+   "trailingPE": 15.627623,
+   "priceToSalesTrailing12Months": 3.6024811,
+   "priceToBook": 2.5956547,
+   "grossMargins": 0.0,
+   "operatingMargins": 0.45651,
+   "profitMargins": 0.33825,
+   "returnOnEquity": 0.162,
+   "returnOnAssets": 0.0094099995,
+   "revenueGrowth": 0.07,
+   "earningsGrowth": 0.085,
    "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "totalRevenue": 68280999936,
+   "marketCap": 245981020160
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RYAAY": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 2%, cash 9%",
+  "industry": "airlines",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Industrials",
+   "industry": "Airlines",
+   "trailingPE": 14.40201,
+   "priceToSalesTrailing12Months": 1.8779033,
+   "priceToBook": 2.2747557,
+   "grossMargins": 0.27181998,
+   "operatingMargins": 0.12076,
+   "profitMargins": 0.112749994,
+   "returnOnEquity": 0.17318001,
+   "returnOnAssets": 0.06815,
+   "revenueGrowth": 0.04,
+   "earningsGrowth": -0.043,
+   "freeCashflow": -999400000,
+   "totalRevenue": 15808799744,
+   "marketCap": 29687398400
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RYAN": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "industry: Insurance Brokers; debt/mcap 33%",
+  "industry": "insurance brokers",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Financial Services",
+   "industry": "Insurance Brokers",
+   "trailingPE": 57.525,
+   "priceToSalesTrailing12Months": 3.6460738,
+   "priceToBook": 12.40097,
+   "grossMargins": 0.41142,
+   "operatingMargins": 0.19779,
+   "profitMargins": 0.03271,
+   "returnOnEquity": 0.25146,
+   "returnOnAssets": 0.03785,
+   "revenueGrowth": 0.048,
+   "earningsGrowth": 0.431,
+   "freeCashflow": 544662400,
+   "totalRevenue": 3198757120,
+   "marketCap": 11662904320
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "RYTM": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 1%, cash 4%",
+  "industry": "biotechnology",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "priceToSalesTrailing12Months": 31.565962,
+   "priceToBook": 100.512215,
+   "grossMargins": 0.88225996,
+   "operatingMargins": -0.66697,
+   "profitMargins": -0.69034,
+   "returnOnEquity": -0.77957,
+   "returnOnAssets": -0.24638,
+   "revenueGrowth": 0.796,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": -17757876,
+   "totalRevenue": 280747008,
+   "marketCap": 8862049280
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "S": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 12%, cash 14%",
+  "industry": "software - infrastructure",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "priceToSalesTrailing12Months": 10.219984,
+   "priceToBook": 8.1247015,
+   "grossMargins": 0.72289,
+   "operatingMargins": -0.22288,
+   "profitMargins": -0.27766,
+   "returnOnEquity": -0.23437001,
+   "returnOnAssets": -0.054169998,
+   "revenueGrowth": 0.215,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 300426752,
+   "totalRevenue": 1154466944,
+   "marketCap": 11798633472
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "SA": {
   "status": "pass",
@@ -38019,27 +38019,27 @@
   "date": "2026-12-18"
  },
  "SHAZ": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "debt/mcap 93%; cash/mcap 111%",
+  "industry": "information technology services",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Technology",
+   "industry": "Information Technology Services",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "priceToSalesTrailing12Months": 96.24292,
+   "priceToBook": 1.1105986,
+   "grossMargins": 0.80112,
+   "operatingMargins": -4.21745,
+   "profitMargins": 0.0,
+   "returnOnEquity": -0.95212996,
+   "returnOnAssets": -0.01729,
+   "revenueGrowth": 18.597,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 305473408,
+   "totalRevenue": 12513872,
+   "marketCap": 1204371584
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "SHC": {
   "status": "fail",
@@ -38341,27 +38341,27 @@
   "date": "2026-12-18"
  },
  "SLF": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "industry: Insurance - Diversified; debt/mcap 41%; cash/mcap 312%",
+  "industry": "insurance - diversified",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Financial Services",
+   "industry": "Insurance - Diversified",
+   "trailingPE": 17.490908,
+   "priceToSalesTrailing12Months": 1.0480382,
+   "priceToBook": 2.1314466,
+   "grossMargins": 0.40433997,
+   "operatingMargins": 0.13497,
+   "profitMargins": 0.08625,
+   "returnOnEquity": 0.11552,
+   "returnOnAssets": 0.00736,
+   "revenueGrowth": 0.007,
+   "earningsGrowth": -0.286,
+   "freeCashflow": -7812375040,
+   "totalRevenue": 35593998336,
+   "marketCap": 37303873536
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "SLG": {
   "status": "fail",
@@ -38893,27 +38893,27 @@
   "date": "2026-12-18"
  },
  "SOLS": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "pass",
+  "reason": "debt 21%, cash 6%",
+  "industry": "specialty chemicals",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "sector": "Basic Materials",
+   "industry": "Specialty Chemicals",
+   "trailingPE": 36.102943,
+   "priceToSalesTrailing12Months": 2.77531,
+   "priceToBook": 7.3982925,
+   "grossMargins": 0.30896,
+   "operatingMargins": 0.17162001,
+   "profitMargins": 0.077659994,
+   "returnOnEquity": 0.15983,
+   "returnOnAssets": 0.07906,
+   "revenueGrowth": 0.079,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 56125000,
+   "totalRevenue": 4172000000,
+   "marketCap": 11578593280
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "SOLV": {
   "status": "fail",
@@ -38939,27 +38939,27 @@
   "date": "2026-12-18"
  },
  "SON": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "debt/mcap 107%",
+  "industry": "packaging & containers",
   "fund": {
-   "sector": null,
-   "industry": null,
+   "sector": "Consumer Cyclical",
+   "industry": "Packaging & Containers",
    "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
+   "priceToSalesTrailing12Months": 0.58320963,
+   "priceToBook": 1.5344437,
+   "grossMargins": 0.20202999,
+   "operatingMargins": 0.09335,
+   "profitMargins": -0.030840002,
+   "returnOnEquity": -0.06816,
+   "returnOnAssets": 0.03936,
+   "revenueGrowth": -0.042,
    "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "freeCashflow": 682801728,
+   "totalRevenue": 7371478016,
+   "marketCap": 4299117056
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "SONY": {
   "status": "fail",
@@ -40480,27 +40480,27 @@
   "date": "2026-12-18"
  },
  "TME": {
-  "status": "check",
-  "reason": "no fundamentals data",
-  "industry": "",
+  "status": "fail",
+  "reason": "debt/mcap 131%; cash/mcap 210%",
+  "industry": "internet content & information",
   "fund": {
-   "sector": null,
-   "industry": null,
-   "trailingPE": null,
-   "priceToSalesTrailing12Months": null,
-   "priceToBook": null,
-   "grossMargins": null,
-   "operatingMargins": null,
-   "profitMargins": null,
-   "returnOnEquity": null,
-   "returnOnAssets": null,
-   "revenueGrowth": null,
-   "earningsGrowth": null,
-   "freeCashflow": null,
-   "totalRevenue": null,
-   "marketCap": null
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information",
+   "trailingPE": 12.345239,
+   "priceToSalesTrailing12Months": 0.4911556,
+   "priceToBook": 1.3978908,
+   "grossMargins": 0.44115,
+   "operatingMargins": 0.22488001,
+   "profitMargins": 0.2592,
+   "returnOnEquity": 0.110769995,
+   "returnOnAssets": 0.04257,
+   "revenueGrowth": 0.056,
+   "earningsGrowth": -0.014,
+   "freeCashflow": 8356624896,
+   "totalRevenue": 34410000384,
+   "marketCap": 16900664320
   },
-  "date": "2026-12-18"
+  "date": "2026-12-21"
  },
  "TMO": {
   "status": "pass",
