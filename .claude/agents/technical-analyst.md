@@ -52,6 +52,16 @@ trend change and a possible buy.
    points, zones, EMAs), and say where you agree or disagree and why.
 3. Search the web for the next earnings date and any major news.
 4. Never invent prices or levels. Use only the tool output and your sources.
+5. If the output has `unfinished_candle`, the US market is open: the strategy checks use the last
+   finished day and `price_now` is live. Say so, and tell the user to re-check a breakout or a candle
+   pattern after the close (02:00 Tashkent) before acting.
+
+How the code measures your rules (so you can explain a ✓/✗):
+- A trend line runs from the highest swing high through a later lower high, only through highs made
+  before it was broken; it counts as **broken** on a close 0.5% or more above it.
+- A **touch** of a zone counts separately only if price moved 2%+ away between touches (one flat top
+  = one touch). Breakout resistance is searched over 1 year of daily bars.
+- 4h candles match TradingView: 09:30–13:30 and 13:30–16:00 New York time.
 
 ## Candlestick confirmation (Steve Nison)
 The user uses Japanese candlestick patterns as **extra confirmation** for the three strategies,

@@ -76,6 +76,9 @@ VOLUME_MULT = 1.0             # breakout volume must be > average * this
 LEVEL_TOLERANCE = 0.015       # 1.5%: how close prices must be to count as the same zone
 FIB_ZONE = (0.382, 0.618)
 FIB_TOLERANCE = 0.03
+BREAK_MARGIN = 0.005          # a trend line / level counts as broken only on a close 0.5%+ beyond it
+TOUCH_PULLBACK = 0.02         # two touches of a zone count separately only if price moved 2%+ away between them
+RESISTANCE_LOOKBACK = 252     # breakout: look for tested resistance over 1 year of daily bars
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
@@ -100,10 +103,18 @@ def swing_points(df: pd.DataFrame, k: int):
     h, l = df["High"].to_numpy(), df["Low"].to_numpy()
     highs, lows = [], []
     for i in range(k, len(df) - k):
-        if h[i] == h[i - k:i + k + 1].max() and (not highs or highs[-1][0] < i - 1):
-            highs.append((i, float(h[i])))
-        if l[i] == l[i - k:i + k + 1].min() and (not lows or lows[-1][0] < i - 1):
-            lows.append((i, float(l[i])))
+        if h[i] == h[i - k:i + k + 1].max():
+            if highs and i - highs[-1][0] <= k:      # same peak (flat top): keep one pivot
+                if h[i] > highs[-1][1]:
+                    highs[-1] = (i, float(h[i]))
+            else:
+                highs.append((i, float(h[i])))
+        if l[i] == l[i - k:i + k + 1].min():
+            if lows and i - lows[-1][0] <= k:
+                if l[i] < lows[-1][1]:
+                    lows[-1] = (i, float(l[i]))
+            else:
+                lows.append((i, float(l[i])))
     return highs, lows
 
 
@@ -120,32 +131,48 @@ def rising_steps(points) -> int:
 
 def downtrend_break(df: pd.DataFrame, k: int, window: int, lookback: int):
     """
-    Downtrend line = from the highest swing high in `window` to the most recent LOWER swing high
-    (2 touches). Returns (ok, detail): ok if a close crossed above the line within `lookback` bars
-    and price is still above it.
+    Downtrend line = from the highest swing high in `window` through a LATER LOWER swing high
+    (2 touches), drawn only through highs made before the line was broken, and only if no close
+    went clearly above it between the two touches. A break = a close BREAK_MARGIN (0.5%) above the
+    line. Returns (ok, detail): ok if it broke within `lookback` bars and price is still above it.
     """
     close = df["Close"].to_numpy()
     n = len(close)
     highs, _ = swing_points(df, k)
     highs = [p for p in highs if p[0] >= n - window]
-    for j in range(len(highs) - 1, 0, -1):
-        i2, v2 = highs[j]
-        prior = highs[:j]
-        i1, v1 = max(prior, key=lambda p: p[1])
-        if v1 <= v2:
+    if len(highs) < 2:
+        return False, "no downtrend line found"
+    i1, v1 = max(highs, key=lambda p: p[1])
+
+    def line_of(i2, v2):
+        sl = (v2 - v1) / (i2 - i1)
+        return lambda i: v1 + sl * (i - i1)  # noqa: E731
+
+    def first_break(line, start):
+        return next((b for b in range(start, n) if close[b] > line(b) * (1 + BREAK_MARGIN)), None)
+
+    best = None                                   # (i2, v2, line, break_bar)
+    for i2, v2 in highs:
+        if i2 <= i1 or v2 >= v1:
             continue
-        slope = (v2 - v1) / (i2 - i1)
-        line = lambda i: v1 + slope * (i - i1)  # noqa: E731
-        brk = next((b for b in range(i2 + 1, n) if close[b] > line(b)), None)
-        if brk is None:
-            return False, "downtrend line not broken yet"
-        ago = n - 1 - brk
-        if ago > lookback:
-            return False, f"broke {ago} bars ago (too old)"
-        if close[-1] <= line(n - 1):
-            return False, "broke but fell back below line"
-        return True, f"broke {ago} bar(s) ago"
-    return False, "no downtrend line found"
+        if best is not None and best[3] is not None and best[3] < i2:
+            break                                 # later highs came after the break: not part of the downtrend
+        line = line_of(i2, v2)
+        if any(close[b] > line(b) * (1 + BREAK_MARGIN) for b in range(i1 + 1, i2)):
+            continue                              # price was above this line before its 2nd touch
+        best = (i2, v2, line, first_break(line, i2 + 1))
+    if best is None:
+        return False, "no downtrend line found"
+    i2, v2, line, brk = best
+    where = f"line {v1:.2f} → {v2:.2f}"
+    if brk is None:
+        return False, f"{where}: not broken yet (now at {line(n - 1):.2f})"
+    ago = n - 1 - brk
+    if close[-1] <= line(n - 1):
+        return False, f"{where}: broke but fell back below the line"
+    if ago > lookback:
+        return False, f"{where}: broke {ago} bars ago (too old)"
+    return True, f"{where}: broke {ago} bar(s) ago"
 
 
 def crossed_above(close: pd.Series, ref: pd.Series, lookback: int):
@@ -169,13 +196,30 @@ def cluster_levels(points, tol: float):
             lv["touches"] += 1
             lv["first"] = min(lv["first"], i)
             lv["last"] = max(lv["last"], i)
+            lv["members"].append(i)
         else:
-            levels.append({"price": v, "low": v, "touches": 1, "first": i, "last": i})
+            levels.append({"price": v, "low": v, "touches": 1, "first": i, "last": i, "members": [i]})
     return levels
 
 
+def distinct_touches(df: pd.DataFrame, level: dict) -> int:
+    """Touches of a zone that are separate tests: price moved TOUCH_PULLBACK (2%) away between them."""
+    close = df["Close"].to_numpy()
+    idx = sorted(level["members"])
+    price = level["price"]
+    count = 1
+    prev = idx[0]
+    for i in idx[1:]:
+        between = close[prev + 1:i]
+        if len(between) and np.max(np.abs(between / price - 1)) >= TOUCH_PULLBACK:
+            count += 1
+            prev = i
+    return count
+
+
 def to_4h(hourly: pd.DataFrame) -> pd.DataFrame:
-    return hourly.resample("4h").agg(
+    # 4h candles like TradingView for US stocks: 09:30-13:30 and 13:30-16:00 New York time
+    return hourly.resample("4h", offset="9h30min").agg(
         {"Open": "first", "High": "max", "Low": "min", "Close": "last", "Volume": "sum"}
     ).dropna()
 
@@ -240,8 +284,12 @@ def breakout(daily: pd.DataFrame):
         checks.append(check("Uptrend for 1 year", False, "less than 1y of data"))
 
     highs, lows = swing_points(daily, k=3)
-    zone_pts = [p for p in highs if n - 120 <= p[0] < n - 5]
-    levels = [lv for lv in cluster_levels(zone_pts, LEVEL_TOLERANCE) if lv["touches"] >= 2]
+    zone_pts = [p for p in highs if n - RESISTANCE_LOOKBACK <= p[0] < n - 5]
+    levels = []
+    for lv in cluster_levels(zone_pts, LEVEL_TOLERANCE):
+        lv["touches"] = distinct_touches(daily, lv)
+        if lv["touches"] >= 2:
+            levels.append(lv)
     closes = c.to_numpy()
     brk_lvl, brk_bar = None, None
     for lv in sorted(levels, key=lambda x: -x["price"]):
@@ -250,7 +298,7 @@ def breakout(daily: pd.DataFrame):
         if closes[lv["first"]:n - 5].max() > L * (1 + LEVEL_TOLERANCE):
             continue
         for b in range(n - 5, n):
-            if closes[b - 1] <= L < closes[b] and closes[-1] > L:
+            if closes[b - 1] <= L * (1 + BREAK_MARGIN) < closes[b] and closes[-1] > L:
                 brk_lvl, brk_bar = lv, b
                 break
         if brk_lvl:

@@ -24,6 +24,7 @@ import os
 import sys
 
 import numpy as np
+import pandas as pd
 
 import scanner as s
 
@@ -48,6 +49,15 @@ def _r(x, n=2):
         return None if x is None or (isinstance(x, float) and np.isnan(x)) else round(float(x), n)
     except (TypeError, ValueError):
         return None
+
+
+def _candle_unfinished(daily) -> bool:
+    """True when the last daily bar is today's and the US market hasn't closed yet."""
+    now = pd.Timestamp.now(tz="America/New_York")
+    last = daily.index[-1]
+    last_date = (last.tz_convert("America/New_York") if getattr(last, "tz", None) else last).date()
+    return (last_date == now.date() and now.weekday() < 5
+            and (9, 30) <= (now.hour, now.minute) < (16, 0))
 
 
 def _get(ticker, period, interval):
@@ -104,6 +114,18 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
     spy = spy if spy is not None else _get("SPY", "2y", "1d")
     if daily is None:
         return {"error": f"no price data for {ticker}"}
+    unfinished = _candle_unfinished(daily)
+    if unfinished:                       # market open: today's candle isn't final yet
+        live = {"price_now": _r(daily["Close"].iloc[-1]),
+                "today_so_far": {"open": _r(daily["Open"].iloc[-1]), "high": _r(daily["High"].iloc[-1]),
+                                 "low": _r(daily["Low"].iloc[-1]),
+                                 "volume_so_far": int(daily["Volume"].iloc[-1])}}
+        daily = daily.iloc[:-1]
+        if hourly is not None and len(hourly):
+            last = hourly.index[-1]
+            now = pd.Timestamp.now(tz=last.tz or "America/New_York")
+            if last + pd.Timedelta(hours=1) > now:
+                hourly = hourly.iloc[:-1]    # the current hourly bar isn't finished either
     c = daily["Close"]
     price = float(c.iloc[-1])
     delta = c.diff()
@@ -115,6 +137,8 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
         hi, lo = s.swing_points(df, k)
         lv = s.cluster_levels(hi + lo, s.LEVEL_TOLERANCE)
         lv = [x for x in lv if abs(x["price"] / price - 1) <= near]
+        for x in lv:
+            x["touches"] = s.distinct_touches(df, x)
         return {"resistance_above": sorted({_r(x["price"]) for x in lv if x["price"] > price})[:4],
                 "support_below": sorted({_r(x["price"]) for x in lv if x["price"] <= price}, reverse=True)[:4],
                 "strong_zones_2plus_touches": [_r(x["price"]) for x in lv if x["touches"] >= 2]}
@@ -151,6 +175,12 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
         }
     except Exception as e:
         out["candles_nison"] = {"error": str(e)}
+    if unfinished:
+        out["unfinished_candle"] = {
+            **live,
+            "note": "US market is open: today's candle is still forming. Strategies, zones and candle "
+                    "patterns use the last FINISHED day; price_now is live. Re-check after the close "
+                    "(02:00 Tashkent) before acting on a breakout or a candle pattern."}
     for name, checks in {"Reversal": s.reversal(daily, hourly), "Breakout": s.breakout(daily),
                          "Pullback": s.pullback(hourly)}.items():
         out["your_strategies"][name] = {
