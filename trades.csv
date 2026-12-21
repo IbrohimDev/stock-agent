@@ -6,6 +6,7 @@ CTAS,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,223.86,216.58,235.99,238.42,2
 DOCU,Entry hit,Breakout,Pass,2026-12-10,2026-12-24,83.11,76.72,93.78,95.91,80.64,-2.97,,,,,,,2026-12-21,"2026-12-11: 🎯 DOCU: reached your entry $83.11 on 2026-12-11. If you buy, tell Claude ""I bought DOCU at PRICE"". Plan: stop $76.72, target $93.78"
 EXPO,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,93.81,90.56,99.23,100.32,94.04,0.25,,,,,,,2026-12-21,"2026-12-14: 🎯 EXPO: reached your entry $93.81 on 2026-12-14. If you buy, tell Claude ""I bought EXPO at PRICE"". Plan: stop $90.56, target $99.23"
 OPCH,Entry hit,Pullback,Pass,2026-12-11,2026-12-25,31.55,31.34,31.91,31.98,31.46,-0.29,,,,,,,2026-12-21,"2026-12-14: 🎯 OPCH: reached your entry $31.55 on 2026-12-14. If you buy, tell Claude ""I bought OPCH at PRICE"". Plan: stop $31.34, target $31.91"
+PRVA,Bought,Pullback,Pass,2026-12-18,2027-01-01,27.2,26.25,29.05,29.42,26.65,-2.02,27.2,2026-12-18,92.0,0.0,,,2026-12-18,2026-12-18: bought 92 at $27.20
 A,Watching,Reversal,Pass,2026-12-21,2027-01-04,184.58,177.36,196.61,199.01,184.58,0.0,,,,,,,2026-12-21,2026-12-21: new Reversal setup · 🕯 Morning Star at support zone $173.55 (2026-12-16) — buy above $184.04
 ABNB,Watching,Pullback,Pass,2026-12-21,2027-01-04,184.37,175.56,199.05,201.99,184.37,0.0,,,,,,,2026-12-21,2026-12-21: new Pullback setup
 ADEA,Watching,Reversal,Pass,2026-12-21,2027-01-04,18.02,16.65,20.31,20.77,18.02,0.0,,,,,,,2026-12-21,2026-12-21: new Reversal setup · 🕯 Bullish Marubozu at support zone $17.34 (2026-12-18) — buy above $18.13
@@ -92,7 +93,6 @@ PDFS,Watching,Reversal,Pass,2026-12-21,2027-01-04,38.52,34.85,44.63,45.85,38.52,
 PEN,Watching,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,325.07,-0.06,,,,,,,2026-12-21,2026-12-15: new Reversal setup · 🕯 Bullish Marubozu at EMA 20 $322.81 (2026-12-14) — buy above $326.20
 PG,Watching,Pullback,Pass,2026-12-21,2027-01-04,174.28,170.09,181.27,182.66,174.28,0.0,,,,,,,2026-12-21,2026-12-21: new Pullback setup · 🕯 Bullish Engulfing at support zone $170.52 (2026-12-16) — buy above $175.17
 POWI,Watching,Reversal,Pass,2026-12-17,2026-12-31,43.18,39.36,49.54,50.82,45.22,4.72,,,,,,,2026-12-21,2026-12-17: new Reversal setup
-PRVA,Watching,Pullback,Pass,2026-12-18,2027-01-01,27.2,26.25,29.05,29.42,26.65,-2.02,,,,,,,2026-12-21,"2026-12-18: limit buy order placed at $27.20 (Pullback 4/4, Bullish Engulfing 12/16), stop $26.25, target $29.05 (TP2 $29.42); partial profit near $28.80. Halal per Hyssa."
 QMCO,Watching,Pullback,Pass,2026-12-21,2027-01-04,19.1,16.55,23.36,24.21,19.1,0.0,,,,,,,2026-12-21,2026-12-21: new Pullback setup · 🕯 Bullish Marubozu at support zone $16.74 (2026-12-17) — buy above $18.84
 RAL,Watching,Breakout,Pass,2026-12-21,2027-01-04,79.21,74.32,87.36,88.99,79.21,0.0,,,,,,,2026-12-21,2026-12-21: new Breakout setup · 🕯 Bullish Marubozu at support zone $73.84 (2026-12-18) — buy above $79.30
 RBRK,Watching,Breakout,Pass,2026-12-21,2027-01-04,131.25,117.22,154.64,159.31,131.25,0.0,,,,,,,2026-12-21,2026-12-21: new Breakout setup · 🕯 Bullish Marubozu at support zone $123.65 (2026-12-18) — buy above $131.51
