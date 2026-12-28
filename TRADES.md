@@ -1,15 +1,11 @@
 # Trade Watchlist
 
-_Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
+_Updated 2026-12-28 by the daily scan. Tell Claude "I bought X at PRICE" or "I sold X" to update it._
 
 ## Active
 
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 🎯 | [CSL](https://www.tradingview.com/chart/?symbol=CSL) | Entry hit (Pullback) | $417.86 | $398.36 | $450.37 | $399.68 | -4.4% | — | — | 2026-12-11 |
-| 🎯 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Entry hit (Pullback) | $223.86 | $216.58 | $235.99 | $228.32 | +2.0% | — | — | 2026-12-11 |
-| 🎯 | [EXPO](https://www.tradingview.com/chart/?symbol=EXPO) | Entry hit (Pullback) | $93.81 | $90.56 | $99.23 | $94.36 | +0.6% | — | — | 2026-12-11 |
-| 🎯 | [OPCH](https://www.tradingview.com/chart/?symbol=OPCH) | Entry hit (Pullback) | $31.55 | $31.34 | $31.91 | $31.53 | -0.1% | — | — | 2026-12-11 |
 | 💼 | [PRVA](https://www.tradingview.com/chart/?symbol=PRVA) | Bought (Pullback) | $27.20 | $26.25 | $29.05 | $26.49 | -2.6% | $27.20 | -2.6% | 2026-12-18 |
 | 💼 | [VRSN](https://www.tradingview.com/chart/?symbol=VRSN) | Bought (Pullback) | $332.86 | $322.50 | $353.69 | $342.37 | +2.9% | $332.86 | +2.9% | 2026-12-21 |
 | 👀 | [A](https://www.tradingview.com/chart/?symbol=A) | Watching (Reversal) | $184.58 | $177.36 | $196.61 | $185.35 | +0.4% | — | — | 2026-12-21 |
@@ -58,7 +54,7 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [CORT](https://www.tradingview.com/chart/?symbol=CORT) | Watching (Pullback) | $77.13 | $70.41 | $88.33 | $80.69 | +4.6% | — | — | 2026-12-15 |
 | 👀 | [CPRT](https://www.tradingview.com/chart/?symbol=CPRT) | Watching (Pullback) | $33.43 | $31.78 | $36.19 | $34.14 | +2.1% | — | — | 2026-12-23 |
 | 👀 | [CR](https://www.tradingview.com/chart/?symbol=CR) | Watching (Pullback) | $224.84 | $214.36 | $242.31 | $232.79 | +3.5% | — | — | 2026-12-21 |
-| 👀 | [CVLT](https://www.tradingview.com/chart/?symbol=CVLT) | Watching (Pullback) | $184.79 | $173.86 | $203.01 | $184.79 | +0.0% | — | — | 2026-12-25 |
+| 👀 | [CVLT](https://www.tradingview.com/chart/?symbol=CVLT) | Watching (Pullback) | $184.79 | $173.86 | $203.01 | $184.79 | -0.0% | — | — | 2026-12-25 |
 | 👀 | [DASH](https://www.tradingview.com/chart/?symbol=DASH) | Watching (Pullback) | $175.56 | $164.75 | $193.58 | $177.34 | +1.0% | — | — | 2026-12-22 |
 | 👀 | [DCO](https://www.tradingview.com/chart/?symbol=DCO) | Watching (Breakout) | $154.64 | $145.51 | $169.85 | $151.05 | -2.3% | — | — | 2026-12-21 |
 | 👀 | [DDOG](https://www.tradingview.com/chart/?symbol=DDOG) | Watching (Reversal) | $203.12 | $183.07 | $236.54 | $196.83 | -3.1% | — | — | 2026-12-21 |
@@ -71,7 +67,7 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [EQIX](https://www.tradingview.com/chart/?symbol=EQIX) | Watching (Reversal) | $1,054.31 | $1,008.32 | $1,130.96 | $1,072.96 | +1.8% | — | — | 2026-12-21 |
 | 👀 | [ERAS](https://www.tradingview.com/chart/?symbol=ERAS) | Watching (Breakout) | $19.63 | $17.87 | $22.57 | $19.61 | -0.1% | — | — | 2026-12-21 |
 | 👀 | [EXPD](https://www.tradingview.com/chart/?symbol=EXPD) | Watching (Pullback) | $201.35 | $194.73 | $212.38 | $202.91 | +0.8% | — | — | 2026-12-24 |
-| 👀 | [FELE](https://www.tradingview.com/chart/?symbol=FELE) | Watching (Pullback) | $101.71 | $98.43 | $107.18 | $101.71 | +0.0% | — | — | 2026-12-25 |
+| 👀 | [FELE](https://www.tradingview.com/chart/?symbol=FELE) | Watching (Pullback) | $101.71 | $98.43 | $107.18 | $101.71 | -0.0% | — | — | 2026-12-25 |
 | 👀 | [FLEX](https://www.tradingview.com/chart/?symbol=FLEX) | Watching (Reversal) | $81.51 | $72.52 | $96.49 | $85.31 | +4.7% | — | — | 2026-12-17 |
 | 👀 | [FLS](https://www.tradingview.com/chart/?symbol=FLS) | Watching (Pullback) | $84.51 | $80.51 | $91.17 | $84.65 | +0.2% | — | — | 2026-12-24 |
 | 👀 | [FN](https://www.tradingview.com/chart/?symbol=FN) | Watching (Reversal) | $387.40 | $345.01 | $458.06 | $348.47 | -10.0% | — | — | 2026-12-21 |
@@ -104,7 +100,7 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [LGN](https://www.tradingview.com/chart/?symbol=LGN) | Watching (Reversal) | $41.29 | $37.27 | $47.99 | $40.43 | -2.1% | — | — | 2026-12-21 |
 | 👀 | [LITE](https://www.tradingview.com/chart/?symbol=LITE) | Watching (Reversal) | $691.19 | $614.09 | $819.69 | $632.33 | -8.5% | — | — | 2026-12-21 |
 | 👀 | [LOAR](https://www.tradingview.com/chart/?symbol=LOAR) | Watching (Breakout) | $80.40 | $76.06 | $87.63 | $80.10 | -0.4% | — | — | 2026-12-21 |
-| 👀 | [MCK](https://www.tradingview.com/chart/?symbol=MCK) | Watching (Reversal) | $1,092.86 | $1,060.61 | $1,146.61 | $1,092.86 | +0.0% | — | — | 2026-12-25 |
+| 👀 | [MCK](https://www.tradingview.com/chart/?symbol=MCK) | Watching (Reversal) | $1,092.86 | $1,060.61 | $1,146.61 | $1,092.86 | -0.0% | — | — | 2026-12-25 |
 | 👀 | [MEDP](https://www.tradingview.com/chart/?symbol=MEDP) | Watching (Reversal) | $641.90 | $614.99 | $686.76 | $650.90 | +1.4% | — | — | 2026-12-22 |
 | 👀 | [MIRM](https://www.tradingview.com/chart/?symbol=MIRM) | Watching (Breakout) | $112.20 | $106.29 | $122.06 | $108.99 | -2.9% | — | — | 2026-12-15 |
 | 👀 | [MPWR](https://www.tradingview.com/chart/?symbol=MPWR) | Watching (Breakout) | $1,539.97 | $1,395.97 | $1,779.96 | $1,435.27 | -6.8% | — | — | 2026-12-18 |
@@ -133,7 +129,7 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [REAL](https://www.tradingview.com/chart/?symbol=REAL) | Watching (Reversal) | $13.31 | $11.99 | $15.50 | $12.90 | -3.1% | — | — | 2026-12-22 |
 | 👀 | [REGN](https://www.tradingview.com/chart/?symbol=REGN) | Watching (Pullback) | $1,029.90 | $988.89 | $1,098.25 | $1,049.51 | +1.9% | — | — | 2026-12-21 |
 | 👀 | [RELX](https://www.tradingview.com/chart/?symbol=RELX) | Watching (Pullback) | $41.59 | $40.40 | $43.58 | $42.88 | +3.1% | — | — | 2026-12-22 |
-| 👀 | [RGLD](https://www.tradingview.com/chart/?symbol=RGLD) | Watching (Pullback) | $260.06 | $248.55 | $279.24 | $260.06 | +0.0% | — | — | 2026-12-25 |
+| 👀 | [RGLD](https://www.tradingview.com/chart/?symbol=RGLD) | Watching (Pullback) | $260.06 | $248.55 | $279.24 | $260.06 | -0.0% | — | — | 2026-12-25 |
 | 👀 | [RGTI](https://www.tradingview.com/chart/?symbol=RGTI) | Watching (Reversal) | $13.21 | $11.58 | $15.92 | $10.78 | -18.4% | — | — | 2026-12-21 |
 | 👀 | [RLAY](https://www.tradingview.com/chart/?symbol=RLAY) | Watching (Breakout) | $25.01 | $23.09 | $28.22 | $25.74 | +2.9% | — | — | 2026-12-21 |
 | 👀 | [RMBS](https://www.tradingview.com/chart/?symbol=RMBS) | Watching (Pullback) | $87.92 | $79.11 | $102.61 | $94.35 | +7.3% | — | — | 2026-12-17 |
@@ -160,7 +156,7 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [VLO](https://www.tradingview.com/chart/?symbol=VLO) | Watching (Reversal) | $357.36 | $337.55 | $390.37 | $365.52 | +2.3% | — | — | 2026-12-21 |
 | 👀 | [VRSK](https://www.tradingview.com/chart/?symbol=VRSK) | Watching (Pullback) | $212.48 | $203.50 | $227.44 | $215.45 | +1.4% | — | — | 2026-12-24 |
 | 👀 | [VSEC](https://www.tradingview.com/chart/?symbol=VSEC) | Watching (Pullback) | $206.54 | $191.43 | $231.73 | $202.14 | -2.1% | — | — | 2026-12-22 |
-| 👀 | [VTR](https://www.tradingview.com/chart/?symbol=VTR) | Watching (Pullback) | $93.13 | $90.32 | $97.82 | $93.13 | +0.0% | — | — | 2026-12-25 |
+| 👀 | [VTR](https://www.tradingview.com/chart/?symbol=VTR) | Watching (Pullback) | $93.13 | $90.32 | $97.82 | $93.13 | -0.0% | — | — | 2026-12-25 |
 | 👀 | [WDC](https://www.tradingview.com/chart/?symbol=WDC) | Watching (Reversal) | $365.10 | $326.46 | $429.49 | $359.77 | -1.5% | — | — | 2026-12-21 |
 | 👀 | [WELL](https://www.tradingview.com/chart/?symbol=WELL) | Watching (Breakout (close above)) | $258.29 | $253.19 | $271.90 | $266.81 | +3.3% | — | — | 2026-12-15 |
 | 👀 | [WPM](https://www.tradingview.com/chart/?symbol=WPM) | Watching (Pullback) | $135.53 | $128.05 | $148.00 | $136.91 | +1.0% | — | — | 2026-12-24 |
@@ -174,12 +170,16 @@ _Updated 2026-12-25 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | XOM | Closed | $163.90 | $163.21 | $158.55 | -2.9% | 2026-12-11: sold at $158.55 (-2.9%) |
 | SLAB | Cancelled | $224.40 | — | — | — | 2026-12-25: ⌛ SLAB: entry window ended (2026-12-24) — cancelled |
 | RBC | Cancelled | $515.00 | — | — | — | 2026-12-18: cancelled by you |
+| OPCH | Cancelled | $31.55 | — | — | — | 2026-12-28: ⌛ OPCH: entry window ended (2026-12-25) — cancelled |
 | MMSI | Closed | $89.89 | $89.89 | $86.97 | -3.2% | 2026-12-18: sold at $86.97 (-3.2%) |
 | LH | Cancelled | $377.00 | — | — | — | 2026-12-11: cancelled by you |
 | INSW | Cancelled | $103.60 | — | — | — | 2026-12-11: ❌ INSW: fell to the stop $97.81 on 2026-12-11 before reaching entry  |
 | HLN | Closed | $9.55 | $9.55 | $9.20 | -3.7% | 2026-12-18: sold at $9.20 (-3.7%) |
+| EXPO | Cancelled | $93.81 | — | — | — | 2026-12-28: ⌛ EXPO: entry window ended (2026-12-25) — cancelled |
 | ENSG | Closed | $192.30 | $192.30 | $194.11 | +0.9% | 2026-12-18: sold at $194.11 (+0.9%) |
 | DOCU | Cancelled | $83.11 | — | — | — | 2026-12-25: ⌛ DOCU: entry window ended (2026-12-24) — cancelled |
+| CTAS | Cancelled | $223.86 | — | — | — | 2026-12-28: ⌛ CTAS: entry window ended (2026-12-25) — cancelled |
+| CSL | Cancelled | $417.86 | — | — | — | 2026-12-28: ⌛ CSL: entry window ended (2026-12-25) — cancelled |
 | CSCO | Cancelled | $117.95 | — | — | — | 2026-12-25: ⌛ CSCO: entry window ended (2026-12-24) — cancelled |
 | CHWY | Cancelled | $25.62 | — | — | — | 2026-12-25: ⌛ CHWY: entry window ended (2026-12-24) — cancelled |
 | AVPT | Closed | $18.00 | $18.00 | $18.46 | +2.6% | 2026-12-18: sold at $18.46 (+2.6%) |
