@@ -29,6 +29,7 @@ import sys
 import urllib.parse
 import urllib.request
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import scanner as s
 
@@ -119,13 +120,19 @@ def find(rows, ticker, statuses=ACTIVE):
 # ─────────────────────────────── logic ───────────────────────────────
 
 
+def last_finished_day() -> dt.date:
+    """Latest date whose US daily bar can be final (the bot runs before the US open, so today's bar isn't)."""
+    now = dt.datetime.now(ZoneInfo("America/New_York"))
+    return now.date() if now.hour >= 16 else now.date() - dt.timedelta(days=1)
+
+
 def new_row(ticker, strategy, halal, plan, today) -> dict:
     r = {k: None for k in FIELDS}
     r.update(ticker=ticker, status="Watching", strategy=strategy,
              halal={"pass": "Pass", "fail": "Fail"}.get(halal, "Check"),
              added=today, valid_until=today + dt.timedelta(days=VALID_DAYS),
              entry=plan["price"], stop=plan["sl"], tp1=plan["tp1"], tp2=plan["tp2"],
-             last=plan["price"], to_entry_pct=0.0, last_checked=today,
+             last=plan["price"], to_entry_pct=0.0, last_checked=last_finished_day(),
              event=f"{today}: new {strategy} setup")
     return r
 
@@ -191,14 +198,19 @@ def check_prices(rows, today) -> list[str]:
     if not active:
         return []
     data = s.download(sorted({r["ticker"] for r in active}), "3mo", "1d")
-    alerts = []
+    alerts, finished = [], last_finished_day()
     for r in active:
         df = data.get(r["ticker"])
         if df is None or not len(df):
             continue
         since = r["last_checked"] or r["added"] or today
         new = df[[d.date() > since for d in df.index]]
+        close_plan = r["status"] == "Watching" and CLOSE_ABOVE in (r["strategy"] or "")
+        if close_plan:                   # needs a real close, not today's unfinished candle
+            new = new[[d.date() <= finished for d in new.index]]
         alert = step(r, new) if len(new) else None
+        if alert and close_plan:
+            alert += close_context(df[[d.date() <= finished for d in df.index]])
         if not alert and r["status"] in ("Watching", "Entry hit") and r["valid_until"] and today > r["valid_until"]:
             r["status"], alert = "Cancelled", f"⌛ {r['ticker']}: entry window ended ({r['valid_until']}) — cancelled"
         if not alert and r["status"] == "Bought" and len(new):
@@ -211,11 +223,28 @@ def check_prices(rows, today) -> list[str]:
         r["to_entry_pct"] = (r["last"] / r["entry"] - 1) * 100 if r["entry"] else None
         base = r["bought_price"]
         r["pl_pct"] = (r["last"] / base - 1) * 100 if base else None
-        r["last_checked"] = today
+        # remember the last FINISHED bar seen, not the run date: otherwise the next run skips a day
+        r["last_checked"] = max([since] + [d.date() for d in df.index if d.date() <= finished])
         if alert:
             r["event"] = f"{today}: {alert}"
             alerts.append(alert)
-    return alerts
+    urgent = ("🛑", "✅", "🚀", "⏰")      # sells and breakout closes first
+    return sorted(alerts, key=lambda a: not a.startswith(urgent))
+
+
+def close_context(df) -> str:
+    """Volume and overall market, added to a 'close above' alert."""
+    out = ""
+    if len(df) > 50:
+        out += f"\n     Volume {df['Volume'].iloc[-1] / df['Volume'].iloc[-51:-1].mean():.1f}x the 50-day average"
+    try:
+        import market
+        res = market.check()
+        if not res.get("error"):
+            out += f"\n     {market.status_line(res)}"
+    except Exception as e:
+        print(f"market check skipped: {e}")
+    return out
 
 
 def candle_warning(r, df, n_new) -> str | None:
@@ -252,11 +281,17 @@ def telegram(lines):
     tok, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not (tok and chat and lines):
         return
-    data = urllib.parse.urlencode({"chat_id": chat, "text": ("📋 Trade Watchlist\n\n" + "\n\n".join(lines))[:4000]}).encode()
-    try:
-        urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data, timeout=20)
-    except Exception as e:
-        print(f"Telegram failed: {e}")
+    parts = ["📋 Trade Watchlist"]        # Telegram's limit is 4096 characters: split, don't cut
+    for line in lines:
+        if len(parts[-1]) + len(line) + 2 > 3800:
+            parts.append("📋 Trade Watchlist (continued)")
+        parts[-1] += "\n\n" + line
+    for text in parts:
+        data = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
+        try:
+            urllib.request.urlopen(f"https://api.telegram.org/bot{tok}/sendMessage", data, timeout=20)
+        except Exception as e:
+            print(f"Telegram failed: {e}")
 
 # ─────────────────────────────── commands ───────────────────────────────
 
@@ -273,7 +308,9 @@ def cmd_add(rows, ticker, entry, today):
         for k in ("price", "sl", "tp1", "tp2"):
             plan[k] += shift
     halal = s.halal_status([ticker])[ticker]["status"]
-    return add_setups(rows, [{"ticker": ticker, "strategy": "Manual", "halal": halal, "risk": plan}], today)[0]
+    msg = add_setups(rows, [{"ticker": ticker, "strategy": "Manual", "halal": halal, "risk": plan}], today)[0]
+    find(rows, ticker)["last_checked"] = today     # added by hand: ignore prices from before you added it
+    return msg
 
 
 def cmd_bought(rows, ticker, price, shares, day):

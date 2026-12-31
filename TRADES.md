@@ -7,7 +7,7 @@ _Updated 2026-12-31 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | | Stock | Status | Entry | Stop | Target | Last | To entry | Bought | P/L | Since |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 👀 | [A](https://www.tradingview.com/chart/?symbol=A) | Watching (Reversal) | $184.58 | $177.36 | $196.61 | $183.71 | -0.5% | — | — | 2026-12-21 |
-| 👀 | [ABBV](https://www.tradingview.com/chart/?symbol=ABBV) | Watching (Reversal) | $291.99 | $283.54 | $306.08 | $291.99 | +0.0% | — | — | 2026-12-31 |
+| 👀 | [ABBV](https://www.tradingview.com/chart/?symbol=ABBV) | Watching (Breakout (close above)) | $298.74 | $290.28 | $312.84 | $291.99 | -2.3% | — | — | 2026-12-31 |
 | 👀 | [ABNB](https://www.tradingview.com/chart/?symbol=ABNB) | Watching (Pullback) | $184.37 | $175.56 | $199.05 | $181.71 | -1.4% | — | — | 2026-12-21 |
 | 👀 | [ABT](https://www.tradingview.com/chart/?symbol=ABT) | Watching (Reversal) | $105.55 | $101.48 | $112.33 | $111.44 | +5.6% | — | — | 2026-12-22 |
 | 👀 | [ADEA](https://www.tradingview.com/chart/?symbol=ADEA) | Watching (Reversal) | $18.02 | $16.65 | $20.31 | $17.47 | -3.0% | — | — | 2026-12-21 |
@@ -54,7 +54,7 @@ _Updated 2026-12-31 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [COR](https://www.tradingview.com/chart/?symbol=COR) | Watching (Pullback) | $360.89 | $348.65 | $381.29 | $365.75 | +1.4% | — | — | 2026-12-24 |
 | 👀 | [CPRT](https://www.tradingview.com/chart/?symbol=CPRT) | Watching (Pullback) | $33.43 | $31.78 | $36.19 | $33.66 | +0.7% | — | — | 2026-12-23 |
 | 👀 | [CR](https://www.tradingview.com/chart/?symbol=CR) | Watching (Pullback) | $224.84 | $214.36 | $242.31 | $228.87 | +1.8% | — | — | 2026-12-21 |
-| 👀 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Watching (Reversal) | $228.95 | $222.28 | $240.06 | $228.95 | +0.0% | — | — | 2026-12-31 |
+| 👀 | [CTAS](https://www.tradingview.com/chart/?symbol=CTAS) | Watching (Breakout (close above)) | $232.93 | $226.25 | $244.06 | $228.95 | -1.7% | — | — | 2026-12-31 |
 | 👀 | [CVLT](https://www.tradingview.com/chart/?symbol=CVLT) | Watching (Pullback) | $184.79 | $173.86 | $203.01 | $198.36 | +7.3% | — | — | 2026-12-25 |
 | 👀 | [DASH](https://www.tradingview.com/chart/?symbol=DASH) | Watching (Pullback) | $175.56 | $164.75 | $193.58 | $172.37 | -1.8% | — | — | 2026-12-22 |
 | 👀 | [DCO](https://www.tradingview.com/chart/?symbol=DCO) | Watching (Breakout) | $154.64 | $145.51 | $169.85 | $147.55 | -4.6% | — | — | 2026-12-21 |
@@ -143,7 +143,7 @@ _Updated 2026-12-31 by the daily scan. Tell Claude "I bought X at PRICE" or "I s
 | 👀 | [RXO](https://www.tradingview.com/chart/?symbol=RXO) | Watching (Breakout) | $29.67 | $28.89 | $30.97 | $29.63 | -0.1% | — | — | 2026-12-18 |
 | 👀 | [SAIL](https://www.tradingview.com/chart/?symbol=SAIL) | Watching (Pullback) | $29.48 | $27.14 | $33.37 | $29.48 | +0.0% | — | — | 2026-12-31 |
 | 👀 | [SANM](https://www.tradingview.com/chart/?symbol=SANM) | Watching (Reversal) | $183.92 | $167.46 | $211.35 | $171.99 | -6.5% | — | — | 2026-12-21 |
-| 👀 | [SAP](https://www.tradingview.com/chart/?symbol=SAP) | Watching (Reversal) | $204.80 | $198.45 | $215.39 | $206.68 | +0.9% | — | — | 2026-12-29 |
+| 👀 | [SAP](https://www.tradingview.com/chart/?symbol=SAP) | Watching (Breakout (close above)) | $211.89 | $205.84 | $221.96 | $206.68 | -2.5% | — | — | 2026-12-29 |
 | 👀 | [SDGR](https://www.tradingview.com/chart/?symbol=SDGR) | Watching (Reversal) | $26.72 | $23.89 | $31.44 | $24.37 | -8.8% | — | — | 2026-12-22 |
 | 👀 | [SDRL](https://www.tradingview.com/chart/?symbol=SDRL) | Watching (Reversal) | $44.20 | $41.49 | $48.72 | $45.18 | +2.2% | — | — | 2026-12-21 |
 | 👀 | [SITM](https://www.tradingview.com/chart/?symbol=SITM) | Watching (Breakout) | $175.14 | $155.30 | $208.21 | $151.20 | -13.7% | — | — | 2026-12-21 |
