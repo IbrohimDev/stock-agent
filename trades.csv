@@ -1,6 +1,4 @@
 ticker,status,strategy,halal,added,valid_until,entry,stop,tp1,tp2,last,to_entry_pct,bought_price,bought_date,shares,pl_pct,closed_price,closed_date,last_checked,event
-PRVA,Bought,Pullback,Pass,2026-12-18,2027-01-01,27.2,26.25,29.05,29.42,25.99,-4.45,27.2,2026-12-18,92.0,-4.45,,,2026-12-31,2026-12-18: bought 92 at $27.20
-VRSN,Bought,Pullback,Pass,2026-12-21,2027-01-04,332.86,322.5,353.69,357.85,351.45,5.58,332.86,2026-12-22,7.0,5.58,,,2026-12-31,"2026-12-22: bought 7 at $332.86 (Pullback 4/4, Piercing Line 12/16 at EMA20). Stop $322.50 (below hourly lows/EMA20, 3.1%), target $353.69; partial profit near the all-time high $343.88."
 A,Watching,Reversal,Pass,2026-12-21,2027-01-04,184.58,177.36,196.61,199.01,183.71,-0.47,,,,,,,2026-12-31,2026-12-21: new Reversal setup · 🕯 Morning Star at support zone $173.55 (2026-12-16) — buy above $184.04
 ABBV,Watching,Reversal,Pass,2026-12-31,2027-01-14,291.99,283.54,306.08,308.9,291.99,0.0,,,,,,,2026-12-31,2026-12-31: new Reversal setup
 ABNB,Watching,Pullback,Pass,2026-12-21,2027-01-04,184.37,175.56,199.05,201.99,181.71,-1.44,,,,,,,2026-12-31,2026-12-21: new Pullback setup
@@ -186,8 +184,10 @@ MIRM,Cancelled,Breakout,Pass,2026-12-15,2026-12-29,112.2,106.29,122.06,124.03,10
 MMSI,Closed,Pullback,Pass,2026-12-15,2026-12-29,89.89,87.55,92.26,94.85,86.97,-3.25,89.89,2026-12-16,27.0,-3.25,86.97,2026-12-18,2026-12-18,2026-12-18: sold at $86.97 (-3.2%)
 OPCH,Cancelled,Pullback,Pass,2026-12-11,2026-12-25,31.55,31.34,31.91,31.98,31.53,-0.06,,,,,,,2026-12-28,2026-12-28: ⌛ OPCH: entry window ended (2026-12-25) — cancelled
 PEN,Cancelled,Reversal,Pass,2026-12-15,2026-12-29,325.26,321.92,330.83,331.94,324.96,-0.09,,,,,,,2026-12-30,2026-12-30: ⌛ PEN: entry window ended (2026-12-29) — cancelled
+PRVA,Closed,Pullback,Pass,2026-12-18,2027-01-01,27.2,26.25,29.05,29.42,25.99,-4.45,27.2,2026-12-18,92.0,-3.49,26.25,2026-12-31,2026-12-31,2026-12-31: sold at $26.25 (-3.5%)
 RBC,Cancelled,Pullback,Pass,2026-12-15,2026-12-29,515.0,492.29,552.85,560.42,528.12,2.55,,,,,,,2026-12-18,2026-12-18: cancelled by you
 SLAB,Cancelled,Pullback,Pass,2026-12-10,2026-12-24,224.4,222.81,227.05,227.57,224.75,0.16,,,,,,,2026-12-25,2026-12-25: ⌛ SLAB: entry window ended (2026-12-24) — cancelled
 SMTC,Cancelled,Reversal,Pass,2026-12-15,2026-12-29,107.16,92.4,131.76,136.68,107.05,-0.1,,,,,,,2026-12-30,2026-12-30: ⌛ SMTC: entry window ended (2026-12-29) — cancelled
+VRSN,Closed,Pullback,Pass,2026-12-21,2027-01-04,332.86,322.5,353.69,357.85,351.45,5.58,332.86,2026-12-22,7.0,6.26,353.69,2026-12-31,2026-12-31,2026-12-31: sold at $353.69 (+6.3%)
 WELL,Cancelled,Breakout (close above),Pass,2026-12-15,2026-12-29,258.29,253.19,271.9,274.48,263.08,1.85,,,,,,,2026-12-30,2026-12-30: ⌛ WELL: entry window ended (2026-12-29) — cancelled
 XOM,Closed,Manual,Pass,2026-12-09,2026-12-23,163.9,158.94,172.17,173.83,161.9,-1.22,163.21,2026-12-09,15.0,-2.86,158.55,2026-12-11,2026-12-09,2026-12-11: sold at $158.55 (-2.9%)
