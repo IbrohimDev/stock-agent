@@ -72,6 +72,13 @@ Cover and more). They are used **only as extra confirmation** of your Breakout /
 
 `python candles.py NVDA` shows the last 10 days of patterns for any stock.
 
+## Indicators (your Notion page "Technical analysis")
+
+`indicators.py` checks EMA 50/200, RSI, MACD (with divergence), Bollinger squeeze, OBV and CMF. Each one
+votes support / against / neutral, and a match shows for example "Indicators: 4 of 6 support, against: MACD"
+plus warnings such as "RSI 74, overbought". This is **extra confirmation only**: it never adds or removes a
+match. `python indicators.py NVDA` shows all the numbers for any stock.
+
 ## 1. Install (one time)
 
 You need Python 3.10 or newer.

@@ -128,9 +128,8 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
                 hourly = hourly.iloc[:-1]    # the current hourly bar isn't finished either
     c = daily["Close"]
     price = float(c.iloc[-1])
-    delta = c.diff()
-    rs = delta.clip(lower=0).ewm(alpha=1 / 14).mean() / (-delta.clip(upper=0)).ewm(alpha=1 / 14).mean()
-    rsi = 100 - 100 / (1 + rs)
+    import indicators
+    rsi = indicators.rsi(c)
     hi_d, lo_d = s.swing_points(daily, k=3)
 
     def zones(df, k, near=0.25):
@@ -175,6 +174,8 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
         }
     except Exception as e:
         out["candles_nison"] = {"error": str(e)}
+    out["indicators"] = {**(indicators.analyze(daily) or {"error": "not enough data"}),
+                         "rule": "Extra confirmation only: indicators never make or cancel a setup."}
     if unfinished:
         out["unfinished_candle"] = {
             **live,

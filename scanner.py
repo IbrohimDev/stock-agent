@@ -539,19 +539,43 @@ def scan(tickers, daily, hourly, halal):
             continue
         h = hourly.get(t)
         strategies = {"Reversal": reversal(d, h), "Breakout": breakout(d), "Pullback": pullback(h)}
-        candle = None
+        candle, ind = None, None
         if any(sum(x["ok"] for x in c) >= len(c) - 1 for c in strategies.values()):
             try:                         # Nison candle at a key level = extra confirmation
                 import candles
                 candle = candles.confirmation(d)
             except Exception:
                 candle = None
+            ind = indicator_check(d)
         for name, checks in strategies.items():
             passed = sum(x["ok"] for x in checks)
             results.append({"ticker": t, "strategy": name, "checks": checks,
                             "passed": passed, "total": len(checks),
-                            "halal": halal.get(t, {}), "risk": risk_plan(d), "candle": candle})
+                            "halal": halal.get(t, {}), "risk": risk_plan(d), "candle": candle,
+                            "indicators": ind})
     return results
+
+
+def indicator_check(d: pd.DataFrame) -> dict | None:
+    """RSI, MACD, Bollinger, OBV, CMF, EMA 50/200: extra information, never changes a match."""
+    try:
+        import indicators
+        return indicators.analyze(d)
+    except Exception as e:
+        print(f"    indicators skipped: {e}", file=sys.stderr)
+        return None
+
+
+def _extra_lines(r) -> list[tuple[str, str]]:
+    """(css class, text) lines with the extra confirmation of a match, for the report and Telegram."""
+    out = []
+    ind = r.get("indicators")
+    if ind:
+        import indicators
+        out.append(("muted", f"📈 {indicators.short(ind)}"))
+        out += [("ok", f"👍 {g}") for g in ind["good_signs"]]
+        out += [("warn", f"⚠️ {w}") for w in ind["warnings"]]
+    return out
 
 
 def market_warning(regime: str | None, strategy: str) -> str | None:
@@ -631,7 +655,7 @@ def _row(r, full=True):
     sl_cls = "ok" if k["sl_ok"] else "warn"
     size = f"{k['shares']} sh (${k['cost']:,.0f})" if k["shares"] is not None else "—"
     return (f"<tr><td><a href='{link}' target='_blank'>{r['ticker']}</a><br>"
-            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}{_fund_html(r)}"
+            f"<span class='tag {r['strategy']}'>{r['strategy']}</span>{_candle_html(r)}{_extra_html(r)}{_fund_html(r)}"
             + (f"<br><span class='warn'>{html.escape(r['market_warning'])}</span>" if r.get("market_warning") else "")
             + "</td>"
             f"<td class='num'>${k['price']:.2f}</td>"
@@ -670,6 +694,10 @@ def _fund_html(r):
     if f.get("earnings_warning"):
         out += f"<br><span class='warn'>{html.escape(f['earnings_warning'])}</span>"
     return out
+
+
+def _extra_html(r):
+    return "".join(f"<br><span class='{cls}'>{html.escape(t)}</span>" for cls, t in _extra_lines(r))
 
 
 def _candle_html(r):
@@ -743,6 +771,7 @@ def send_telegram(context, full, near):
               f"SL ${r['risk']['sl']:.2f}  TP ${r['risk']['tp1']:.2f}"
               + (f"\n     🕯 {r['candle']['text']} → buy above ${r['candle']['entry_trigger']:.2f}"
                  if r.get("candle") else "\n     (no candle confirmation yet — wait for one at the zone)")
+              + "".join(f"\n     {t}" for _, t in _extra_lines(r))
               + (f"\n     📊 {r['fundamental']['score']}/100 {r['fundamental']['verdict_long_term']}"
                  f" · swing {r['fundamental']['swing_filter']}"
                  if (r.get("fundamental") or {}).get("score") is not None else "")
@@ -758,12 +787,26 @@ def send_telegram(context, full, near):
             f"tradingview.com/chart/?symbol={r['ticker']}" for r in full[:10])]
     if os.environ.get("RUN_URL"):
         lines += ["", f"Full report: {os.environ['RUN_URL']} (Artifacts → scan-report)"]
-    data = urllib.parse.urlencode({"chat_id": TELEGRAM_CHAT_ID, "text": "\n".join(lines)[:4000]}).encode()
     try:
-        urllib.request.urlopen(f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage", data, timeout=20)
+        for text in split_message(lines):
+            data = urllib.parse.urlencode({"chat_id": TELEGRAM_CHAT_ID, "text": text}).encode()
+            urllib.request.urlopen(f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage", data, timeout=20)
         print("Telegram summary sent")
     except Exception as e:
         print(f"Telegram failed: {e}")
+
+
+def split_message(lines: list[str], limit: int = 3900) -> list[str]:
+    """Telegram allows 4096 characters a message: split a long scan between stocks, not inside one."""
+    parts, cur = [], ""
+    for ln in lines:
+        ln = ln[:limit]
+        if cur and len(cur) + 1 + len(ln) > limit:
+            parts.append(cur)
+            cur = ln
+        else:
+            cur = f"{cur}\n{ln}" if cur else ln
+    return [x for x in parts + [cur] if x.strip()]
 
 
 def main():
@@ -782,6 +825,7 @@ def main():
         [{"ticker": r["ticker"], "strategy": r["strategy"],
           "halal": r["halal"].get("status", "check"), "risk": r["risk"],
           "candle": r.get("candle"),
+          "indicators": r.get("indicators"),
           "fundamental_score": (r.get("fundamental") or {}).get("score"),
           "earnings_warning": (r.get("fundamental") or {}).get("earnings_warning"),
           "market_warning": r.get("market_warning")} for r in full], indent=1))
