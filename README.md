@@ -79,6 +79,13 @@ votes support / against / neutral, and a match shows for example "Indicators: 4 
 plus warnings such as "RSI 74, overbought". This is **extra confirmation only**: it never adds or removes a
 match. `python indicators.py NVDA` shows all the numbers for any stock.
 
+## Chart patterns (same Notion page)
+
+`patterns.py` looks for Double / Triple Top and Bottom, Head and Shoulders (and Inverse), Ascending /
+Descending Triangle and Rectangle on the daily chart. 📐 lines say if a pattern is forming or confirmed and at
+which price. Also **extra confirmation only**, and approximate: always look at the chart.
+`python patterns.py NVDA` shows them for any stock.
+
 ## 1. Install (one time)
 
 You need Python 3.10 or newer.

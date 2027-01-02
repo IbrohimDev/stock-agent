@@ -539,20 +539,20 @@ def scan(tickers, daily, hourly, halal):
             continue
         h = hourly.get(t)
         strategies = {"Reversal": reversal(d, h), "Breakout": breakout(d), "Pullback": pullback(h)}
-        candle, ind = None, None
+        candle, ind, pats = None, None, []
         if any(sum(x["ok"] for x in c) >= len(c) - 1 for c in strategies.values()):
             try:                         # Nison candle at a key level = extra confirmation
                 import candles
                 candle = candles.confirmation(d)
             except Exception:
                 candle = None
-            ind = indicator_check(d)
+            ind, pats = indicator_check(d), chart_patterns(d)
         for name, checks in strategies.items():
             passed = sum(x["ok"] for x in checks)
             results.append({"ticker": t, "strategy": name, "checks": checks,
                             "passed": passed, "total": len(checks),
                             "halal": halal.get(t, {}), "risk": risk_plan(d), "candle": candle,
-                            "indicators": ind})
+                            "indicators": ind, "patterns": pats})
     return results
 
 
@@ -566,6 +566,16 @@ def indicator_check(d: pd.DataFrame) -> dict | None:
         return None
 
 
+def chart_patterns(d: pd.DataFrame) -> list[dict]:
+    """Double / Triple Top and Bottom, Head and Shoulders, triangles, Rectangle: extra information."""
+    try:
+        import patterns
+        return patterns.find(d)
+    except Exception as e:
+        print(f"    chart patterns skipped: {e}", file=sys.stderr)
+        return []
+
+
 def _extra_lines(r) -> list[tuple[str, str]]:
     """(css class, text) lines with the extra confirmation of a match, for the report and Telegram."""
     out = []
@@ -575,6 +585,9 @@ def _extra_lines(r) -> list[tuple[str, str]]:
         out.append(("muted", f"📈 {indicators.short(ind)}"))
         out += [("ok", f"👍 {g}") for g in ind["good_signs"]]
         out += [("warn", f"⚠️ {w}") for w in ind["warnings"]]
+    for p in r.get("patterns") or []:        # every match is a buy setup: bearish patterns are warnings
+        cls = {"bullish": "ok", "bearish": "warn"}.get(p["kind"], "muted")
+        out.append((cls, f"{'⚠️ ' if p['kind'] == 'bearish' else ''}📐 {p['text']}"))
     return out
 
 
@@ -825,7 +838,7 @@ def main():
         [{"ticker": r["ticker"], "strategy": r["strategy"],
           "halal": r["halal"].get("status", "check"), "risk": r["risk"],
           "candle": r.get("candle"),
-          "indicators": r.get("indicators"),
+          "indicators": r.get("indicators"), "patterns": r.get("patterns"),
           "fundamental_score": (r.get("fundamental") or {}).get("score"),
           "earnings_warning": (r.get("fundamental") or {}).get("earnings_warning"),
           "market_warning": r.get("market_warning")} for r in full], indent=1))

@@ -88,6 +88,18 @@ CMF), each `support`, `against` or `neutral`, plus `warnings` and `good_signs`.
   the same price, so several agreeing is not several independent proofs. OBV and CMF add volume.
 - A Reversal starts from a fall, so EMA 50 below EMA 200 is normal there: say so, don't count it as a fault.
 
+## Chart patterns (extra confirmation)
+The tool output has `chart_patterns`: Double / Triple Top and Bottom, Head and Shoulders (and Inverse),
+Ascending / Descending Triangle and Rectangle on the daily chart, each `forming` or `confirmed`.
+- They **never make or cancel a setup**. A pattern is a signal only once it is `confirmed` (a close
+  beyond the neckline, support or resistance); `forming` means "watch this level".
+- Bullish pattern + Breakout of the same level (Rectangle, Ascending Triangle) = the figure the user's
+  Breakout rules ask to see. A bearish pattern on a buy setup is a **warning**: name its level.
+- Detection is approximate, and about 1 random chart in 12 shows a "confirmed" pattern by chance.
+  Re-check the swing points and tell the user to look at the chart.
+- Not detected by the code: wedges, channels and symmetrical triangles. Mention one only if the swing
+  points clearly show it, and say it is your own reading.
+
 ## Output
 - **Trend**: one line each for weekly, daily and hourly.
 - **Key zones**: main resistance above and main support below.
@@ -96,6 +108,7 @@ CMF), each `support`, `against` or `neutral`, plus `warnings` and `good_signs`.
 - **Setup verdict**: **SETUP ✅** (one strategy fully met), **WATCH 👀** (one criterion missing, and
   say what to wait for), or **NO SETUP ❌**.
 - **Candle confirmation**: 🕯 pattern + level + date, or "none yet: wait for …".
+- **Chart pattern**: name, forming or confirmed, and its level, or "none".
 - **Indicators**: "4 of 6 support, against: …" and any warnings.
 - **Suggested entry zone** (the Nison trigger when there is a pattern) and the **invalidation level**
   (where the setup is wrong), for the risk manager.

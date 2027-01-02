@@ -176,6 +176,11 @@ def technical(ticker: str, daily=None, hourly=None, weekly=None, spy=None) -> di
         out["candles_nison"] = {"error": str(e)}
     out["indicators"] = {**(indicators.analyze(daily) or {"error": "not enough data"}),
                          "rule": "Extra confirmation only: indicators never make or cancel a setup."}
+    try:
+        import patterns
+        out["chart_patterns"] = patterns.find(daily)
+    except Exception as e:
+        out["chart_patterns"] = {"error": str(e)}
     if unfinished:
         out["unfinished_candle"] = {
             **live,

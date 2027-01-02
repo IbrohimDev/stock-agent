@@ -51,6 +51,9 @@ in `reports/` and offer to run `/analyze` on the full matches.
 - `indicators.py`: RSI, MACD (+ divergence), Bollinger squeeze, OBV, CMF and the EMA 50/200 cross from the
   user's Notion page "Technical analysis", used **only as extra confirmation** ("4 of 6 support" + warnings) in
   `/analyze`, the report and Telegram. They never add, remove or reorder a match. `python indicators.py NVDA`.
+- `patterns.py`: Double/Triple Top and Bottom, Head and Shoulders (and Inverse), Ascending/Descending Triangle,
+  Rectangle from the same Notion page, also **extra confirmation only** (📐 lines). Not detected yet: wedges,
+  channels, symmetrical triangles. `python patterns.py NVDA`.
 - `ibkr.py`: **read-only** Interactive Brokers connection (IB Gateway on port 4002, paper by default).
   When it's running, `analyze.py` uses IBKR prices plus the real capital and positions;
   `python analyze.py portfolio` checks the 25% / cash / correlation rules. Setup: `IBKR-SETUP.md`.
